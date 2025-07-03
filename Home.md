@@ -43,7 +43,6 @@ Use this wiki as your **north star** for understanding:
 - [[Getting Started|Getting-Started]] - Setup and development environment
 - [[Contributing Guidelines|Contributing-Guidelines]] - How to contribute modules and improvements
 - [[Testing & Quality|Testing-Quality]] - WSP compliance and testing standards
-- [[Clean State Management|Clean-State-Management]] - WSP2 backup and restore procedures
 
 ### 🌍 **Vision & Philosophy**
 - [[The FoundUps Manifesto|FoundUps-Manifesto]] - Detailed vision and philosophical foundation
