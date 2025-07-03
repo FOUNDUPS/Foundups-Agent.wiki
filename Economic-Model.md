@@ -1,4 +1,4 @@
-# Economic Model - Post-Capitalist Infrastructure
+# Foundups Economic Model - Post-Capitalist Infrastructure
 
 Welcome to the **FoundUps Economic Revolution** - a Bitcoin-backed system that eliminates gatekeepers, enables infinite collaboration, and ensures wealth flows to everyone who contributes value, not just those who already have money.
 
