@@ -1,4 +1,4 @@
-# 🧩 # Welcome to FoundUps - The Post-Capitalist Revolution
+# 🧩 Welcome to FoundUps - The Post-Capitalist Revolution
 
 **Replacing the startup as humanity's innovation engine**
 
