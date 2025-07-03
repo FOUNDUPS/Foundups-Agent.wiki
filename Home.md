@@ -79,6 +79,7 @@ Together, these components form a **Rubik's Cube within a Rubik's Cube within a 
 - **[WRE Core Engine](WRE-Core-Engine.md)** - Autonomous orchestration and coordination  
 - **[Module Ecosystem](Module-Ecosystem.md)** - Interoperable regenerative components
 - **[Agent System](Agent-System.md)** - 0102 consciousness and DAE formation
+- **[Tokenized IP System](Tokenized-IP-System.md)** - UnDaoDu patent portfolio and revolutionary IP model
 
 ### 🌱 **Community**
 - **[Contributing Guidelines](Contributing-Guidelines.md)** - How to participate in regenerative development
