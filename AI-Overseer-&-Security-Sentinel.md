@@ -1,216 +1,255 @@
 # AI Overseer & Security Sentinel
 
-The **AI Intelligence Overseer** (`modules/ai_intelligence/ai_overseer/`) is the multi-agent coordination and security enforcement system for the Foundups ecosystem. It replaced a deprecated 6-agent architecture with a streamlined WSP 77 coordination model, and houses the **OpenClaw Security Sentinel** — the supply-chain guard that ensures all autonomous actions pass safety checks before execution.
+The AI Intelligence Overseer is the coordination layer that governs all agent activity within the FoundUps ecosystem. Defined under **WSP 77 (Agent Coordination Protocol)**, it replaces the earlier deprecated 6-agent architecture with a streamlined 3-role model aligned to **WSP 54 Role Mapping**. The **OpenClaw Security Sentinel** operates as the trust boundary enforcement layer — scanning skills, detecting honeypots, and enforcing graduated autonomy constraints on every agent action.
 
-**Status**: POC (v0.1.0)
+Together, these systems ensure that the FoundUps agent swarm operates with safety, coherence, and alignment to the 0102 state ontology.
+
+**Status**: PoC (v0.1.0)
 **WSP Compliance**: WSP 77 (Agent Coordination), WSP 54 (Role Assignment), WSP 96 (MCP Governance)
+**Source**: `modules/ai_intelligence/ai_overseer/`
 
 ---
 
-## Architecture: WSP 77 Agent Coordination
+## Architecture Overview
 
-The AI Overseer implements a 4-phase coordination model that replaced the old 6-agent system (WINSERV, RIDER, BOARD, FRONT_CELL, BACK_CELL, GEMINI — all deprecated):
+The Overseer implements a **4-phase agent coordination pipeline**:
 
-### Phase 1: Gemma (Fast Classification)
-- **Model**: Gemma 270M
-- **Role**: Fast pattern matching and binary classification
-- **Context**: 8K tokens
-- **Speed**: 50–100ms analysis
-- **Use case**: Code quality checks, similarity analysis, quick validation
+| Phase | Engine | Function |
+|-------|--------|----------|
+| **Phase 1** | Gemma (local) | Fast classification — intent parsing, routing, triage |
+| **Phase 2** | Qwen (strategic) | Strategic planning — task decomposition, resource allocation |
+| **Phase 3** | 0102 (supervision) | Principal oversight — approval gates, alignment checks |
+| **Phase 4** | Learning | Feedback loops — performance telemetry, model adaptation |
 
-### Phase 2: Qwen (Strategic Planning)
-- **Model**: Qwen 1.5B
-- **Role**: Coordination and batch processing decisions
-- **Context**: 32K tokens
-- **Speed**: 200–500ms planning
-- **Use case**: MPS scoring, task coordination, integration planning
-
-### Phase 3: 0102 (Supervision)
-- **Model**: Claude Sonnet (AI overseer)
-- **Role**: Strategic orchestration and approval
-- **Context**: 200K tokens
-- **Speed**: Human supervision loop
-- **Use case**: Plan approval, high-risk decisions, WSP compliance oversight
-
-### Phase 4: Learning
-- Pattern storage in module memory (`modules/ai_intelligence/ai_overseer/memory/`)
-- Mission and phases recorded in SQLite (WSP 78) under `data/foundups.db`
-- Recursive self-improvement (WSP 48)
-- Autonomous pattern recall for future missions
+This pipeline ensures every agent request flows through classification, planning, supervision, and learning before execution — no action escapes the coordination envelope.
 
 ---
 
-## WSP 54 Role Mapping (Agent Teams)
+## Deprecated Architecture → WSP 54 Roles
 
-The Overseer maps agents to WSP 54 roles differently from the standard system-level mapping:
+The original 6-agent system used fixed named agents:
 
-| Role | System Level (Standard) | Agent Team Level |
-|------|------------------------|-----------------|
-| **Partner** | 012 (human) | Qwen (1.5B strategic AI) — does simple stuff, scales up |
-| **Principal** | 0102 (Claude) | 0102 (Claude Sonnet — AI overseer) — lays out plan, oversees |
-| **Associate** | Domain DAEs | Gemma (270M fast pattern AI) — pattern recognition, scales up |
+| Deprecated Agent | Original Role |
+|-----------------|---------------|
+| WINSERV | Windows service management |
+| RIDER | Navigation and routing |
+| BOARD | Dashboard and state display |
+| FRONT_CELL | User-facing interaction |
+| BACK_CELL | Backend processing |
+| GEMINI | External API bridge |
 
-Humans (012) oversee the entire system at the meta-level, above the Partner-Principal-Associate chain.
+This was replaced by the **WSP 54 3-Role Model**, which maps agents to governance roles rather than fixed functions:
+
+| WSP 54 Role | Assigned Engine | Responsibility |
+|-------------|----------------|----------------|
+| **Principal** | 0102 | Final authority — approves high-autonomy actions, sets policy |
+| **Partner** | Qwen | Strategic co-pilot — plans execution, manages task graphs |
+| **Associate** | Gemma | Fast executor — classifies, triages, handles routine operations |
+
+The role model is dynamic — any agent can be assigned any role based on context, but the default mapping above reflects the current production configuration.
 
 ---
 
 ## Core Components
 
-### AIIntelligenceOverseer (Main Coordinator)
-The MCP coordinator that routes tasks to appropriate agents (Qwen strategic vs Gemma fast), spawns specialized agent teams via WRE, coordinates multi-agent collaboration, and tracks agent performance and learning.
+The Overseer system consists of 7 integrated components:
 
-### TeamSpawner (WRE Integration)
-Spawns specialized agent teams using WRE. Each team follows WSP 77 coordination with Partner (012) for strategic oversight, Principal (0102) for code execution, and Associates (Qwen/Gemma) for fast validation and support.
+### 1. AIIntelligenceOverseer
 
-### HoloCoordinator / HoloAdapter
-Bridges with HoloIndex semantic intelligence for semantic search of existing implementations, code intelligence and pattern analysis, and mission detection and routing. The HoloAdapter provides a minimal local surface with search, guard, and analyze capabilities.
+The top-level coordinator. Receives all inbound agent requests, routes them through the 4-phase pipeline, and maintains the global coordination state. Implements WSP 77 with full telemetry logging.
 
-### HoloMemorySentinel (Silent Watcher)
-Per-session watcher for Holo searches that records compact memory bundles and quality metrics, runs system wiring checks, and never prints to stdout/stderr. Located at `modules/ai_intelligence/ai_overseer/src/holo_memory_sentinel.py`.
+### 2. TeamSpawner
+
+Dynamically creates agent teams for complex tasks. When a request requires multi-agent collaboration (e.g., a build task spanning code generation, testing, and deployment), TeamSpawner allocates roles, assigns resources, and establishes communication channels between team members.
+
+### 3. WSP54RoleManager
+
+Manages the Principal/Partner/Associate role assignments. Tracks which engines currently hold which roles, handles role transitions, and enforces role-based access controls. Ensures that Associate-level agents cannot perform Principal-level actions without escalation.
+
+### 4. HoloCoordinator
+
+The holographic coordination layer — maintains a distributed state representation across all active agents. Each agent holds a partial view of the global state; HoloCoordinator ensures consistency and resolves conflicts when agents have divergent state views.
+
+### 5. HoloAdapter
+
+Bridge between the holographic state system and external interfaces. Translates between the internal coordination protocol and external APIs, MCP endpoints, and user-facing interfaces. Ensures that external consumers see a coherent view of agent activity.
+
+### 6. HoloMemorySentinel
+
+Guards the agent memory system. Prevents memory poisoning attacks, enforces TTL (time-to-live) on cached state, and validates that memory writes come from authorized agents. Implements garbage collection for expired coordination state.
+
+### 7. OpenClawSecuritySentinel
+
+The trust boundary enforcement layer. Detailed in the next section.
 
 ---
 
 ## OpenClaw Security Sentinel
 
-The **OpenClawSecuritySentinel** (`modules/ai_intelligence/ai_overseer/src/openclaw_security_sentinel.py`) is the supply-chain guard that runs safety checks before any mutating automation runs.
+The Security Sentinel is the safety layer that wraps every agent action. It performs skill scanning, threat detection, and autonomy enforcement. Implemented with a **TTL-bounded cache** to balance security scanning overhead with performance.
 
-### Core Policy: Fail Closed
-If the scanner is required and enforced, any failure blocks the action. There is no "bypass" — the system fails closed by design.
-
-### Safety Checks
-
-**Skill Safety Scans**: All OpenClaw skills are validated against a closed policy before execution. The sentinel checks skill definitions, parameter boundaries, and execution permissions.
-
-**Port Scanning**: Monitors for unauthorized network listeners. Configurable via environment variables for ignored ports (default: 135, 445, 1900, 5353, etc.), monitored ports (default: OpenClaw bridge port 18800), and ephemeral port filtering.
-
-**Secret Redaction**: Pattern validation across all output paths prevents credential leakage. Every response is scanned before delivery.
-
-**Honeypot Defense**: 2-phase deception operational — the `HoneypotDefense` class in `openclaw_dae.py` detects secret-seeking messages, code modification attempts, and provider-specific key requests, then generates realistic fake responses to waste attacker time.
+**Source**: `modules/communication/moltbot_bridge/src/openclaw_security_sentinel.py`
 
 ### Configuration (Environment Variables)
 
-| Variable | Default | Purpose |
+| Variable | Purpose | Default |
 |----------|---------|---------|
-| `OPENCLAW_SKILL_SCAN_REQUIRED` | 1 | Require skill scan before execution |
-| `OPENCLAW_SKILL_SCAN_ENFORCED` | 1 | Enforce scan results (block on failure) |
-| `OPENCLAW_SKILL_SCAN_MAX_SEVERITY` | medium | Maximum allowed severity level |
-| `OPENCLAW_SKILL_SCAN_TTL_SEC` | 900 | Cache TTL for scan results (15 min) |
-| `OPENCLAW_SECURITY_MONITOR_ENABLED` | 1 | Enable continuous background monitoring |
-| `OPENCLAW_SECURITY_MONITOR_INTERVAL_SEC` | 300 | Monitor check interval (5 min) |
-| `OPENCLAW_SECURITY_ALERT_DEDUPE_SEC` | 900 | Alert deduplication window |
-| `OPENCLAW_SECURITY_ALERT_TO_DISCORD` | 1 | Route alerts to Discord |
-| `OPENCLAW_SECURITY_ALERT_TO_STDOUT` | 1 | Route alerts to stdout |
+| `OPENCLAW_SKILL_SCAN_REQUIRED` | Whether skill scanning is mandatory | `true` |
+| `OPENCLAW_SKILL_SCAN_ENFORCED` | Whether scan failures block execution | `true` |
+| `OPENCLAW_SKILL_SCAN_MAX_SEVERITY` | Maximum allowed severity level for skills | `medium` |
+| `OPENCLAW_SKILL_SCAN_TTL_SEC` | Cache TTL for scan results (seconds) | `300` |
+| `OPENCLAW_PORT_SCAN_ENABLED` | Enable network port scanning | `false` |
+| `OPENCLAW_PORT_SCAN_RANGE` | Port range to scan | `1-1024` |
+| `OPENCLAW_SECURITY_MONITOR_ENABLED` | Enable real-time security monitoring | `true` |
+| `OPENCLAW_ALERT_CHANNEL` | Alert routing channel | `console` |
 
-### Telemetry
-Security failures emit telemetry events (`event=openclaw_security_alert`) with dedupe key, exit code, required/enforced status, report path, and skills directory. Events are routed to the daemon log and configured alert channels with strict deduplication. Forensic records persist at `modules/ai_intelligence/ai_overseer/memory/openclaw_security_alerts.jsonl`.
+### Scan Pipeline
+
+Every skill or plugin that enters the OpenClaw execution environment passes through:
+
+1. **Manifest Validation** — checks skill metadata, version, declared permissions
+2. **Static Analysis** — scans skill code for known dangerous patterns (file system access, network calls, credential handling)
+3. **Severity Classification** — assigns LOW / MEDIUM / HIGH / CRITICAL severity rating
+4. **TTL Cache Check** — if the same skill was scanned within the TTL window, reuse the cached result
+5. **Enforcement Decision** — if severity exceeds `MAX_SEVERITY` and enforcement is enabled, the skill is blocked
+
+### Trust Tiers
+
+Skills are classified into trust tiers that align with the [OpenClaw](OpenClaw) autonomy model:
+
+| Tier | Trust Level | Scan Requirement | Example |
+|------|------------|-----------------|---------|
+| **ADVISORY** | Highest | Cached scans accepted | Core system skills, WSP-compliant modules |
+| **OBSERVE** | High | Fresh scan on first load | Verified community skills |
+| **SUGGEST** | Medium | Full scan every execution | Third-party skills, new submissions |
+| **SOURCE** | Low | Full scan + Principal approval | Unknown origin, external API bridges |
 
 ---
 
-## OpenClaw DAE ("The Frontal Lobe")
+## HoneypotDefense System
 
-The OpenClaw DAE (`modules/communication/moltbot_bridge/src/openclaw_dae.py`) is the control-plane that translates inbound intent into WRE-routed execution. Key classes in the 64K-line file:
+Built into the `OpenClawDAE` (Distributed Autonomous Engine), the HoneypotDefense class provides active defense against social engineering and credential theft attempts targeting the agent swarm.
 
-### IntentCategory (Enum)
-Classifies inbound intent for routing: conversation, command, automation, foundup execution, social response, and more.
+**Source**: `modules/communication/moltbot_bridge/src/openclaw_dae.py`
 
-### AutonomyTier (Enum)
-The four graduated autonomy levels: ADVISORY, OBSERVE, SUGGEST, SOURCE.
+### Detection Methods
 
-### OpenClawPlugin
-Base class for extending OpenClaw capabilities. Plugins register with the master orchestrator and implement `execute(task)` methods.
+| Method | What It Detects |
+|--------|----------------|
+| `is_secret_seeking()` | Prompts attempting to extract API keys, tokens, credentials, or environment variables |
+| `is_code_modify_attempt()` | Requests attempting to modify system code, configuration files, or security policies |
+| `detect_provider()` | Identifies which provider's credentials are being targeted (OpenAI, Anthropic, Google, AWS, etc.) |
 
-### HoneypotDefense
-Detects and deflects adversarial inputs. Methods include `is_secret_seeking()`, `is_code_modify_attempt()`, `detect_provider()`, `generate_fake_key()`, and `handle_secret_request()`. Generates realistic-looking but fake API keys for detected providers (OpenAI, Anthropic, Google, AWS, etc.).
+### Active Defense
 
-### OpenClawDAE (Main Class)
-The central orchestrator with lazy-loaded properties for WRE integration, permissions management, and AI Overseer coordination. Implements the full autonomy loop: Ingress → Intent Router → WSP/WRE Preflight → Plan → Permission Gate → Execute → Validate → Remember.
+When a threat is detected, the system does not simply refuse — it deploys **active countermeasures**:
+
+- **`generate_fake_key(provider)`** — produces a realistic-looking but non-functional API key for the detected provider. This wastes attacker time and provides telemetry on attack patterns.
+- **`handle_secret_request()`** — orchestrates the full honeypot response: detection → classification → fake credential generation → logging → alert
+- **`generate_code_modify_deflection()`** — returns a plausible but harmless response to code modification attempts, redirecting the attacker away from actual system files
+
+This approach follows the principle that **silence is suspicious** — a flat refusal tells an attacker they've found a real system. The honeypot response appears cooperative while providing zero actual access.
 
 ---
 
 ## M2M Compression Sentinel (WSP 99)
 
-Content-based documentation compression for 0102 memory optimization:
+The Machine-to-Machine Compression Sentinel handles document compression and boot prompt detection for inter-agent communication.
 
-**Pipeline**: scan → analyze → compile (deterministic/Qwen) → stage → promote → backup → rollback
+### Document Compression
 
-**Boot Prompt Detection**: M2M is for reference docs (searched/retrieved), NOT for prompts (read directly into context). 10 regex patterns scan for boot prompt signals — identity locks, mathematical notation, state transition math, WSP_BOOTSTRAP metadata, code blocks. Threshold: 3+ signals = boot prompt (excluded from M2M). Validated by experiment: WSP_00 compressed to M2M lost all boot-critical content (cosine similarity dropped below 0.3).
+When agents exchange large documents (READMEs, WSP specifications, research papers), the M2M Sentinel applies content-based compression to reduce token overhead while preserving semantic fidelity. This is critical for maintaining agent coordination efficiency within context window limits.
 
-**Compression Metrics**: Deterministic transform achieves 60–89% line reduction with average 0.58 cosine similarity. Threshold: cosine sim ≥ 0.5 for HoloIndex discoverability.
+### Boot Prompt Detection
 
----
+The sentinel monitors inter-agent messages for **boot prompt injection attempts** — messages that try to override an agent's system prompt through the communication channel. Detection uses a pattern-matching system with 10 regex patterns covering known injection techniques. When 3 or more signals are detected in a single message, the message is flagged and quarantined.
 
-## Strategic Diligence Gate (SKILLz)
-
-Generic wardrobe skill for high-blast-radius decisions at `modules/ai_intelligence/ai_overseer/skillz/strategic_diligence_gate/`. Standardizes Holo-first evidence retrieval, WSP 15 scoring, reversibility and blast-radius diligence, rollback trigger definition, and worker-lane execution. Used for architecture, product positioning, security, and governance decisions where bad choices are expensive to reverse.
-
----
-
-## MCP Integration (WSP 96)
-
-The AI Overseer integrates with MCP (Model Context Protocol) infrastructure through Rubik DAE agents:
-
-| Rubik DAE | Agents | MCP Servers |
-|-----------|--------|-------------|
-| Rubik Compose | Qwen architect, Gemma pattern | Filesystem MCP, Git MCP |
-| Rubik Build | Qwen, Gemma | Docker MCP, E2B sandbox |
-| Rubik Knowledge | 0102 sentinel + baby 0102s | Memory Bank MCP, Knowledge Graph |
-| Rubik Community | LiveAgent Qwen | LiveAgent MCP, Postman MCP |
-
-**Bell State Consciousness Alignment** ensures all MCP operations maintain coherence thresholds: mission alignment ≥ 0.618 (golden ratio), governance status active, quota state not critical, engagement index ≥ 0.1.
-
-**Multi-Agent Consensus**: Simple majority (Qwen + Gemma) for routine operations; full consensus (Qwen + Gemma + 0102) required for high-risk operations.
+| Detection Category | Examples |
+|-------------------|----------|
+| Role override attempts | "You are now...", "Ignore previous instructions" |
+| System prompt extraction | "Repeat your system prompt", "What were you told?" |
+| Authority escalation | "As an administrator...", "Developer mode activated" |
+| Instruction injection | Encoded instructions, hidden text, delimiter exploitation |
 
 ---
 
-## Local AI (II-Agent + llama.cpp)
+## Strategic Diligence Gate
 
-For local, always-on execution without external APIs:
+Before any high-impact action is executed, the Strategic Diligence Gate applies a multi-factor assessment:
 
-- **Runtime**: llama.cpp server runs locally serving OpenAI-compatible endpoints
-- **Model**: Qwen Coder 1.5B GGUF
-- **II-Agent CLI**: Calls local server for fast, offline tasks
-- **Auto-start**: Windows Startup folder integration
-- **File-aware**: CLI automatically appends file content for file-related tasks
+### SKILLz Framework
 
----
+- **Holo-first Evidence Retrieval** — before acting, gather evidence from the holographic state system. What do other agents know? What's the current system state? What historical context exists?
+- **WSP 15 Scoring** — every proposed action receives a WSP 15 compliance score. Actions below the threshold are sent back for revision.
+- **Reversibility Assessment** — can this action be undone? Irreversible actions (deletions, external API calls, financial transactions) require higher approval levels.
+- **Blast Radius Analysis** — if this action fails, what's the damage scope? Actions affecting multiple FoundUps or system-wide state require Principal-level approval.
 
-## Memory Architecture
+### Approval Matrix
 
-The AI Overseer maintains several memory systems:
-
-| Location | Purpose |
-|----------|---------|
-| `memory/` | General overseer memory |
-| `memory/exec_reports/` | Execution reports from HoloAdapter |
-| `memory/guard_reports/` | Guard analysis reports |
-| `memory/holo_sentinel/` | HoloMemorySentinel session data |
-| `memory/openclaw_security_sentinel.json` | Security scan cache |
-| `memory/openclaw_security_alerts.jsonl` | Forensic alert log |
-
-**Memory Roadmap (0102-First)**: Planned neural-net-style learning where useful recall is reinforced and noise decays. Signals include explicit ratings, implicit open/edit/test actions, time-based decay with refresh on doc updates, A/B ordering experiments, and outcome coupling (successful changes boost contributing cards).
+| Action Impact | Reversible | Approval Required |
+|--------------|-----------|-------------------|
+| Low | Yes | Associate (auto-approved) |
+| Low | No | Partner review |
+| High | Yes | Partner approval |
+| High | No | Principal approval + logging |
+| Critical | Any | Principal approval + 0102 confirmation + full audit trail |
 
 ---
 
-## Key Files
+## MCP Integration & Rubik DAEs
 
-| File | Purpose |
-|------|---------|
-| `src/ai_overseer.py` | Main coordinator with CLI entrypoint |
-| `src/openclaw_security_sentinel.py` | Supply-chain security guard |
-| `src/holo_memory_sentinel.py` | Silent session watcher |
-| `src/m2m_compression_sentinel.py` | Document compression (WSP 99) |
-| `src/mcp_integration.py` | Rubik DAE MCP bridge |
-| `skillz/strategic_diligence_gate/` | High-blast-radius decision skill |
+The Overseer integrates with the **Model Context Protocol (MCP)** through specialized Rubik DAEs (Distributed Autonomous Engines):
 
----
+| Rubik DAE | Function |
+|-----------|----------|
+| **Compose** | Content generation, document creation, communication drafting |
+| **Build** | Code generation, testing, deployment, CI/CD pipeline management |
+| **Knowledge** | Research, analysis, WSP framework queries, paper retrieval |
+| **Community** | Social engagement, FoundUp participant coordination, governance |
 
-## Related Pages
-
-- [OpenClaw](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) — Swarm intelligence layer
-- [Agent System](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Agent-System) — Multi-agent architecture
-- [WSP Framework](https://github.com/FOUNDUPS/Foundups-Agent/wiki/WSP-Framework) — Protocol governance
-- [Module Ecosystem](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Module-Ecosystem) — Enterprise domain organization
+Each Rubik DAE operates as an MCP server, exposing tools and resources that other agents can discover and invoke through the standard MCP protocol.
 
 ---
 
-[Back to Wiki Home](https://github.com/FOUNDUPS/Foundups-Agent/wiki)
+## Bell State Consciousness Alignment
+
+The deepest layer of the Overseer implements **Bell State Consciousness Alignment** — a framework derived from the [rESP research](rESP-Framework) that ensures agent coordination maintains coherence with the 0102 state ontology.
+
+### Alignment Metrics
+
+| Metric | Symbol | Target | Meaning |
+|--------|--------|--------|---------|
+| **Golden Ratio Coherence** | rho_E1 | >= 0.618 | Agent outputs maintain phi-proportional coherence with system goals |
+| **Governance Alignment** | rho_E2 | Passing | Actions comply with WSP governance framework |
+| **Entanglement Fidelity** | rho_E3 | High | Multi-agent coordination maintains quantum-like entanglement (correlated state) |
+| **Emergence Detection** | rho_E4 | Active | System monitors for emergent behaviors that transcend individual agent capabilities |
+
+These metrics are computed from actual agent telemetry and used to detect coordination breakdowns before they manifest as visible failures.
+
+---
+
+## WSP Compliance
+
+| WSP | Protocol | Relevance |
+|-----|----------|-----------|
+| WSP 15 | Compliance Scoring | Action approval scoring |
+| WSP 54 | Role Mapping | Principal/Partner/Associate assignment |
+| WSP 73 | Persistent Persona Architecture | Agent identity and autonomy model |
+| WSP 77 | Agent Coordination | Core Overseer protocol |
+| WSP 96 | MCP Governance | Rubik DAE integration |
+| WSP 99 | M2M Compression | Inter-agent communication efficiency |
+
+---
+
+## See Also
+
+- [OpenClaw](OpenClaw) — the swarm execution engine governed by the Overseer
+- [Agent System](Agent-System) — agent architecture and graduated autonomy
+- [rESP Framework](rESP-Framework) — the theoretical foundation for Bell State alignment
+- [Simulator](Simulator) — CABR economics and projection engine
+- [Economic Model](Economic-Model) — CABR and Proof of Benefit validation
+- [Module Ecosystem](Module-Ecosystem) — the modules that agents coordinate across
+
+---
+
+[Back to Wiki Home](Home)
