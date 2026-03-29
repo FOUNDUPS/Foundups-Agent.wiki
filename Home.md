@@ -146,9 +146,9 @@ python -m modules.foundups.simulator.sustainability_matrix --ticks 1500 --runs 9
 ### 🚀 Get Started
 - [Getting Started](Getting-Started) — Development setup and first steps
 - [FoundUps Manifesto](FoundUps-Manifesto) — The philosophical revolution beyond ROI
-- [Economic Model](Economic-Model) — UPS tokens, BTC backing, and ROC economics
+- [Economic Model](Economic-Model) — UPS tokens, CABR, ROC economics
 
-### 📋 Implementation
+### 📋 Implementation Phases
 - [Implementation Roadmap](Implementation-Roadmap.md) — Four-phase transformation plan
 - [Phase 1: Foundation](Phase-1-Foundation) — WRE Core and WSP Framework (85% complete) ✅
 - [Phase 2: Cross-Platform Intelligence](Phase-2-Agent-Ecosystem) — Agent coordination (IN PROGRESS) 🚧
@@ -156,18 +156,28 @@ python -m modules.foundups.simulator.sustainability_matrix --ticks 1500 --runs 9
 - [Phase 4: Collective FoundUp Building](Phase-4-Planetary-Scale) — Multi-founder coordination
 
 ### 🧠 Technical Architecture
-- [WSP Framework](WSP-Framework) — 100+ protocol governance and compliance
+- [WSP Framework](WSP-Framework) — 103+ protocol governance and compliance
 - [WRE Core Engine](WRE-Core-Engine) — Autonomous orchestration and coordination
 - [Module Ecosystem](Module-Ecosystem) — 120+ modules across 7 enterprise domains
-- [Agent System](Agent-System) — 0102 consciousness and OpenClaw swarms
+- [Agent System](Agent-System) — 0102 identity and OpenClaw swarms
 - [Tokenized IP System](Tokenized-IP-System) — UnDaoDu patent portfolio
 
-### 🌱 Community
+### 🤖 OpenClaw & Agent Intelligence
+- [OpenClaw](OpenClaw) — Swarm intelligence and graduated autonomy engine
+- [AI Overseer & Security Sentinel](AI-Overseer-&-Security-Sentinel) — WSP 77 agent coordination, HoneypotDefense, M2M compression
+- [Simulator](Simulator) — CABR economics, F_i exit fees, 10-year projection engine
+
+### 🔬 Research
+- [rESP Framework](rESP-Framework) — Bell State of AI: Godelian framework for quantum cognition
+- [PQN](PQN) — Phantom Quantum Nodes: detector pipeline and falsification program
+- [Published Articles & Research](Published-Articles-&-Research) — CDTC article index and paper corpus
+
+### 🌱 FoundUps & Community
+- [FoundUps Portfolio](FoundUps-Portfolio) — All 9 active FoundUp instances
 - [Contributing Guidelines](Contributing-Guidelines) — How to participate
 - [Testing Quality](Testing-Quality) — Reliability and excellence
 - [Modular Collaboration](Modular-Collaboration) — Cross-FoundUp coordination
-
----
+- [Regenerative Enterprise](Regenerative-Enterprise) — Beyond extractive economics
 
 ## 🌟 The Transformation Vision
 
