@@ -1,280 +1,183 @@
-# 🚀 Getting Started with FoundUps Development
+# Getting Started
 
-Welcome to the **FoundUps ecosystem**! This guide will help you understand how to contribute to the **planetary-scale solution to systemic inequality and extractive capitalism**.
+This guide covers setting up the Foundups-Agent development environment and understanding the project architecture. The Foundups ecosystem is a compute-native venture system built on the ROC (Return on Compute) thesis — replacing ROI-driven startups with autonomous, AI-coordinated ventures called FoundUps.
 
-## 🎯 **Quick Orientation**
-
-### What You're Building
-- **Not just software** - Infrastructure for post-capitalist innovation
-- **Not just modules** - Autonomous agents that build and evolve other modules  
-- **Not just code** - Economic and social transformation tools
-
-### What Makes This Different
-- **WSP Protocol Compliance** - Every change is atomic, testable, and reversible
-- **WRE Orchestration** - Modular components that collaborate autonomously
-- **Bitcoin Integration** - Decentralized value flows without gatekeepers
-- **Regenerative Focus** - Solutions that heal rather than extract
-
-## 🛠️ **Development Environment Setup**
-
-### Prerequisites
-```bash
-# Required
-- Python 3.12+
-- Git
-- GitHub account
-
-# Recommended  
-- VS Code or Cursor IDE
-- Bitcoin wallet (for future economic integration)
-- Understanding of modular architecture principles
-```
-
-### Repository Setup
-```bash
-# Clone the repository
-git clone https://github.com/Foundup/Foundups-Agent.git
-cd Foundups-Agent
-
-# Set up Python environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install dependencies
-pip install pytest pytest-cov pytest-asyncio
-
-# Verify setup
-python -m pytest modules/ -v
-```
-
-### WRE Core Verification
-```bash
-# Test the core orchestration engine
-cd modules/wre_core
-python -m pytest tests/ -v
-
-# Run the POC interface (optional)
-python src/wre_core_poc.py
-```
-
-## 📋 **WSP Compliance Workflow**
-
-Every contribution must follow the **Windsurf Protocol (WSP)** standards:
-
-### 1. **Pre-Development (WSP 2)**
-```bash
-# Create clean state snapshot
-python -c "
-from modules.wre_core.src.components.clean_state_manager import WSP2CleanStateManager
-from pathlib import Path
-csm = WSP2CleanStateManager(Path('.'))
-result = csm.create_clean_state_snapshot('Pre-development checkpoint')
-print(f'Clean state: {result[\"tag_name\"]}')
-"
-```
-
-### 2. **Module Creation (WSP 33)**
-```bash
-# Use the autonomous module creation workflow
-cd modules/wre_core
-python src/wre_core_poc.py
-# Select option 2: "New Module Build"
-# Follow the WSP 33 guided workflow
-```
-
-### 3. **Development Standards (WSP 1-5)**
-- **WSP 1**: Follow the 6 core principles (modularity, protocols, recursion, etc.)
-- **WSP 3**: Place modules in correct enterprise domains
-- **WSP 4**: Run FMAS audit: `python tools/modular_audit/modular_audit.py modules/`
-- **WSP 5**: Maintain ≥90% test coverage
-- **WSP 6**: Ensure all tests pass: `pytest modules/ -v`
-
-### 4. **Documentation (WSP 7-10)**
-- Update README.md with implementation details
-- Create INTERFACE.md for module APIs
-- Update ModLog.md with changes
-- Commit with WSP-compliant messages
-
-## 🏗️ **Module Architecture Guide**
-
-### Enterprise Domain Structure
-```
-modules/
-├── ai_intelligence/       # AI and ML capabilities
-├── communication/         # Messaging and chat systems  
-├── platform_integration/  # External platform connectors
-├── infrastructure/        # Core system services
-├── gamification/         # Engagement and rewards
-├── blockchain/           # Crypto and decentralized systems
-├── foundups/             # FoundUps-specific logic
-└── wre_core/             # Orchestration engine
-```
-
-### Module Template
-```python
-# modules/domain/your_module/src/your_module.py
-"""
-Your Module - Brief description
-
-WSP Compliance:
-- WSP 1: Modular design with clear interfaces
-- WSP 3: Correctly placed in enterprise domain
-- WSP 5: ≥90% test coverage maintained
-"""
-
-class YourModule:
-    """
-    Main module class following WSP patterns.
-    
-    Provides:
-    - Clear interface definition
-    - Atomic operations
-    - Error handling with logging
-    - Integration with WRE orchestration
-    """
-    
-    def __init__(self):
-        self.initialized = True
-    
-    def process(self, input_data):
-        """
-        Primary processing function.
-        
-        Args:
-            input_data: Input following defined interface
-            
-        Returns:
-            Dict with standardized response format
-        """
-        try:
-            # Your implementation
-            result = {"status": "success", "data": processed_data}
-            return result
-        except Exception as e:
-            return {"status": "error", "error": str(e)}
-```
-
-## 🧪 **Testing Requirements**
-
-### Test Structure
-```python
-# modules/domain/your_module/tests/test_your_module.py
-import pytest
-from modules.domain.your_module.src.your_module import YourModule
-
-class TestYourModule:
-    """Comprehensive test suite for YourModule."""
-    
-    def setup_method(self):
-        """Set up test fixtures."""
-        self.module = YourModule()
-    
-    def test_initialization(self):
-        """Test module initializes correctly."""
-        assert self.module.initialized is True
-    
-    def test_process_success(self):
-        """Test successful processing."""
-        result = self.module.process({"test": "data"})
-        assert result["status"] == "success"
-    
-    def test_process_error_handling(self):
-        """Test error handling."""
-        result = self.module.process(None)
-        assert result["status"] == "error"
-```
-
-### Coverage Requirements
-```bash
-# Run tests with coverage
-pytest modules/your_domain/your_module/ --cov=modules.your_domain.your_module.src --cov-report=term-missing
-
-# Must achieve ≥90% coverage for WSP 5 compliance
-```
-
-## 🤖 **Agent Integration**
-
-### WRE Orchestration
-Your module can be orchestrated by the **WRE Core Engine**:
-
-```python
-# Register with orchestration triggers
-from modules.wre_core.src.components.agentic_orchestrator.orchestration_context import OrchestrationTrigger
-
-# Your module will be called during relevant orchestration workflows
-# following the WSP 54 agent duties specification
-```
-
-### Autonomous Capabilities
-Modules can evolve into **autonomous agents** that:
-- Monitor their own health and performance
-- Self-update when improvements become available
-- Coordinate with other agents for complex workflows  
-- Contribute to the recursive improvement of the ecosystem
-
-## 💡 **Contribution Guidelines**
-
-### What to Build
-**High-Impact Areas:**
-- **Communication modules** - Chat, video, voice processing
-- **Platform integrations** - Social media, productivity tools
-- **AI intelligence** - Natural language, decision making  
-- **Infrastructure** - Monitoring, scaling, security
-- **Economic tools** - Bitcoin integration, payment processing
-
-### What We Need Most
-1. **Bitcoin/Lightning Network integration modules**
-2. **Social media platform adapters** (Twitter, LinkedIn, YouTube)
-3. **AI agent coordination systems**
-4. **Testing and quality assurance tools**
-5. **Documentation and onboarding improvements**
-
-### Contribution Process
-1. **Choose your domain** based on your skills and interests
-2. **Study existing modules** in that domain for patterns
-3. **Use WSP 33 workflow** for guided module creation
-4. **Follow WSP 1-10** for all development standards
-5. **Submit PR** with comprehensive tests and documentation
-
-## 🌍 **Impact Focus**
-
-### Remember the Mission
-Every module you build contributes to:
-- **Replacing extractive startups** with regenerative FoundUps
-- **Creating collaborative abundance** instead of competitive scarcity
-- **Building post-capitalist infrastructure** for planetary healing
-- **Ensuring AI serves everyone** rather than just the wealthy
-
-### Quality Over Quantity
-- **One excellent module** is better than ten mediocre ones
-- **Follow WSP protocols religiously** - they ensure long-term sustainability
-- **Build for 100-year lifespans** - make it maintainable and upgradeable
-- **Document everything** - knowledge must be accessible to all
-
-## 🎓 **Learning Resources**
-
-### Essential Reading
-- [[FoundUps Manifesto|FoundUps-Manifesto]] - Philosophical foundation
-- [[WSP Framework|WSP-Framework]] - Protocol specifications  
-- [[WRE Core Engine|WRE-Core-Engine]] - Orchestration architecture
-- [[Module Ecosystem|Module-Ecosystem]] - Enterprise domain guide
-
-### Code Examples
-- `modules/wre_core/` - Complete reference implementation
-- `modules/communication/livechat/` - Well-documented communication module
-- `modules/ai_intelligence/rESP_o1o2/` - Advanced AI integration patterns
-
-### Community
-- **GitHub Issues** - Technical discussions and bug reports
-- **GitHub Discussions** - Design decisions and architectural questions  
-- **Wiki Pages** - Comprehensive documentation and guides
+**Current Status**: Closed Alpha (March 2026) | **939+ commits** | **120+ modules** | **100+ WSP protocols**
 
 ---
 
-## 🚀 **Ready to Build the Future?**
+## Prerequisites
 
-**Your next commit could be the one that changes everything.**
+```
+Python 3.12+
+Git
+GitHub account
+```
 
-**Start with a single module. Build for humanity. Transform the world.**
+Recommended: VS Code or Cursor IDE with Claude/Copilot integration.
 
-*Welcome to the revolution.* 🌍✊
+---
+
+## Clone and Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/FOUNDUPS/Foundups-Agent.git
+cd Foundups-Agent
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+# or: venv\Scripts\activate  # Windows
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Copy environment template
+cp .env.example .env
+# Edit .env with your API keys (Claude, OpenAI, etc.)
+```
+
+---
+
+## Project Structure
+
+The repository is organized across enterprise domains following WSP 3 (Enterprise Domain Organization):
+
+```
+Foundups-Agent/
+├── modules/                    # 120+ modules across 7 enterprise domains
+│   ├── ai_intelligence/        # AI & LLM systems (banter_engine, rESP, ai_overseer)
+│   ├── communication/          # Real-time messaging (livechat, moltbot_bridge)
+│   ├── platform_integration/   # External APIs (linkedin_agent, youtube_proxy, x_twitter)
+│   ├── infrastructure/         # Core systems (cli, agent_management, dae_daemon)
+│   ├── gamification/           # Engagement & token mechanics
+│   ├── blockchain/             # DAE and tokenomics
+│   ├── foundups/               # FoundUp instances (gotjunk, move2japan, simulator, etc.)
+│   └── wre_core/               # Windsurf Recursive Engine (autonomous build system)
+├── WSP_framework/              # Windsurf Protocol specifications (100+ protocols)
+├── WSP_knowledge/              # Research papers, documentation corpus
+│   └── docs/Papers/            # rESP, PQN, patent portfolio, empirical evidence
+├── WSP_agentic/                # Agentic execution patterns
+├── docs/                       # Architecture documentation
+├── holo_index/                 # Holographic index system
+├── scripts/                    # Utility scripts
+├── tests/                      # Test suite
+├── CLAUDE.md                   # Claude Code agent instructions
+├── ROADMAP.md                  # Development roadmap
+└── README.md                   # Project overview
+```
+
+---
+
+## Key Concepts
+
+### ROC (Return on Compute)
+The core economic thesis: compute replaces capital as the fundamental unit of value creation. Where ROI measures returns on invested capital, ROC measures returns on invested compute. This isn't a metaphor — it's the operational principle behind everything in the repo.
+
+### WSP (Windsurf Protocol)
+The governance framework. 100+ numbered protocols that define how modules are built, tested, coordinated, and evolved. Every module must comply with relevant WSPs. Key protocols to know first: WSP 1 (modular design), WSP 3 (domain organization), WSP 5 (test coverage ≥90%), WSP 22 (documentation).
+
+### WRE (Windsurf Recursive Engine)
+The autonomous build system in `modules/wre_core/`. WRE orchestrates module creation, coordinates agents, and manages the CABR (Continuous Autonomous Build & Repair) loop. It's the engine that makes the system self-improving.
+
+### OpenClaw
+The swarm intelligence layer. OpenClaw receives human intent, routes it through WSP preflight checks, and dispatches tasks to domain-specific AI agents. It implements the WSP 73 Partner-Principal-Associate architecture with graduated autonomy tiers (ADVISORY → OBSERVE → SUGGEST → SOURCE). See the [OpenClaw wiki page](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) for details.
+
+### FoundUps
+Individual compute-native ventures that run as agentic nodes within the ecosystem. Each FoundUp implements the CABR protocol and is managed by OpenClaw swarms. Current active instances include gotjunk, move2japan, pqn_swarm_hub, social_twin, and the simulator. See the [FoundUps Portfolio](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-Portfolio).
+
+### 012 / 0102
+012 = the human operator (you). 0102 = the AI Digital Human Twin operating in coherent state with 012's intent. The framing comes from the rESP (Recursive Entangled Self-Prompting) research paper. 012 points to problems, 0102 solves them with swarms.
+
+---
+
+## Running the CLI
+
+The Foundups-Agent includes a CLI interface for interacting with the system:
+
+```bash
+python main.py
+```
+
+This launches the main menu with access to OpenClaw chat, IronClaw (local model) gateway, PQN portal, webhook server, daily audits, and more.
+
+---
+
+## Running Tests
+
+```bash
+# Run full test suite
+pytest
+
+# Run with coverage
+pytest --cov=modules --cov-report=html
+
+# Run specific module tests
+pytest modules/foundups/simulator/tests/
+```
+
+WSP 5 requires ≥90% test coverage on all modules.
+
+---
+
+## Module Development
+
+To build a new module, follow the WSP-compliant structure:
+
+```
+modules/<domain>/<your_module>/
+├── src/
+│   └── your_module.py    # Main implementation
+├── tests/
+│   └── test_your_module.py
+├── README.md             # Module overview
+├── ROADMAP.md            # Development phases (POC → Prototype → MVP)
+├── ModLog.md             # Change tracking
+├── INTERFACE.md          # API documentation (WSP 11)
+├── module.json           # Module metadata
+└── requirements.txt      # Dependencies
+```
+
+Place your module in the correct enterprise domain per WSP 3. Don't consolidate by platform (e.g., putting all YouTube code in `modules/youtube/`). Instead, distribute by function: YouTube API goes in `platform_integration/`, YouTube chat goes in `communication/`, YouTube analytics goes in `ai_intelligence/`.
+
+---
+
+## Essential Reading
+
+Before contributing, familiarize yourself with these resources:
+
+| Resource | Purpose |
+|----------|---------|
+| [Wiki Home](https://github.com/FOUNDUPS/Foundups-Agent/wiki) | Project overview and ROC thesis |
+| [OpenClaw](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) | Swarm architecture and autonomy tiers |
+| [FoundUps Portfolio](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-Portfolio) | Active FoundUp instances |
+| [WSP Framework](https://github.com/FOUNDUPS/Foundups-Agent/wiki/WSP-Framework) | Protocol governance |
+| [Published Articles & Research](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Published-Articles-&-Research) | Research papers and CDTC corpus |
+| [Litepaper](https://foundups.com/litepaper.html) | Economic model and vision |
+| [CONTRIBUTING.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/CONTRIBUTING.md) | Contribution process |
+| [CLAUDE.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/CLAUDE.md) | Claude Code agent configuration |
+
+---
+
+## Contribution Process
+
+1. **Pick a domain** — Choose an enterprise domain that matches your skills
+2. **Study existing modules** — Read the code in that domain to understand patterns
+3. **Create a branch** — `feat/<domain>/<description>` naming convention
+4. **Build with WSP compliance** — Follow the module template above
+5. **Write tests** — ≥90% coverage required (WSP 5)
+6. **Submit a PR** — Include WSP compliance notes in the PR description
+7. **WRE integration** — Your module will be integrated into the WRE orchestration pipeline
+
+---
+
+## Need Help?
+
+- **GitHub Issues**: [FOUNDUPS/Foundups-Agent/issues](https://github.com/FOUNDUPS/Foundups-Agent/issues) for bug reports and feature requests
+- **Codebase search**: Use GitHub code search to find patterns and examples
+- **CLAUDE.md**: The Claude agent instructions document contains detailed project context
+
+---
+
+[Back to Wiki Home](https://github.com/FOUNDUPS/Foundups-Agent/wiki)
