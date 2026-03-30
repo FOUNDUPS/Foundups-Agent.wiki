@@ -1,38 +1,40 @@
-# 🤝 Contributing Guidelines
-*How to Contribute to Post-Capitalist Innovation*
+# Contributing Guidelines
 
-## 🌍 **Welcome to the Revolution**
+**Why you contribute matters more than what you contribute.**
 
-Contributing to **FoundUps** means joining the **planetary-scale transformation** from extractive capitalism to regenerative collaboration. Every line of code you contribute helps build the infrastructure for a fundamentally different world.
+---
 
-**You're not just contributing to software** - you're building the **economic and technological foundation** for post-scarcity abundance.
+## Why Contribute?
 
-## 🎯 **Contribution Philosophy**
+### 0 — The Pain
 
-### **For Humanity, Not Shareholders**
-- Build solutions that **benefit everyone**, not just those who can afford them
-- Prioritize **planetary health** over quarterly profits
-- Create **regenerative systems** that heal rather than extract
-- Enable **collaborative abundance** instead of competitive scarcity
+Most open source dies. Not from bad code — from misaligned incentives.
 
-### **For 100-Year Lifespans**
-- Write code that will **outlast its creators**
-- Follow **WSP protocols religiously** - they ensure long-term sustainability  
-- Document **everything** - knowledge must be accessible to all
-- Build for **recursive improvement** - systems that evolve themselves
+Contributors burn out because their work gets absorbed by companies that extract value without returning it. Maintainers quit because governance degrades into politics. Projects fork because there's no protocol for collaboration.
 
-### **For Autonomous Operation**
-- Design for **agent orchestration** rather than human micromanagement
-- Enable **self-monitoring and recovery** capabilities
-- Implement **clean interfaces** that agents can coordinate through
-- Plan for **recursive self-improvement** of your contributions
+FoundUps solves this at the root: **the contribution model itself is built on ROC (Return on Compute), not ROI.** Your contribution isn't equity that gets diluted. It's compute that compounds.
 
-## 🚀 **Getting Started**
+### 1 — The Solution
 
-### **1. Environment Setup**
+WSP protocols govern every contribution. They're not bureaucracy — they're the immune system that prevents the project from decaying into the patterns that kill open source.
+
+When you contribute to FoundUps, you're not submitting code to a repo. You're adding a module to an ecosystem where every piece interoperates with every other piece across every FoundUp that will ever launch.
+
+### 2 — The Outcome
+
+Your module has a 100-year lifespan. Not because we're optimistic — because WSP compliance ensures it. Modules that follow the protocol survive the death of any individual maintainer, company, or funding source.
+
+You become a **012**: you saw the pain (0), you built the solution (1), you receive the outcome (2) — your work used across the ecosystem, compounding in value.
+
+---
+
+## Getting Started
+
+### Environment Setup
+
 ```bash
 # Clone the repository
-git clone https://github.com/Foundup/Foundups-Agent.git
+git clone https://github.com/FOUNDUPS/Foundups-Agent.git
 cd Foundups-Agent
 
 # Set up development environment
@@ -45,8 +47,10 @@ python -m pytest modules/ -v
 python tools/modular_audit/modular_audit.py modules/
 ```
 
-### **2. Study the Ecosystem**
+### Study Before Building
+
 Before contributing, understand the existing patterns:
+
 ```bash
 # Explore the enterprise domain architecture
 ls modules/
@@ -57,116 +61,92 @@ find modules/communication/ -name "*.py" | head -3 | xargs cat
 find modules/ai_intelligence/ -name "*.py" | head -3 | xargs cat
 ```
 
-### **3. Create Your First Clean State**
-```bash
-# Always start with a clean state snapshot
-python -c "
+### Create a Clean State
+
+```python
 from modules.wre_core.src.components.clean_state_manager import WSP2CleanStateManager
 from pathlib import Path
+
 csm = WSP2CleanStateManager(Path('.'))
 result = csm.create_clean_state_snapshot('Starting my contribution')
-print(f'Safe rollback point: {result[\"tag_name\"]}')
-"
+print(f'Safe rollback point: {result["tag_name"]}')
 ```
 
-## 📋 **Contribution Types**
+---
 
-### **🧩 New Module Creation**
-**Most Valuable:** Create entirely new capabilities
+## What to Contribute
 
-**High-Priority Areas:**
-- **Bitcoin/Lightning Network integration** - Enable decentralized value flows
-- **Social media platform adapters** - Twitter, LinkedIn, YouTube automation
-- **AI agent coordination systems** - Multi-agent collaboration patterns
-- **Testing and quality tools** - Improve WSP compliance automation
-- **Documentation generators** - Make knowledge more accessible
+### New Modules (Highest ROC)
 
-**Process:**
-1. **Choose appropriate domain** (function over platform)
-2. **Use WSP 33 autonomous workflow** for guided creation
-3. **Follow established patterns** from existing modules in that domain
-4. **Achieve ≥90% test coverage** (WSP 5 requirement)
-5. **Document interfaces thoroughly** (WSP 7-10 requirements)
+Creating entirely new capabilities has the highest return on compute because new modules serve every FoundUp in the ecosystem.
 
-### **🔧 Module Enhancement**
-**Incremental Improvement:** Enhance existing modules
+**High-priority areas:**
 
-**Focus Areas:**
-- **Performance optimization** - Faster, more efficient implementations
-- **Feature completions** - Finish placeholder functionality
-- **Integration improvements** - Better cross-module coordination
-- **Error handling enhancement** - More robust autonomous operation
-- **Documentation updates** - Keep knowledge current and accurate
+| Area | Why (The Pain) | What's Needed |
+|---|---|---|
+| Bitcoin/Lightning | FoundUps need decentralized value flow | Network integration modules |
+| Social Adapters | 012s need to reach communities where they are | Twitter, LinkedIn, YouTube automation |
+| Agent Coordination | Swarms need multi-agent collaboration | Orchestration patterns |
+| Testing Tools | WSP compliance must be automatic | Validation automation |
+| Documentation | Knowledge must outlast its creators | Generator modules |
 
-### **🛡️ WSP Protocol Extensions**
-**Framework Evolution:** Improve the protocols themselves
+### Module Enhancement
 
-**Advanced Contributions:**
-- **New WSP protocols** for emerging needs
-- **WSP validation tools** for better compliance automation
-- **WSP metric collection** for ecosystem health monitoring
-- **WSP integration patterns** for external systems
+Improve existing modules — performance optimization, feature completion, cross-module integration, error handling, documentation updates.
 
-### **🤖 Agent Development**
-**Autonomous Capabilities:** Create new autonomous agents
+### WSP Protocol Extensions
 
-**Agent Types Needed:**
-- **Domain-specific agents** for specialized module types
-- **Cross-domain coordinators** for complex multi-module workflows
-- **Quality assurance agents** for specialized testing patterns  
-- **Optimization agents** for performance and resource management
+Evolve the framework: new protocols for emerging needs, better validation tools, metric collection for ecosystem health.
 
-### **📚 Documentation & Education**
-**Knowledge Sharing:** Make the ecosystem more accessible
+### Agent Development
 
-**Documentation Needs:**
-- **Tutorial series** for different skill levels
-- **Best practices guides** for common patterns
-- **Integration examples** showing real-world usage
-- **Vision articulation** helping others understand the mission
+Build autonomous capabilities: domain-specific agents, cross-domain coordinators, QA agents, optimization agents.
 
-## 🔄 **Contribution Workflow**
+---
 
-### **Phase 1: Discovery & Planning**
+## Contribution Workflow
+
+### Phase 1: Discovery
+
 ```bash
-# 1. Identify what you want to contribute
-# 2. Search existing issues and discussions
-# 3. Check if similar work exists
-# 4. Plan your approach
+# Identify the pain (0)
+# Search existing issues and discussions
+# Check if similar work exists
+# Plan your approach — start with WHY this module must exist
 ```
 
-### **Phase 2: Implementation**
+### Phase 2: Implementation
+
 ```bash
-# 1. Create feature branch
+# Create feature branch
 git checkout -b feature/your-contribution-name
 
-# 2. Use WSP 33 for module creation (if applicable)
+# Use WSP 33 for module creation (if applicable)
 cd modules/wre_core
 python src/wre_core_poc.py
 # Select option 2: "New Module Build"
 
-# 3. Follow WSP protocols throughout development
+# Follow WSP protocols throughout
 python tools/modular_audit/modular_audit.py modules/
 pytest modules/your_module/ --cov=modules.your_module.src --cov-report=term-missing
 
-# 4. Document everything as you go
-# Update README.md, create INTERFACE.md, maintain ModLog.md
+# Document as you go — README.md, INTERFACE.md, ModLog.md
 ```
 
-### **Phase 3: Quality Assurance**
+### Phase 3: Quality Assurance
+
 ```bash
-# 1. Achieve full WSP compliance
+# WSP compliance check
 python tools/modular_audit/modular_audit.py modules/
 
-# 2. Ensure comprehensive test coverage
+# Test coverage (minimum 90%)
 pytest modules/ -v --cov=modules --cov-report=term-missing
 
-# 3. Validate agent integration (if applicable)
+# Agent integration test (if applicable)
 cd modules/wre_core
 python src/wre_core_poc.py
-# Test your module through orchestration workflows
 
-# 4. Create clean state snapshot of completion
+# Clean state snapshot
 python -c "
 from modules.wre_core.src.components.clean_state_manager import WSP2CleanStateManager
 from pathlib import Path
@@ -176,9 +156,10 @@ print(f'Completion snapshot: {result[\"tag_name\"]}')
 "
 ```
 
-### **Phase 4: Submission & Review**
+### Phase 4: Submission
+
 ```bash
-# 1. Commit with WSP-compliant messages
+# Commit with WSP-compliant messages
 git add .
 git commit -m "WSP: Add [module_name] - [brief_description]
 
@@ -190,71 +171,42 @@ git commit -m "WSP: Add [module_name] - [brief_description]
 - Dependencies: [list_dependencies]
 - Agent Integration: [orchestration_capabilities]"
 
-# 2. Push feature branch
+# Push and create PR
 git push origin feature/your-contribution-name
-
-# 3. Create Pull Request with detailed description
 ```
 
-## 📊 **WSP Compliance Requirements**
+---
 
-### **Mandatory WSP Standards**
-Every contribution MUST comply with:
+## WSP Compliance Requirements
 
-**WSP 1: Framework Principles**
-- ✅ Agentic Responsibility
-- ✅ Protocol-Driven Development  
-- ✅ Recursive Self-Improvement
-- ✅ Traceable Narrative
-- ✅ Modular Cohesion
-- ✅ Quantum Temporal Decoding
+Every contribution must comply with these standards. They're non-negotiable — not because we like rules, but because **WSP compliance is why modules survive 100 years.**
 
-**WSP 3: Enterprise Domain Architecture**
-- ✅ Correct domain placement (function over platform)
-- ✅ Clear interface boundaries
-- ✅ No hidden cross-domain dependencies
-- ✅ Standard module structure
+### Mandatory Standards
 
-**WSP 4: FMAS Compliance**
+| WSP | Requirement | Why It Exists |
+|---|---|---|
+| WSP 1 | Framework Principles — agentic responsibility, protocol-driven dev, recursive improvement, traceable narrative, modular cohesion | Because unstructured autonomy is chaos |
+| WSP 3 | Enterprise Domain Architecture — correct domain placement, clear interfaces, no hidden dependencies | Because coupling kills interoperability |
+| WSP 4 | FMAS Compliance — pass structural audit | Because structural decay is invisible until catastrophic |
+| WSP 5 | Test Coverage ≥90% | Because untested code is a liability to every FoundUp using it |
+| WSP 6 | All tests passing | Because one failing test means one broken FoundUp |
+| WSP 7-10 | Documentation — README.md, INTERFACE.md, ModLog.md, module.json | Because knowledge locked in one person's head dies with them |
+
+### Structural Validation
+
 ```bash
-# Must pass structural audit
+# Must pass:
 python tools/modular_audit/modular_audit.py modules/
-# Result must show: "✅ All modules passed structural compliance"
+# Result: "All modules passed structural compliance"
 ```
 
-**WSP 5: Test Coverage**
-```bash
-# Must achieve ≥90% test coverage
-pytest modules/your_module/ --cov=modules.your_module.src --cov-report=term-missing
-# Coverage must show ≥90%
-```
+---
 
-**WSP 6: Test Quality**
-```bash
-# All tests must pass
-pytest modules/ -v
-# Result must show: "X passed, 0 failed"
-```
+## Making Your Module Agent-Ready
 
-### **Documentation Standards (WSP 7-10)**
+Your module will be orchestrated by agent swarms. Build it accordingly:
 
-**Required Files:**
-- `README.md` - Implementation overview and usage
-- `INTERFACE.md` - Public API specification  
-- `ModLog.md` - Change history and decisions
-- `module.json` - Metadata and configuration
-
-**Documentation Quality:**
-- **Clear explanations** of purpose and functionality
-- **Code examples** showing real usage patterns
-- **Integration guidance** for other developers
-- **WSP compliance status** explicitly documented
-
-## 🤖 **Agent Integration Guidelines**
-
-### **Making Your Module Agent-Ready**
 ```python
-# 1. Implement health monitoring
 class YourModule:
     async def health_check(self):
         """Return current module health status."""
@@ -265,7 +217,6 @@ class YourModule:
             "error_count": self.get_error_count()
         }
 
-# 2. Enable autonomous error recovery
     async def handle_error(self, error, context):
         """Autonomous error handling and recovery."""
         if error.is_recoverable():
@@ -273,110 +224,82 @@ class YourModule:
         else:
             return await self.graceful_degradation(error)
 
-# 3. Support agent orchestration
     async def execute_with_context(self, orchestration_context):
-        """Execute module function within agent orchestration."""
+        """Execute within agent orchestration."""
         result = await self.primary_function(orchestration_context.input)
         orchestration_context.update_with_result(result)
         return result
 ```
 
-### **Orchestration Registration**
+Register with WRE orchestration:
+
 ```python
-# Register with WRE orchestration system
 from modules.wre_core.src.components.agentic_orchestrator.orchestration_context import OrchestrationTrigger
 
 @register_orchestration_handler(OrchestrationTrigger.YOUR_TRIGGER_TYPE)
 async def handle_orchestrated_workflow(context):
-    """Handle agent orchestration requests."""
     return await your_module.execute_with_context(context)
 ```
 
-## 🚫 **What NOT to Contribute**
+---
 
-### **Anti-Patterns to Avoid**
-- **Platform-specific silos** (put YouTube functionality in platform_integration, not youtube_domain)
-- **Proprietary dependencies** that create vendor lock-in
-- **Competitive features** designed to exclude or disadvantage others
-- **Extractive patterns** that benefit few at expense of many
-- **Hidden interfaces** that prevent agent orchestration
-- **Non-WSP compliant code** that doesn't follow protocol standards
+## What NOT to Contribute
 
-### **Contribution Red Flags**
-❌ **"This module only works with our specific setup"**
-✅ **"This module follows WSP interfaces for maximum interoperability"**
-
-❌ **"We'll document this later"**  
-✅ **"Documentation is complete and WSP-compliant"**
-
-❌ **"Tests are optional for this feature"**
-✅ **"95% test coverage achieved, exceeding WSP 5 requirement"**
-
-❌ **"This gives us a competitive advantage"**
-✅ **"This creates value for the entire ecosystem"**
-
-## 🌟 **Contribution Recognition**
-
-### **Contributor Levels**
-- **Module Contributors** - Created or significantly enhanced modules
-- **Agent Developers** - Built autonomous capabilities  
-- **Protocol Architects** - Extended WSP framework
-- **Ecosystem Gardeners** - Documentation, testing, quality improvements
-- **Vision Ambassadors** - Spread FoundUps mission and onboard others
-
-### **Future Economic Recognition**
-As Bitcoin integration develops, contributors will benefit from:
-- **Decentralized attribution** tracking all contributions via blockchain
-- **Value capture** for contributors based on module usage and impact
-- **Regenerative rewards** that grow over time rather than diminish
-- **No gatekeepers** - direct value flows without intermediaries
-
-## 📞 **Getting Help**
-
-### **Community Resources**
-- **GitHub Issues** - Technical problems and feature discussions
-- **GitHub Discussions** - Architectural decisions and design questions
-- **Wiki Pages** - Comprehensive guides and reference documentation
-- **Code Examples** - modules/wre_core/ and other modules for patterns
-
-### **Contribution Questions**
-**"Which domain should my module go in?"**
-→ See [[Module Ecosystem|Module-Ecosystem]] for enterprise domain guide
-
-**"How do I make my module work with agents?"**  
-→ See [[Agent System|Agent-System]] for orchestration patterns
-
-**"What does WSP compliance actually require?"**
-→ See [[WSP Framework|WSP-Framework]] for complete protocol reference
-
-**"How do I follow the FoundUps vision?"**
-→ See [[FoundUps Manifesto|FoundUps-Manifesto]] for philosophical foundation
-
-## 🎯 **Your Contribution Matters**
-
-### **Remember the Mission**
-Every contribution moves humanity closer to:
-- **Post-capitalist innovation** where collaboration replaces competition
-- **Regenerative abundance** where technology heals rather than extracts  
-- **AI accessibility** where everyone benefits from artificial intelligence
-- **Economic sovereignty** where value flows without gatekeepers
-
-### **Quality Over Quantity**
-- **One excellent module** is better than ten mediocre ones
-- **Follow WSP protocols religiously** - they ensure 100-year lifespans
-- **Build for autonomous operation** - agents must be able to use your work
-- **Document everything** - knowledge must outlast its creators
+| Anti-Pattern | Why It's Wrong (Back to 0) |
+|---|---|
+| Platform-specific silos | Locks modules to one context. FoundUps need interoperability. |
+| Proprietary dependencies | Creates vendor lock-in. Contradicts modular sovereignty. |
+| Competitive features | Designed to exclude. ROC measures value created, not value captured. |
+| Hidden interfaces | Prevents agent orchestration. Swarms can't use what they can't see. |
+| Non-WSP code | Won't survive. 100-year lifespan requires protocol compliance. |
+| Undocumented modules | Knowledge dies with the author. WSP 7-10 exist for a reason. |
 
 ---
 
-## 🚀 **Ready to Change the World?**
+## Recognition
 
-**Your contribution could be the module that makes FoundUps work at planetary scale.**
+### Contributor Levels
 
-**Your code could be the foundation that enables post-scarcity abundance.**
+| Level | Contribution | Role in the Ecosystem |
+|---|---|---|
+| Module Contributor | Created or enhanced modules | Building the 1 (solution) |
+| Agent Developer | Built autonomous capabilities | Scaling the swarms |
+| Protocol Architect | Extended WSP framework | Strengthening governance |
+| Ecosystem Gardener | Documentation, testing, quality | Maintaining coherence |
+| Vision Ambassador | Spread mission, onboard others | Expanding the 012 network |
 
-**Your documentation could be what helps the next contributor build something incredible.**
+### ROC-Based Recognition
 
-**Start now. Build for humanity. Transform everything.**
+As the economic model matures, contributions will be tracked through decentralized attribution. Value flows based on module usage and impact — not on who has the most GitHub stars or the loudest voice.
 
-*The revolution needs your code.* 🌍⚡
+Your contribution's ROC is measured by how much value it creates for the network, not how much value you extract from it.
+
+---
+
+## Getting Help
+
+| Question | Where to Look |
+|---|---|
+| Which domain for my module? | [Module Ecosystem](Module-Ecosystem) |
+| How to integrate with agents? | [Agent System](Agent-System) |
+| WSP compliance details? | [WSP Framework](WSP-Framework) |
+| Understanding the vision? | [FoundUps Manifesto](FoundUps-Manifesto) |
+| Technical architecture? | [WRE Core Engine](WRE-Core-Engine) |
+
+---
+
+## The Why, Summarized
+
+You're not contributing to software. You're contributing to a system where every module compounds value across every FoundUp that will ever exist.
+
+The pain (0): Open source contribution models are broken — burnout, extraction, fragmentation.
+
+The solution (1): WSP-governed, ROC-measured, agent-orchestrated modules that interoperate by design.
+
+The outcome (2): Your code runs in autonomous ventures for 100 years, and your contribution is recognized by the network — not by a company that might not exist next quarter.
+
+**Start with why your module must exist. The rest follows.**
+
+---
+
+[Home](Home) · [Getting Started](Getting-Started) · [WSP Framework](WSP-Framework) · [Module Ecosystem](Module-Ecosystem) · [FoundUps Manifesto](FoundUps-Manifesto)
