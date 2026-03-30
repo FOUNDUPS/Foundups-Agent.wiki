@@ -9,27 +9,27 @@ The FoundUps Simulator is the visual simulation engine for the autonomous FoundU
 
 ## CABR: Consensus-Driven Autonomous Benefit Rate
 
-CABR (also referenced as Collective Autonomous Benefit Rate) is the core economic metric of the FoundUps ecosystem. It represents the rate at which autonomous agents generate measurable benefit for ecosystem participants.
+CABR (also referenced as Collective Autonomous Benefit Rate) is the core economic metric of the FoundUps ecosystem. It represents the rate at which autonomous agents generate measurable benefit for ecosystem stakeholders.
 
 The conceptual model: **CABR = pipe size (flow rate)**, while **PoB (Proof of Benefit) validation = valve**. The pipe determines maximum throughput capacity; the valve ensures only validated benefit flows through.
 
-CABR is not a static interest rate — it is dynamically computed from actual ecosystem activity: build tasks completed, UPS tokens circulated, FoundUp instances launched, and participant engagement metrics. The simulator models CABR trajectories under different growth assumptions to validate that the economic model remains sustainable across market conditions.
+CABR is not a static interest rate — it is dynamically computed from actual ecosystem activity: build tasks completed, UPS tokens circulated, FoundUp instances launched, and stakeholder engagement metrics. The simulator models CABR trajectories under different growth assumptions to validate that the economic model remains sustainable across market conditions.
 
 ---
 
 ## F_i Exit Fee System
 
-The F_i Exit Fee System protects the ecosystem from extractive behavior — specifically, participants who accumulate UPS tokens and then dump them without contributing sustained value. The simulator models 5 distinct fee structures:
+The F_i Exit Fee System protects the ecosystem from extractive behavior — specifically, stakeholders who accumulate UPS tokens and then dump them without contributing sustained value. The simulator models 5 distinct fee structures:
 
 | Fee Model | Mechanism | Average Fee | Use Case |
 |-----------|-----------|------------|----------|
 | **Flat** | Fixed percentage on all exits | Fixed | Simple, predictable |
 | **Tiered** | Rate increases with exit size | Progressive | Discourages large dumps |
 | **Time-Based** | Rate decreases with holding duration | Vesting-like | Rewards long-term commitment |
-| **Activity-Based** | Rate decreases with contribution history | Merit-based | Rewards active participants |
+| **Activity-Based** | Rate decreases with contribution history | Merit-based | Rewards active stakeholders |
 | **HYBRID** | Combines time + activity + size factors | ~22.4% avg | **Recommended** — captures 25.7% of miner dumps |
 
-The HYBRID model is the recommended default because it balances three defensive vectors simultaneously: it penalizes short holding periods (time), low contribution (activity), and large exit volumes (size). Simulations show it captures approximately 25.7% of value from extractive "miner dump" scenarios while imposing minimal friction on genuine long-term participants.
+The HYBRID model is the recommended default because it balances three defensive vectors simultaneously: it penalizes short holding periods (time), low contribution (activity), and large exit volumes (size). Simulations show it captures approximately 25.7% of value from extractive "miner dump" scenarios while imposing minimal friction on genuine long-term stakeholders.
 
 ---
 
@@ -45,7 +45,7 @@ The simulator generates hardened 10-year revenue projections across three confid
 
 Revenue projections decompose into three fee streams: gross revenue (total UPS circulation), protocol fees (WSP framework maintenance), and platform fees (infrastructure and compute costs). Each stream is projected independently across all three confidence lanes, producing a 3x3 matrix of projection outputs.
 
-The projections are "hardened" in the sense that they account for known failure modes: participant churn curves, token velocity decay, seasonal activity patterns, and black swan shock absorbers. The simulator does not produce single-point forecasts — it produces ranges with explicit confidence intervals.
+The projections are "hardened" in the sense that they account for known failure modes: stakeholder churn curves, token velocity decay, seasonal activity patterns, and black swan shock absorbers. The simulator does not produce single-point forecasts — it produces ranges with explicit confidence intervals.
 
 ---
 
@@ -59,8 +59,8 @@ open → claimed → submitted → verified → paid
 
 | Stage | Description |
 |-------|-------------|
-| **open** | Task posted to the ecosystem — available for any qualified agent or participant |
-| **claimed** | Agent or participant has claimed the task — work in progress |
+| **open** | Task posted to the ecosystem — available for any qualified agent or stakeholder |
+| **claimed** | Agent or stakeholder has claimed the task — work in progress |
 | **submitted** | Work completed and submitted for review |
 | **verified** | Work passes PoB (Proof of Benefit) validation — confirmed to deliver value |
 | **paid** | UPS tokens transferred to the contributor — task lifecycle complete |
@@ -121,11 +121,11 @@ F_0 (the root FoundUp — the ecosystem itself) is the only source of investment
 
 ### Subscription Accrual
 
-Subscriptions accrue at **200 UPS/term**. Participants who subscribe to the ecosystem receive a steady flow of UPS tokens that they can allocate to FoundUps they believe in, contribute as build task bounties, or accumulate for governance weight.
+Subscriptions accrue at **200 UPS/term**. stakeholders who subscribe to the ecosystem receive a steady flow of UPS tokens that they can allocate to FoundUps they believe in, contribute as build task bounties, or accumulate for governance weight.
 
 ### Proto-Stage Bidding
 
-Proto-stage FoundUps can accept UPS bids for MVP pre-launch. This creates a prediction market dynamic where participants signal confidence in specific FoundUps by committing UPS tokens before the FoundUp has reached MVP stage.
+Proto-stage FoundUps can accept UPS bids for MVP pre-launch. This creates a prediction market dynamic where stakeholders signal confidence in specific FoundUps by committing UPS tokens before the FoundUp has reached MVP stage.
 
 ---
 
@@ -133,7 +133,7 @@ Proto-stage FoundUps can accept UPS bids for MVP pre-launch. This creates a pred
 
 ### Subscription Tiers
 
-012 participants are bootstrapped as subscription accounts across four tiers:
+012 stakeholders are bootstrapped as subscription accounts across four tiers:
 
 | Tier | Level | UPS Allocation |
 |------|-------|---------------|
@@ -142,15 +142,15 @@ Proto-stage FoundUps can accept UPS bids for MVP pre-launch. This creates a pred
 | **Builder** | Contributing | Builder-tier allocation |
 | **Founder** | Governance | Maximum allocation |
 
-Monthly rollovers ensure unused allocation doesn't expire — it accumulates, giving long-term participants increasing economic weight.
+Monthly rollovers ensure unused allocation doesn't expire — it accumulates, giving long-term stakeholders increasing economic weight.
 
 ### 0102 Allocation Batches
 
-The 0102 system processes allocation in batches, ensuring fair distribution across all active participants within each billing cycle. Batch processing prevents front-running and ensures that allocation order doesn't create unfair advantages.
+The 0102 system processes allocation in batches, ensuring fair distribution across all active stakeholders within each billing cycle. Batch processing prevents front-running and ensures that allocation order doesn't create unfair advantages.
 
 ### pAVS Telemetry
 
-The simulator integrates pAVS (participant Autonomous Value Score) telemetry to track individual participant contribution metrics. pAVS feeds back into CABR computation, creating a closed-loop system where individual contribution directly influences ecosystem-wide benefit rates.
+The simulator integrates pAVS (stakeholder Autonomous Value Score) telemetry to track individual stakeholder contribution metrics. pAVS feeds back into CABR computation, creating a closed-loop system where individual contribution directly influences ecosystem-wide benefit rates.
 
 ---
 
