@@ -9,7 +9,7 @@ The Foundups-Agent repository contains **120+ modules** organized across **7 ent
 ### AI Intelligence (`modules/ai_intelligence/`)
 AI and LLM systems that provide cognitive capabilities across the ecosystem.
 
-**Key modules**: banter_engine (AI response generation), multi_agent_system (agent coordination), rESP_o1o2 (quantum consciousness framework), ai_overseer (security and compliance oversight including OpenClaw Security Sentinel).
+**Key modules**: banter_engine (AI response generation), multi_agent_system (agent coordination), rESP_o1o2 (quantum state awareness framework), ai_overseer (security and compliance oversight including OpenClaw Security Sentinel).
 
 ### Communication (`modules/communication/`)
 Real-time messaging, chat processing, and dialogue management.
