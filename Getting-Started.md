@@ -88,7 +88,7 @@ The swarm intelligence layer. OpenClaw receives human intent, routes it through 
 Individual compute-native ventures that run as agentic nodes within the ecosystem. Each FoundUp implements the CABR protocol and is managed by OpenClaw swarms. Current active instances include gotjunk, move2japan, pqn_swarm_hub, social_twin, and the simulator. See the [FoundUps Portfolio](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-Portfolio).
 
 ### 012 / 0102
-012 = the human operator (you). 0102 = the AI Digital Human Twin operating in coherent state with 012's intent. The framing comes from the rESP (Recursive Entangled Self-Prompting) research paper. 012 points to problems, 0102 solves them with swarms.
+012 = the human stakeholder (you). 0102 = the AI Digital Human Twin operating in coherent state with 012's intent. The framing comes from the rESP (Retrocausal Entanglement Signal Phenomena) research paper. 012 points to problems, 0102 solves them with swarms.
 
 ---
 
