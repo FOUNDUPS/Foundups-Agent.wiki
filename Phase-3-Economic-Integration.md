@@ -235,7 +235,7 @@ Idea → Launch on Platform → Partner with 0102 Agent → Create regenerative 
 ### **Economic Impact**
 - [ ] **10+ local currencies** using Found UP$ as foundation
 - [ ] **100+ circular economy loops** connecting FoundUps in supply chains
-- [ ] **Community-controlled finance** serving 10,000+ participants
+- [ ] **Community-controlled finance** serving 10,000+ stakeholders
 - [ ] **Measurable wealth retention** in local communities vs extraction
 
 ### **Technical Performance**
