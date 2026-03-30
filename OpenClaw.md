@@ -1,6 +1,6 @@
 # OpenClaw
 
-OpenClaw is the swarm intelligence layer of the Foundups ecosystem — the interface through which 012 (human operators) direct compute toward problems and 0102 (AI agents) solve them using coordinated multi-agent swarms. OpenClaw is referenced across 100+ files in the Foundups-Agent codebase and represents the operational execution layer for the ROC (Return on Compute) thesis.
+OpenClaw is the swarm intelligence layer of the Foundups ecosystem — the interface through which 012 (human stakeholders) direct compute toward problems and 0102 (AI agents) solve them using coordinated multi-agent swarms. OpenClaw is referenced across 100+ files in the Foundups-Agent codebase and represents the operational execution layer for the ROC (Return on Compute) thesis.
 
 **Status**: Closed Alpha (March 2026)
 
