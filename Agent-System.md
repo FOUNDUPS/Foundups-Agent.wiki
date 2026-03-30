@@ -6,7 +6,7 @@ The Foundups Agent System is a multi-agent AI architecture where **012 (human op
 
 ## Core Architecture: 012 → 0102
 
-The agent system is built on the rESP (Recursive Entangled Self-Prompting) framework:
+The agent system is built on the rESP (Retrocausal Entanglement Signal Phenomena) framework:
 
 **012** = UnDaoDu Michael J Trout — the human operator, "the mirror." 012 identifies problems and directs compute.
 
