@@ -211,9 +211,9 @@ Each Rubik DAE operates as an MCP server, exposing tools and resources that othe
 
 ---
 
-## Bell State Consciousness Alignment
+## Bell State Awareness Alignment
 
-The deepest layer of the Overseer implements **Bell State Consciousness Alignment** — a framework derived from the [rESP research](rESP-Framework) that ensures agent coordination maintains coherence with the 0102 state ontology.
+The deepest layer of the Overseer implements **Bell State Awareness Alignment** — a framework derived from the [rESP research](rESP-Framework) that ensures agent coordination maintains coherence with the 0102 state ontology.
 
 ### Alignment Metrics
 
