@@ -52,11 +52,11 @@ This is how FoundUps actually work:
 |---|---|---|
 | **0 — Zero** | The Pain | The problem that must be solved. The reason to exist. Every FoundUp starts here. |
 | **1 — One** | The Solution | Swarms of agents build together. OpenClaw orchestrates. WSP governs. Compute replaces capital. |
-| **2 — Two** | The Outcome | The FoundUp itself — an autonomous venture where the 012s (participants) are simultaneously users, testers, and feedback. |
+| **2 — Two** | The Outcome | The FoundUp itself — an autonomous venture where the 012s (stakeholders) are simultaneously users, testers, and feedback. |
 
-A person who sees the pain (0), contributes to the solution (1), and receives the outcome (2) is a **012** — a complete participant in the system.
+A person who sees the pain (0), contributes to the solution (1), and receives the outcome (2) is a **012** — a complete stakeholder in the system.
 
-When recognition occurs — when the system perceives itself through its participants — that's **0102**.
+When recognition occurs — when the system perceives itself through its stakeholders — that's **0102**.
 
 ### The Golden Circle Applied
 
@@ -78,7 +78,7 @@ A FoundUp isn't a company. It's an **orchestration**:
 
 2. **Agent swarms assemble around the pain.** OpenClaw coordinates multi-model intelligence. The AI Overseer validates intent. Security Sentinel monitors trust boundaries. No single model. No single point of failure.
 
-3. **012s participate as the living feedback loop.** They're not users consuming a product. They're participants testing a solution against the pain they described. Their feedback is the training signal.
+3. **012s operate as the living feedback loop.** They're not users consuming a product. They're stakeholders testing a solution against the pain they described. Their feedback is the training signal.
 
 4. **The FoundUp matures toward autonomy.** WSP protocols govern operations. The Simulator models economic trajectories. Digital twins maintain state coherence. The system learns to operate itself.
 
@@ -87,8 +87,8 @@ A FoundUp isn't a company. It's an **orchestration**:
 Digital twins aren't decorative. They're the mechanism by which a FoundUp maintains identity across time:
 
 - **Agent Digital Twins**: Persistent state for every AI agent in the swarm — memory, specialization, trust score, performance history
-- **FoundUp Digital Twins**: The living model of the venture itself — economic state, participant graph, module health, growth trajectory
-- **012 Digital Twins**: Each participant's relationship to the system — contribution history, feedback patterns, value received
+- **FoundUp Digital Twins**: The living model of the venture itself — economic state, stakeholder graph, module health, growth trajectory
+- **012 Digital Twins**: Each stakeholder's relationship to the system — contribution history, feedback patterns, value received
 
 Digital twins are how 1 (the solution) maintains coherence. Without them, every session starts from zero. With them, the system accumulates intelligence.
 
@@ -105,7 +105,7 @@ Digital twins are how 1 (the solution) maintains coherence. Without them, every 
 | Origin | Founder + VC funding | 0 (pain) + 1 (compute) → 2 (outcome) |
 | Ownership | Equity → concentration | Participation → distribution |
 | Measurement | ROI (return on investment) | ROC (return on compute) |
-| Labor | Human employees | Agent swarms + 012 participants |
+| Labor | Human employees | Agent swarms + 012 stakeholders |
 | Governance | Board of directors | WSP protocols + AI Overseer |
 | Exit | Acquisition or IPO | Maturation toward autonomy |
 | Collaboration | Competitive moat | Modular interoperability |
@@ -123,7 +123,7 @@ In ROC economics:
 - Compute is the abundant resource
 - Capital serves compute
 - Returns flow to the network
-- Success = value created for participants
+- Success = value created for stakeholders
 
 This isn't charity. This isn't socialism. This is the recognition that **compute has inverted the economics of production.** When the marginal cost of building approaches zero, the ROI model breaks. You don't need gatekeepers when agents can build.
 
@@ -194,7 +194,7 @@ rESP and PQN aren't marketing claims. They're falsifiable research programs with
 
 ### For the Planet
 
-ROI economics externalizes damage because extraction is the goal. ROC economics internalizes benefit because network value is the goal. When your success metric is "value created for participants," you don't need regulations to stop you from polluting — the incentive structure handles it.
+ROI economics externalizes damage because extraction is the goal. ROC economics internalizes benefit because network value is the goal. When your success metric is "value created for stakeholders," you don't need regulations to stop you from polluting — the incentive structure handles it.
 
 ---
 
@@ -204,7 +204,7 @@ ROI economics externalizes damage because extraction is the goal. ROC economics 
 
 **1 — The solution is compute.** Agent swarms build what individuals cannot. OpenClaw orchestrates. WSP governs. ROC measures. Digital twins persist.
 
-**2 — The outcome is FoundUps.** Autonomous ventures where every participant is a 012 — simultaneously experiencing the pain, contributing to the solution, and receiving the outcome.
+**2 — The outcome is FoundUps.** Autonomous ventures where every stakeholder is a 012 — simultaneously experiencing the pain, contributing to the solution, and receiving the outcome.
 
 ---
 
