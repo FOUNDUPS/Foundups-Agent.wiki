@@ -11,7 +11,7 @@
 - [Agent System](Agent-System)
 - [WRE Core Engine](WRE-Core-Engine)
 
-**OpenClaw & Intelligence**
+**OpenClaw & Execution**
 - [OpenClaw](OpenClaw)
 - [AI Overseer & Security Sentinel](AI-Overseer-&-Security-Sentinel)
 - [Simulator](Simulator)
@@ -32,7 +32,8 @@
 - [Phase 3: Economic Integration](Phase-3-Economic-Integration)
 - [Phase 4: Planetary Scale](Phase-4-Planetary-Scale)
 
-**Community**
+**Discord & Community**
+- [Discord Server Guide](Discord-Server-Guide)
 - [Contributing Guidelines](Contributing-Guidelines)
 - [Testing Quality](Testing-Quality)
 - [Modular Collaboration](Modular-Collaboration)
