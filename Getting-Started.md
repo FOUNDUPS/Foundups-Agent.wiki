@@ -6,6 +6,14 @@ This guide covers setting up the Foundups-Agent development environment and unde
 
 ---
 
+## Two Ways In
+
+**Stakeholders (non-developers):** Start at [foundups.com](https://foundups.com) (pfMALL — Play Foundups Mall) → join the [FOUNDUPS Discord](https://discord.com/channels/412646632992014336) via the web portal → explore channels → find a FoundUp that matches your skills or interests → get involved through GitHub issues.
+
+**Developers:** Follow the setup instructions below to clone the repo and start building.
+
+In FoundUps, **member = stakeholder**. Everyone who participates is a stakeholder. See the [Discord Server Guide](Discord-Server-Guide) for the full onboarding path.
+
 ## Prerequisites
 
 ```
@@ -82,7 +90,7 @@ The governance framework. 100+ numbered protocols that define how modules are bu
 The autonomous build system in `modules/wre_core/`. WRE orchestrates module creation, coordinates agents, and manages the CABR (Continuous Autonomous Build & Repair) loop. It's the engine that makes the system self-improving.
 
 ### OpenClaw
-The swarm intelligence layer. OpenClaw receives human intent, routes it through WSP preflight checks, and dispatches tasks to domain-specific AI agents. It implements the WSP 73 Partner-Principal-Associate architecture with graduated autonomy tiers (ADVISORY → OBSERVE → SUGGEST → SOURCE). See the [OpenClaw wiki page](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) for details.
+The swarm execution layer — the arms of the system. OpenClaw receives human intent (routed through Foundups-Agent, the coordination intelligence), performs WSP preflight checks, and dispatches tasks to domain-specific AI agents. It implements the WSP 73 Partner-Principal-Associate architecture with graduated autonomy tiers (ADVISORY → OBSERVE → SUGGEST → SOURCE). See the [OpenClaw wiki page](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) for details.
 
 ### FoundUps
 Individual compute-native ventures that run as agentic nodes within the ecosystem. Each FoundUp implements the CABR protocol and is managed by OpenClaw swarms. Current active instances include gotjunk, move2japan, pqn_swarm_hub, social_twin, and the simulator. See the [FoundUps Portfolio](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-Portfolio).
@@ -174,6 +182,7 @@ Before contributing, familiarize yourself with these resources:
 
 ## Need Help?
 
+- **Discord**: Join the [FOUNDUPS Discord server](https://discord.com/channels/412646632992014336) — start in #welcome, introduce yourself, and explore FoundUp channels. OBAI (our helper bot) can point you to the right channel, repo, or workflow.
 - **GitHub Issues**: [FOUNDUPS/Foundups-Agent/issues](https://github.com/FOUNDUPS/Foundups-Agent/issues) for bug reports and feature requests
 - **Codebase search**: Use GitHub code search to find patterns and examples
 - **CLAUDE.md**: The Claude agent instructions document contains detailed project context
