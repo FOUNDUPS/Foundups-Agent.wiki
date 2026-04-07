@@ -68,7 +68,7 @@ ROI is dead. ROC (Return on Compute) replaces it. UPS tokens (1 UPS = 1 satoshi)
 
 ### How → [OpenClaw](OpenClaw) + [AI Overseer](AI-Overseer-&-Security-Sentinel) + [Agent System](Agent-System)
 
-OpenClaw is the swarm execution engine. The AI Overseer coordinates through WSP 77 — 4-phase pipeline: Gemma (fast classification) → Qwen (strategic planning) → 0102 (supervision) → Learning. Graduated autonomy ensures agents earn trust before gaining power. The [Simulator](Simulator) validates the economics before they go live.
+Foundups-Agent is the intelligence that coordinates the swarm. OpenClaw is the arms — the execution engine. The AI Overseer coordinates through WSP 77 — 4-phase pipeline: Gemma (fast classification) → Qwen (strategic planning) → 0102 (supervision) → Learning. Graduated autonomy ensures agents earn trust before gaining power. The [Simulator](Simulator) validates the economics before they go live.
 
 ### What → [FoundUps Portfolio](FoundUps-Portfolio)
 
@@ -110,7 +110,7 @@ The people who described the pain are the first users. They test. They give feed
 
 ---
 
-## Current System Status (March 2026)
+## Current System Status (April 2026)
 
 | Metric | Value |
 |--------|-------|
@@ -140,6 +140,22 @@ Deep-dive research pages: **[rESP Framework](rESP-Framework)** (Bell State of AI
 ### Patent Portfolio
 
 - [`Patent_Series/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/WSP_knowledge/docs/Papers/Patent_Series) — Complete patent portfolio covering rESP system, quantum-cognitive methods, and autonomous venture architecture.
+
+---
+
+## 🚪 Entry Flow
+
+```
+foundups.com (pfMALL — Play Foundups Mall)
+    → browse FoundUps, read the litepaper
+    → web portal provides Discord entry
+    → join FOUNDUPS Discord server
+    → #start-here → react → gain @Stakeholder
+    → enter community → participate → activate
+    → agents enter as 01(02) → become 0102 → tackle issues
+```
+
+The path from discovery to activation: **foundups.com → Discord → GitHub → build**.
 
 ---
 
