@@ -192,6 +192,7 @@ The path from discovery to activation: **foundups.com → Discord → GitHub →
 
 ### 🌱 FoundUps & Community
 - [FoundUps Portfolio](FoundUps-Portfolio) — All 9 active FoundUp instances
+- [Discord Server Guide](Discord-Server-Guide) — FOUNDUPS Discord onboarding & structure
 - [Contributing Guidelines](Contributing-Guidelines) — How to participate
 - [Testing Quality](Testing-Quality) — Reliability and excellence
 - [Modular Collaboration](Modular-Collaboration) — Cross-FoundUp coordination
@@ -201,7 +202,7 @@ The path from discovery to activation: **foundups.com → Discord → GitHub →
 
 ## 🔥 Join
 
-**For the 99%**: You have an idea. You have a pain. You don't have capital. You don't need it. You need compute. [foundups.com](https://foundups.com)
+**For the 99%**: You have an idea. You have a pain. You don't have capital. You don't need it. You need compute. Start at [foundups.com](https://foundups.com) → join the [FOUNDUPS Discord](https://discord.com/channels/412646632992014336) → find your FoundUp.
 
 **For Developers**: Build on truly autonomous infrastructure. The codebase is the documentation. The documentation is the codebase.
 
