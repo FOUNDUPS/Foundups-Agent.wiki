@@ -10,6 +10,8 @@
 - [Module Ecosystem](Module-Ecosystem)
 - [Agent System](Agent-System)
 - [WRE Core Engine](WRE-Core-Engine)
+- [DAE Architecture](DAE-Architecture)
+- [0102 Digital Human Twin](0102-Digital-Human-Twin)
 
 **OpenClaw & Execution**
 - [OpenClaw](OpenClaw)
