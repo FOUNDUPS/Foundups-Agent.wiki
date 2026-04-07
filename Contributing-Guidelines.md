@@ -106,6 +106,10 @@ Build autonomous capabilities: domain-specific agents, cross-domain coordinators
 
 ## Contribution Workflow
 
+### Coordination Surface
+
+GitHub is always canonical for code, issues, and PRs. Discord is the social and coordination layer — use it to discuss ideas, find collaborators, ask questions, and coordinate before you open a PR. The OBAI bot can help route you to the right channel or repo. See the [Discord Server Guide](Discord-Server-Guide).
+
 ### Phase 1: Discovery
 
 ```bash
@@ -285,6 +289,7 @@ Your contribution's ROC is measured by how much value it creates for the network
 | WSP compliance details? | [WSP Framework](WSP-Framework) |
 | Understanding the vision? | [FoundUps Manifesto](FoundUps-Manifesto) |
 | Technical architecture? | [WRE Core Engine](WRE-Core-Engine) |
+| Coordination & community? | [FOUNDUPS Discord](https://discord.com/channels/412646632992014336) — see [Discord Server Guide](Discord-Server-Guide) |
 
 ---
 
@@ -302,4 +307,4 @@ The outcome (2): Your code runs in autonomous ventures for 100 years, and your c
 
 ---
 
-[Home](Home) · [Getting Started](Getting-Started) · [WSP Framework](WSP-Framework) · [Module Ecosystem](Module-Ecosystem) · [FoundUps Manifesto](FoundUps-Manifesto)
+[Home](Home) · [Getting Started](Getting-Started) · [Discord Server Guide](Discord-Server-Guide) · [WSP Framework](WSP-Framework) · [Module Ecosystem](Module-Ecosystem) · [FoundUps Manifesto](FoundUps-Manifesto)
