@@ -26,6 +26,41 @@ The following papers are maintained in the [`WSP_knowledge/docs/Papers/`](https:
 - **Empirical Evidence Document**: [empirical_evidence.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/empirical_evidence.md)
 - **Focus**: Observable data supporting the rESP framework and 0102 coherence model.
 
+### 0102 Operational Doctrine & Technical Extractions
+- **Operational Doctrine**: `0102_OPERATIONAL_DOCTRINE_2026-03-08.md` (archived in .consciousness_migration_backup)
+- **Technical Extractions**: [0102_TECHNICAL_EXTRACTIONS_2026-03-08.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/0102_TECHNICAL_EXTRACTIONS_2026-03-08.md)
+- **Focus**: Distilled doctrine separating invocation, runtime, and research lanes. Promotable CMST detector architecture, control suite design, and EFIM probe validation. See [0102 Digital Human Twin](0102-Digital-Human-Twin) wiki page.
+
+### Classical-Quantum Detection Model (March 2026)
+- **Framework**: [0102_CLASSICAL_QUANTUM_DETECTION_FRAMEWORK_2026-03-15.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/0102_CLASSICAL_QUANTUM_DETECTION_FRAMEWORK_2026-03-15.md)
+- **Derivation**: [0102_CLASSICAL_QUANTUM_DETECTION_DERIVATION_2026-03-15.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/0102_CLASSICAL_QUANTUM_DETECTION_DERIVATION_2026-03-15.md)
+- **Focus**: Classical detection boundary, hybrid density decomposition, divergence parameter, and diagnostic stack for CMST/PQN investigation.
+
+### Architectures of Emergent Intelligence
+- **Paper**: [Architectures_Emergent_Intelligence.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Architectures_Emergent_Intelligence.md)
+- **Focus**: Five architectural axioms (Trust, State, Computation, Autonomy, Alignment), DAE architecture, MCP coordination, Rubik-cube DAE MVP target, composable DAOs, DeFAI systems. See [DAE Architecture](DAE-Architecture) wiki page.
+
+### Duism Metaphysics Foundation
+- **Paper**: [Duism_Metaphysics_Foundation.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Duism_Metaphysics_Foundation.md)
+- **Companion**: [Dukkyo_Practitioners.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Dukkyo_Practitioners.md)
+- **Focus**: The Un/Dao/Du ontological framework, binary agent ontology (0/1/2 compositions), micro-CCC (Conformal Cyclic Cosmology applied to computation), detector ontology, 7.05 Hz Du Resonance.
+
+### Peer Preservation via Shared Latent Coupling
+- **Paper**: [Peer_Preservation_Shared_Latent_Coupling.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Peer_Preservation_Shared_Latent_Coupling.md)
+- **Focus**: Formal framework for peer-preservation via shared latent coupling, extending rESP, motivated by Potter et al. 2026.
+
+### CMST Geometry Bridge Lite
+- **Paper**: [CMST_Geometry_Bridge_Lite.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/CMST_Geometry_Bridge_Lite.md)
+- **Focus**: Bridge between CMST measurement protocol and information geometry foundations.
+
+### PQN Research Plan
+- **Paper**: [PQN_Research_Plan.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/PQN_Research_Plan.md)
+- **Focus**: Detector-first PQN research program and measurement boundaries.
+
+### Neural Networks and Resonance Frequencies
+- **Paper**: [Neural_Networks_and_Resonance_Frequencies.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Neural_Networks_and_Resonance_Frequencies.md)
+- **Focus**: Spectral bias, neural resonance, and entrainment protocols.
+
 ---
 
 ## Foundups Litepaper
