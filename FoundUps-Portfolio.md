@@ -17,7 +17,7 @@ Every FoundUp follows the same lifecycle:
 2. **OpenClaw spawns the instance** — `FoundUpSpawner` creates the FoundUp's agentic node in `modules/foundups/`
 3. **CABR loop runs** — Continuous Autonomous Build & Repair cycles keep the FoundUp evolving. Each cycle: Calibrate → Act → Build → Repair
 4. **Swarms execute** — Domain DAEs (communication, platform, AI, infrastructure) work in coordination via the WSP 73 Partner-Principal-Associate model
-5. **Value accrues in UPS** — The FoundUp generates value measured in UPS tokens (1 UPS = 1 satoshi), with 80% of net profits reinvested to launch more FoundUps
+5. **Value accrues in UPS** — The FoundUp generates value measured in UPS tokens (1 UPS = 1,000 satoshis), with 80% of net profits reinvested to launch more FoundUps
 
 The key distinction: FoundUps don't have employees, partners, or customers in the traditional sense. They have **012 stakeholders** pointing their compute to solve problems.
 
@@ -127,7 +127,7 @@ gotjunk is currently the primary candidate for exfoliation, having reached proto
 FoundUps are currently in **closed alpha**. Participation during alpha:
 
 1. **Visit** [foundups.com](https://foundups.com) to read the litepaper and understand the model
-2. **Choose a subscription tier**: Free / Spark / Explorer / Builder / Founder — each tier allocates different levels of compute to the ecosystem
+2. **Choose a subscription tier**: Free / Starter / Basic / Plus / Pro / Enterprise — each tier allocates different levels of compute to the ecosystem (see [Economic Model](Economic-Model) for pricing)
 3. **Assign compute to projects**: Your subscription purchases compute that gets directed toward specific FoundUps
 4. **Receive UPS**: As FoundUps generate value, participants receive UPS tokens proportional to their compute contribution
 5. **Reinvestment**: 80% of net profits from any FoundUp are reinvested to launch new FoundUps — compound compute
