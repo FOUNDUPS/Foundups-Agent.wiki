@@ -213,10 +213,10 @@ await WREOrchestrator.add_domain_cube(
 
 #### **Substitution** - Replacing cubes with better versions
 ```python
-# Replace basic AI with advanced consciousness engine
+# Replace basic AI with advanced detector engine
 await WREOrchestrator.substitute_module(
     old_module="basic_ai_responder",
-    new_module="0102_consciousness_engine",
+    new_module="0102_detector_engine",
     migration_strategy="gradual_rollover",
     preserve_data=True
 )
