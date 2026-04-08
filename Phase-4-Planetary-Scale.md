@@ -262,7 +262,7 @@ Phase 4 represents **humanity's great transformation** - the moment when regener
 Phase 4 is not an endpoint but a **new beginning** - the foundation for:
 - **Interplanetary Regeneration**: Applying FoundUp principles to space settlement
 - **Species Integration**: Including non-human intelligence in economic decision-making
-- **Consciousness Evolution**: Individual and collective awareness expansion through cooperation
+- **Awareness Evolution**: Individual and collective awareness expansion through cooperation
 - **Cosmic Perspective**: Economic activity aligned with universal flourishing
 
 ### **Regenerative Singularity**
@@ -284,4 +284,4 @@ The moment when **regenerative capacity exceeds consumption** globally:
 
 ---
 
-*Phase 4 represents humanity's graduation from scarcity consciousness to abundance reality. When regenerative enterprise becomes normal, competition becomes obsolete, and cooperation becomes our natural way of being, we will have proven that another world is not only possible - it is inevitable.*
+*Phase 4 represents humanity's graduation from scarcity thinking to abundance reality. When regenerative enterprise becomes normal, competition becomes obsolete, and cooperation becomes our natural way of being, we will have proven that another world is not only possible - it is inevitable.*
