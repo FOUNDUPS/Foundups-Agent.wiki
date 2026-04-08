@@ -14,7 +14,7 @@ The PAVS paper is the mathematical and simulation backbone of the Foundups [Econ
 
 The model couples three token mechanics with pool-based distribution and CABR-gated allocation:
 
-- **UPS** — demurrage-bearing settlement tokens (1 UPS = 1 satoshi)
+- **UPS** — demurrage-bearing settlement tokens (1 UPS = 1,000 satoshis)
 - **F_i tokens** — fixed-supply venture tokens for each individual FoundUp
 - **Pool distribution** — 60/16/4/16/4 split across stakeholder pools
 
