@@ -4,12 +4,14 @@
 - [Getting Started](Getting-Started)
 - [FoundUps Manifesto](FoundUps-Manifesto)
 - [Economic Model](Economic-Model)
+- [pfMALL](pfMALL)
 
 **Architecture**
 - [WSP Framework](WSP-Framework)
 - [Module Ecosystem](Module-Ecosystem)
 - [Agent System](Agent-System)
 - [WRE Core Engine](WRE-Core-Engine)
+- [HoloIndex](HoloIndex)
 - [DAE Architecture](DAE-Architecture)
 - [0102 Digital Human Twin](0102-Digital-Human-Twin)
 
@@ -29,6 +31,7 @@
 - [Tokenized IP System](Tokenized-IP-System)
 - [Regenerative Enterprise](Regenerative-Enterprise)
 - [PAVS Treasury Economics](PAVS-Treasury-Economics)
+- [CABR Engine](CABR-Engine)
 
 **Phases**
 - [Phase 1: Foundation](Phase-1-Foundation) ✅
