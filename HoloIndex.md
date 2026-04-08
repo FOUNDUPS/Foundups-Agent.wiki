@@ -123,6 +123,12 @@ HoloIndex provides pre-built mission templates for common agent workflows:
 
 ---
 
+## External Repository
+
+HoloIndex has its own repository at [FOUNDUPS/holoindex](https://github.com/FOUNDUPS/holoindex) — set up for eventual exfoliation from the monorepo.  Currently empty; the active code still lives in `holo_index/` within Foundups-Agent.  When exfoliation completes, the external repo will become the canonical source and the monorepo directory will be replaced by a dependency reference.
+
+---
+
 ## Source Files
 
 | File | Location |
