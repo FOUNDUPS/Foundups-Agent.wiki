@@ -8,7 +8,7 @@ This guide covers setting up the Foundups-Agent development environment and unde
 
 ## Two Ways In
 
-**Stakeholders (non-developers):** Start at [foundups.com](https://foundups.com) (pfMALL — Play Foundups Mall) → join the [FOUNDUPS Discord](https://discord.com/channels/412646632992014336) via the web portal → explore channels → find a FoundUp that matches your skills or interests → get involved through GitHub issues.
+**Stakeholders (non-developers):** Start at [foundups.com](https://foundups.com) ([pfMALL](pfMALL) — Play Foundups Mall) → join the [FOUNDUPS Discord](https://discord.com/channels/412646632992014336) via the web portal → explore channels → find a FoundUp that matches your skills or interests → get involved through GitHub issues.
 
 **Developers:** Follow the setup instructions below to clone the repo and start building.
 
