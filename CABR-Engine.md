@@ -88,6 +88,44 @@ Configuration defaults: minimum 3 validators, consensus threshold 0.382, challen
 
 ---
 
+## CABR and ROC
+
+**CABR is upstream of ROC.**  They are not alternatives — they are sequential stages in the same pipeline.
+
+```
+Task submitted
+  → CABR 3V evaluation (quality gate: env + soc + part scores)
+    → PoB validation (valve: open or closed)
+      → Payment (UPS routed to participants)
+        → ROC calculated (efficiency metric: value generated vs compute cost)
+```
+
+| Concept | Role | Formula |
+|---------|------|---------|
+| **CABR** | Quality gate — decides *what* work gets approved | `w_env × env_score + w_soc × soc_score + w_part × part_score` |
+| **ROC** | Efficiency metric — measures *how well* approved work converts compute to value | `(V_generated - C_compute) / C_compute` |
+
+CABR gates quality.  ROC measures efficiency of CABR-approved work.  A FoundUp with high CABR but low ROC is doing good work inefficiently.  A FoundUp with low CABR gets no flow regardless of ROC.
+
+The golden ratio threshold applies to both: CABR pipe size must reach ≥ 0.618 for full flow.
+
+ROC is defined in `ROC_FORMULA_DERIVATION.md` and implemented in `unified_sustainability.py`.  See [PAVS Treasury Economics](PAVS-Treasury-Economics) for the mathematical proof that ROC-first staking is the primary sustainability driver.
+
+---
+
+## Discord and GitHub Signal Integration
+
+Raw Discord and GitHub activity feeds into CABR's `part_score` through a signal filter (defined in `DISCORD_GITHUB_TO_CABR_SIGNAL_FILTER.md`).  Key design constraints:
+
+- Raw message counts never become direct payouts
+- Un and Dao routing stays separate
+- No message-farming incentive
+- All signals pass through the 3V verification pipeline before reaching CABR
+
+Discord events (messages, reactions, thread participation, voice activity) and GitHub events (commits, PRs, reviews, issue engagement) are filtered, weighted, and routed to the appropriate CABR score components.
+
+---
+
 ## UPS Flow Distribution
 
 When a task reaches "paid" status (PoB validated), UPS is routed to participants:
