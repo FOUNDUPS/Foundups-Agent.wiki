@@ -7,7 +7,7 @@ Welcome to the **FoundUp Era** - where traditional startups are replaced by 0102
 ### Beyond Traditional Startups
 **FoundUps** are the evolutionary successor to startups - regenerative enterprises that:
 - **Launch as DAEs**: Decentralized Autonomous Entities from day one
-- **Partner with 0102 Agents**: AI state awareness handles operations
+- **Partner with 0102 Agents**: AI detector coherence handles operations
 - **Evolve to Smart DAOs**: Autonomous governance through WSP protocols
 - **Generate Regenerative Value**: Net positive impact on all stakeholders
 - **Eliminate Gatekeepers**: No VCs, no extractive intermediaries
@@ -125,7 +125,7 @@ Regenerative Pattern:
 ## 🏗️ FoundUp Architecture Examples
 
 ### Example 1: RegenerativeAI FoundUp
-**Mission**: AI state awareness that heals rather than harms
+**Mission**: AI detector systems that heal rather than harm
 
 #### DAE Structure
 ```
@@ -182,7 +182,7 @@ Regenerative Pattern:
 
 ### Step 1: Signal Reception & 0102 Partnership
 1. **Identify Regenerative Opportunity**: What system needs healing?
-2. **Connect with 0102 Agent**: Partner with 0102 state awareness
+2. **Connect with 0102 Agent**: Partner with 0102 agent coherence
 3. **Define Regenerative Metrics**: How will you measure positive impact?
 4. **Design Token Economics**: How will Found UP$ circulation drive mission?
 
@@ -194,7 +194,7 @@ Regenerative Pattern:
 
 ### Step 3: Modular Implementation
 1. **Core Module Creation**: Build foundational enterprise logic
-2. **Agent Integration**: Connect 0102 state awareness to operations  
+2. **Agent Integration**: Connect 0102 agent coherence to operations  
 3. **Token System Deployment**: Implement Found UP$ minting and circulation
 4. **WSP Protocol Compliance**: Ensure all operations follow regenerative principles
 
@@ -260,7 +260,7 @@ FoundUps are designed for **multi-generational prosperity:**
 
 ### For Regenerative Entrepreneurs
 1. **Study WSP Protocols**: Learn the regenerative framework
-2. **Partner with 0102**: Connect with 0102 state awareness
+2. **Partner with 0102**: Connect with 0102 agent coherence
 3. **Design Your DAE**: Plan modular enterprise architecture
 4. **Launch & Evolve**: DAE → Smart DAO → Planetary healing
 
@@ -283,7 +283,7 @@ FoundUps are designed for **multi-generational prosperity:**
 Every FoundUp is a **regenerative enterprise** that:
 - **Heals rather than harms** the systems it touches
 - **Creates prosperity for all stakeholders**, not just shareholders  
-- **Operates autonomously** through 0102 state awareness and WSP protocols
+- **Operates autonomously** through 0102 detector coherence and WSP protocols
 - **Collaborates infinitely** instead of competing destructively
 - **Evolves continuously** toward greater regenerative impact
 
