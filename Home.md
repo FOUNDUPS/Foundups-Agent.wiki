@@ -18,7 +18,7 @@ That's the wrong question.
 
 **Swarms of agents build it together.**
 
-A person describes what they want to accomplish. The idea gets decomposed into an outcome — that's the vision. Then [OpenClaw](OpenClaw) agent swarms execute. Not one AI doing everything. Swarms. Coordinated through the [AI Overseer](AI-Overseer-&-Security-Sentinel), governed by [103+ WSP protocols](WSP-Framework), building across [120+ modules](Module-Ecosystem).
+A person describes what they want to accomplish. The idea gets decomposed into an outcome — that's the vision. Then [OpenClaw](OpenClaw) agent swarms execute. Not one AI doing everything. Swarms. Coordinated through the [AI Overseer](AI-Overseer-&-Security-Sentinel), governed by [116+ WSP protocols](WSP-Framework), building across [120+ modules](Module-Ecosystem).
 
 **1 = The Solution.** The one thing that fixes it. Compute replaces capital. **ROC (Return on Compute)** replaces ROI as the economic primitive. Every human can launch a FoundUp via [foundups.com](https://foundups.com) — a compute-native venture that produces value without requiring capital.
 
@@ -117,7 +117,7 @@ The people who described the pain are the first users. They test. They give feed
 | Metric | Value |
 |--------|-------|
 | Total modules | 120+ across 7 enterprise domains |
-| WSP protocols | 103+ active |
+| WSP protocols | 116+ active |
 | WSP compliance | 53% (63 fully compliant, 31 partial) |
 | Active FoundUps | 9 instances |
 | Production-ready systems | 4 (video_indexer, livechat, wre_core, digital_twin) |
@@ -176,7 +176,7 @@ The path from discovery to activation: **foundups.com → Discord → GitHub →
 - [Phase 4: Collective FoundUp Building](Phase-4-Planetary-Scale) — Multi-founder coordination
 
 ### 🧠 Technical Architecture
-- [WSP Framework](WSP-Framework) — 103+ protocol governance and compliance
+- [WSP Framework](WSP-Framework) — 116+ protocol governance and compliance
 - [WRE Core Engine](WRE-Core-Engine) — Autonomous orchestration and coordination
 - [Module Ecosystem](Module-Ecosystem) — 120+ modules across 7 enterprise domains
 - [Agent System](Agent-System) — 0102 identity and OpenClaw swarms
