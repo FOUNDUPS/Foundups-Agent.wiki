@@ -21,12 +21,14 @@
 **Research**
 - [rESP Framework](rESP-Framework)
 - [PQN](PQN)
+- [Geometry Bridge](Geometry-Bridge)
 - [Published Articles & Research](Published-Articles-&-Research)
 
 **FoundUps**
 - [FoundUps Portfolio](FoundUps-Portfolio)
 - [Tokenized IP System](Tokenized-IP-System)
 - [Regenerative Enterprise](Regenerative-Enterprise)
+- [PAVS Treasury Economics](PAVS-Treasury-Economics)
 
 **Phases**
 - [Phase 1: Foundation](Phase-1-Foundation) ✅
