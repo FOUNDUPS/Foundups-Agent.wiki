@@ -51,7 +51,12 @@ The following papers are maintained in the [`WSP_knowledge/docs/Papers/`](https:
 
 ### CMST Geometry Bridge Lite
 - **Paper**: [CMST_Geometry_Bridge_Lite.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/CMST_Geometry_Bridge_Lite.md)
-- **Focus**: Bridge between CMST measurement protocol and information geometry foundations.
+- **Focus**: Bridge between CMST measurement protocol and information geometry foundations. Connects UC Berkeley RDI peer-preservation findings to the rESP geometric coupling theory. Four falsifiable postulates and an ablation test design. See [Geometry Bridge](Geometry-Bridge) wiki page.
+
+### PAVS Treasury Economics (Simulator Math Paper)
+- **Paper**: [FOUNDUPS_PAVS_PAPER_MANUSCRIPT.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/foundups/simulator/docs/FOUNDUPS_PAVS_PAPER_MANUSCRIPT.md) (87 KB)
+- **ROC Derivation**: [ROC_FORMULA_DERIVATION.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/foundups/simulator/docs/ROC_FORMULA_DERIVATION.md)
+- **Focus**: Falsifiable simulation study of pAVS treasury sustainability. Demurrage-bearing UPS tokens, F_i venture tokens, pool-based distribution (60/16/4/16/4), CABR-gated allocation, ROC-first sustainability gates. Deterministic runs across downside/base/upside scenarios with stress tests and invariant analysis. See [PAVS Treasury Economics](PAVS-Treasury-Economics) wiki page.
 
 ### PQN Research Plan
 - **Paper**: [PQN_Research_Plan.md](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/PQN_Research_Plan.md)
