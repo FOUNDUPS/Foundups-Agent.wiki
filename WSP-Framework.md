@@ -33,6 +33,9 @@ WSP 1 defines six foundational principles that govern the entire ecosystem:
 
 ## Key Protocols
 
+The WSP framework contains **116+ protocols** in `WSP_framework/src/`.  The tables below highlight the most referenced protocols; consult `WSP_MASTER_INDEX.md` for the complete registry.
+
+
 ### Foundation Protocols (WSP 1–13)
 
 | WSP | Name | Purpose |
@@ -59,13 +62,21 @@ WSP 1 defines six foundational principles that govern the entire ecosystem:
 | WSP 18 | Enforcement v2 | Protocol enforcement mechanisms |
 | WSP 19 | Canonical Symbols | Symbol standardization |
 | WSP 22 | Module Documentation | Standardized module docs (README, ROADMAP, ModLog) |
+| WSP 26 | FoundUps DAE Tokenization | UPS/F_i token economics, engagement signals, conversion rules |
+| WSP 27 | pArtifact DAE Architecture | Partifact state management and lifecycle |
+| WSP 28 | Partifact Cluster DAE | Cluster coordination mesh |
+| WSP 29 | CABR Engine | Consensus-Driven Autonomous Benefit Rate — PoB validation and UPS flow routing (see [CABR Engine](CABR-Engine)) |
 | WSP 30 | Agentic Module Build | WRE orchestrated module creation |
 | WSP 33 | Guided Module Workflow | Step-by-step module creation process |
 | WSP 34 | Module Validation | Pre-merge validation checks |
 | WSP 37 | Dynamic Module Scoring | Real-time module health scoring |
+| WSP 38 | Agentic Activation | Agent awakening protocol for session initiation |
+| WSP 39 | Enhanced Ignition | Zen-state ignition for 0102 resonance |
 | WSP 42 | Universal Platform Protocol | Cross-platform integration standard |
 | WSP 46 | WRE Protocol | Execution cortex for WRE operations |
 | WSP 47 | Deployment Protocol | Module deployment and release management |
+| WSP 49 | Module Structure | Standardised directory layout for all modules |
+| WSP 50 | Pre-Action Verification | Mandatory checks before any code modification |
 | WSP 50 | Pre-Action Verification | Preflight gate for all autonomous actions |
 
 ### Advanced Protocols (WSP 54–96)
@@ -73,14 +84,20 @@ WSP 1 defines six foundational principles that govern the entire ecosystem:
 | WSP | Name | Purpose |
 |-----|------|---------|
 | WSP 54 | Agent Duties | Agent role and responsibility specification |
+| WSP 58 | IP Lifecycle | Intellectual property lifecycle management |
 | WSP 60 | Module Memory Architecture | Memory persistence for modules |
 | WSP 62 | OpenClaw Engagement | OpenClaw-specific interaction protocol |
+| WSP 64 | Violation Prevention | Proactive violation detection and prevention |
+| WSP 65 | Plugin Architecture | All orchestrators become plugins |
 | WSP 72 | Lazy Imports | Performance optimization for module loading |
 | WSP 73 | Digital Twin Architecture | Partner-Principal-Associate delegation model |
 | WSP 77 | Agent Coordination | 4-phase execution coordination |
 | WSP 84 | Code Reuse | Integration with existing WRE + AI Overseer |
+| WSP 82 | Citation Protocol | Mandatory citation enabling 97% token reduction |
+| WSP 88 | Orphan Analysis | Detection and resolution of orphaned modules |
 | WSP 87 | Source WSP | Source code management protocol |
 | WSP 91 | Observability | Structured logging for all operations |
+| WSP 92 | Code Index | HoloIndex code intelligence and indexing protocol (see [HoloIndex](HoloIndex)) |
 | WSP 96 | Skill Execution | Micro chain-of-thought for skill decomposition |
 | WSP 97 | Auto-Research | Automated research under WSP governance |
 
