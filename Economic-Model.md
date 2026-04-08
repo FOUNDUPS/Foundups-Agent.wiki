@@ -1,131 +1,183 @@
 # Economic Model
 
-The Foundups economic model is built on a single thesis: **ROC (Return on Compute) replaces ROI (Return on Investment)** as the fundamental economic primitive. Where capitalism measures value through capital returns, Foundups measures value through compute returns. Compute is the new labor. Every human with access to compute can launch a FoundUp — a compute-native venture that produces value without requiring capital.
+The Foundups economic model is built on a single thesis: **ROC (Return on Compute) replaces ROI (Return on Investment)** as the fundamental economic primitive.
+
+Where capitalism measures value through capital returns, Foundups measures value through compute returns. Compute is the new labor. Every human with access to compute can launch a FoundUp — a compute-native venture that produces value without requiring capital.
+
+**Canonical spec:** [WSP 26: FoundUPS DAE Tokenization](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_framework/src/WSP_26_FoundUPS_DAE_Tokenization.md)
+**Full tokenomics doc:** [`modules/infrastructure/foundups_tokenization/docs/TOKENOMICS.md`](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/infrastructure/foundups_tokenization/docs/TOKENOMICS.md) (v2.1.0)
+**Simulator implementation:** [`modules/foundups/simulator/economics/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/modules/foundups/simulator/economics)
 
 ---
 
 ## The ROC Thesis
 
-**Capitalism = ROI**. The entire system — venture capital, startups, public markets — is organized around deploying capital to generate returns on capital. This worked when capital was the scarce resource. But compute is now the scarce resource, and AI makes compute the primary means of production.
+```
+ROC = (V_generated - C_compute) / C_compute
+```
 
-**Post-ROI = ROC**. Return on Compute measures the value generated per unit of compute deployed. When you assign compute to a FoundUp, you're making an investment — not of money, but of compute. The return comes in UPS tokens proportional to the value your compute helped create.
+Capitalism = ROI. The entire system — venture capital, startups, public markets — is organized around deploying capital to generate returns on capital. But compute is now the scarce resource, and AI makes compute the primary means of production.
 
-The transition from ROI to ROC isn't theoretical. It's already happening: companies now give employees compute alongside salary. Foundups formalizes this shift into a complete economic framework.
+ROC measures the value generated per unit of compute deployed. When you assign compute to a FoundUp, you're making an investment — not of money, but of compute. The return comes in UPS tokens proportional to the value your compute helped create.
+
+The ROC-first sustainability gate means: a FoundUp only receives continued compute allocation if its ROC is positive. FoundUps that consume more than they produce get deprioritized. Full derivation at [`ROC_FORMULA_DERIVATION.md`](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/foundups/simulator/docs/ROC_FORMULA_DERIVATION.md).
 
 ---
 
-## UPS Token
+## Dual Token System
 
-**UPS** is the native token of the Foundups ecosystem.
+### UPS (Universal Participation Token)
 
 | Property | Value |
 |----------|-------|
-| Peg | 1 UPS = 1 satoshi (100 millionth of 1 BTC) |
-| Settlement | BTC reserves (Hotel California property: BTC enters reserves, never exits) |
-| Velocity | Enforced via demurrage — UPS must circulate, not be hoarded |
-| Reinvestment | 80% of net profits launch more FoundUps (compound compute) |
+| Peg | **1 UPS = 1,000 satoshis = 0.00001 BTC** (genesis rate: 100,000 UPS/BTC) |
+| Supply | Floating — reserve-backed circulating UPS |
+| Value | `ups_per_btc = total_ups_circulating / total_btc_reserve` |
+| Character | Inflationary (grows with activity), bio-decaying (incentivizes use), BTC-backed |
+| Scope | Cross-FoundUp universal currency |
 
-### F_i Tokens
+UPS is the fuel. Humans RECEIVE distributions; agents SPEND allocated budgets. F_i tokens can ONLY swap INTO UPS (not directly to external).
 
-Each individual FoundUp also generates **F_i tokens** — instance-specific tokens that represent stake in that particular FoundUp. F_i tokens track contribution and value distribution at the FoundUp level, while UPS operates at the ecosystem level.
+### F_i Tokens (FoundUp-Specific)
+
+Each individual FoundUp generates its own F_i token (e.g., JUNK$, M2J$) — a 21M-capped deflationary asset token. Agents EARN F_i through Proof of Useful Work (PoUW); humans OWN F_i.
+
+The BTC-per-F_i ratio follows an S-curve: early ecosystem = F_i plentiful, BTC/F_i low. Mature ecosystem = F_i scarce, BTC/F_i high. This mirrors BTC's own halving dynamic.
+
+---
+
+## Pool Distribution (Un/Dao/Du)
+
+Epoch rewards are distributed across five pools mapped to the 0/1/2 ontology:
+
+| Pool | Share | Mode | Who |
+|------|-------|------|-----|
+| **Un (0-Pool)** | 60% | ACTIVE (per engagement) | 012 stakeholders |
+| **Dao (1-Pool)** | 16% | ACTIVE (per 3V task) | 0102 agents |
+| **Du (2-Pool)** | 4% | PASSIVE (every epoch) | Founding members + BTC stakers |
+| **Network** | 16% | Drip | F_i → exchange → BTC → UPS |
+| **Fund** | 4% | Treasury | pAVS operations |
+
+Critical separation: Members (subscription) build UPs through WORK → Dao/Un pools ONLY. BTC Stakers (anonymous) are protocol participants → Du pool distributions. This prevents dilution: unlimited subscribers don't dilute the Du pool. Du is capped at ~100-500 stakers for viable distributions.
+
+Implementation: [`pool_distribution.py`](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/foundups/simulator/economics/pool_distribution.py)
+
+---
+
+## Bio-Decay Model (ICE / LIQUID / VAPOR)
+
+UPS uses a water-analogy demurrage system:
+
+**ICE (Staked):** Frozen in a FoundUp token. No decay. Earns yield, governance voting, priority access.
+
+**LIQUID (Wallet):** Active UPS in your wallet. Decays over time (0.5%–5% monthly, activity-modulated). Active users get reduced decay. Decayed UPS flows back to the reservoir for redistribution.
+
+**VAPOR (Exited):** UPS leaving the ecosystem. 15% evaporation fee — 80% to BTC reserve, 20% to reservoir.
+
+```
+Formula: U(t) = U₀ · e^(-λ(t)·τ·t)
+Where λ(t) = Michaelis-Menten adaptive rate
+```
+
+Activity-based tiers: Active users (0.5x decay), Moderate (1.0x), Passive (2.0x). This makes UPS a use-it-or-stake-it token.
+
+Implementation: [`demurrage.py`](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/foundups/simulator/economics/demurrage.py)
+
+---
+
+## Fee Boundary
+
+| Flow | Fee | Purpose |
+|------|-----|---------|
+| Internal UPS spend | Low/none | Encourage activity |
+| F_i → UPS conversion | 2–5% | Realization event |
+| UPS → external | 5–10% | Discourages extraction |
+| Mined F_i exit | 11% | → BTC reserve |
+| Staked F_i exit | 5% | Value preservation |
+
+All fees flow into the BTC reserve (Hotel California: BTC enters, never exits).
 
 ---
 
 ## Subscription Tiers
 
-Participation is through compute subscription tiers (from the [litepaper](https://foundups.com/litepaper.html)):
+| Tier | Price | UPS/month | Value ratio |
+|------|-------|-----------|-------------|
+| Free | $0 | 1,000 | Baseline |
+| Starter | $2.95 | 3,000 | 3x |
+| Basic | $5.95 | 7,000 | 7x |
+| Plus | $9.95 | 15,000 | 15x |
+| Pro | $19.95 | 40,000 | 40x |
+| Enterprise | $29.95 | 100,000 | 100x |
 
-| Tier | Access | Compute Allocation |
-|------|--------|-------------------|
-| **Free** | Basic ecosystem access | Minimal compute |
-| **Spark** | Early adopter access | Entry-level compute allocation |
-| **Explorer** | Full ecosystem participation | Standard compute allocation |
-| **Builder** | Active FoundUp development | Enhanced compute + priority assignment |
-| **Founder** | Full governance participation | Maximum compute + founding stake |
+Paid in BTC/ETH/SOL/USDC — all converted to BTC reserve. Higher tiers get exponentially better UPS-per-dollar.
 
-Your subscription purchases compute that gets directed toward FoundUps you choose. As those FoundUps generate value, you receive UPS proportional to your compute contribution.
+Implementation: [`subscription_tiers.py`](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/modules/foundups/simulator/economics/subscription_tiers.py)
+
+---
+
+## BTC Reserve (Hotel California)
+
+BTC flows INTO the reserve from multiple sources: subscription payments, exit fees (VAPOR), demurrage conversions, F_i trading fees. **It never flows out.** This creates an ever-growing backing for UPS value.
+
+```
+BTC enters reserve → UPS backing strengthens
+More activity → more fees → more BTC → stronger UPS
+Hotel California: you can check out any time, but BTC never leaves
+```
+
+---
+
+## Three Revenue Streams
+
+The [PAVS paper](PAVS-Treasury-Economics) identifies three revenue streams for sustainability:
+
+1. **Fee Revenue** — DEX trades, exit fees, creation fees (from `fee_revenue_tracker.py`)
+2. **Subscription Revenue** — ARPU × subscribers (from `subscription_tiers.py`)
+3. **Angel Revenue** — $195/angel × angel count
+
+Fee-only sustainability is a **negative result** — fees alone can't sustain the treasury. The ROC-first unified model combines all three streams with the ROC gate to create a self-correcting economic loop.
 
 ---
 
 ## V3 Engine
 
-The **V3 Engine** (Verification → Validation → Valuation) is the value assessment framework:
+The V3 Engine (Verification → Validation → Valuation) is the value assessment framework:
 
-1. **Verification**: Is the FoundUp's claimed output real? Automated checks confirm that code was written, services were delivered, or products were created.
-2. **Validation**: Does the output meet quality standards? WSP compliance, test coverage, and peer review validate the work.
-3. **Valuation**: What is the output worth? Market signals, utility metrics, and ecosystem demand determine token distribution.
-
-The V3 Engine prevents gaming — you can't claim value without producing it, and the verification is automated.
+**Verification:** Is the FoundUp's claimed output real? Automated checks confirm work was done.
+**Validation:** Does the output meet quality standards? WSP compliance, test coverage, peer review.
+**Valuation:** What is the output worth? Market signals, utility metrics, ecosystem demand determine token distribution.
 
 ---
 
 ## CABR Economics
 
-The **CABR (Continuous Autonomous Build & Repair)** loop is both a technical and economic mechanism:
+The CABR (Continuous Autonomous Build & Repair) loop is both technical and economic. CABR sizes the pipe (how much compute a FoundUp gets); Proof of Benefit (PoB) opens the valve (whether the compute actually flows).
 
-**Calibrate**: Assess current FoundUp state, market conditions, and compute availability.
-**Act**: Execute the highest-priority tasks using allocated compute.
-**Build**: Produce value — code, content, services, products.
-**Repair**: Fix issues, optimize performance, reduce technical debt.
-
-Each CABR cycle consumes compute and (ideally) produces value. The ratio of value produced to compute consumed is the ROC for that cycle. FoundUps that consistently produce positive ROC receive more compute allocation. FoundUps that don't are deprioritized.
-
----
-
-## Proof of Benefit
-
-Unlike Proof of Work (energy burn) or Proof of Stake (capital lock), Foundups uses **Proof of Benefit** — compute allocation is justified by demonstrable benefit to the ecosystem and its participants. The V3 Engine measures benefit; the token distribution rewards it.
+Each CABR cycle consumes compute and produces value. The ROC ratio determines continued allocation. FoundUps with positive ROC get more compute. FoundUps with negative ROC get deprioritized.
 
 ---
 
 ## Simulator
 
-The economic model is validated through the **Foundups sustainability simulator** at `modules/foundups/simulator/`. The simulator models:
+All economics are validated by a full agent-based simulator at [`modules/foundups/simulator/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/modules/foundups/simulator). Key economics modules:
 
-- Multi-agent token economics with UPS and F_i tokens
-- Demurrage mechanics and velocity enforcement
-- BTC reserve operations (Hotel California constraint)
-- DEX (Decentralized Exchange) prototype for UPS/F_i trading
-- Market dynamics with multiple participant types
-- Sustainability thresholds and failure conditions
+`pool_distribution.py`, `demurrage.py`, `token_economics.py`, `unified_sustainability.py`, `subscription_tiers.py`, `bonding_curve.py`, `btc_reserve.py`, `fee_revenue_tracker.py`, `circuit_breaker.py`, `rage_quit.py`, `dynamic_exit_friction.py`, `ten_year_projection.py`
 
-The simulator ensures the economic model works before real tokens are deployed. It's the empirical validation layer for the ROC thesis.
-
-**Source**: [`modules/foundups/simulator/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/modules/foundups/simulator)
-
----
-
-## Decentralized Autonomous Ecosystems (DAEs)
-
-FoundUps operate as **DAEs** — not traditional DAOs (Decentralized Autonomous Organizations) with governance tokens and voting. DAEs are compute-native ecosystems where:
-
-- There are no employees, partners, or customers — only **012 stakeholders** directing compute
-- Governance is proportional to compute contribution, not capital ownership
-- 80% reinvestment creates compound compute effects
-- Each FoundUp is an independent economic node that can be exfoliated (spun out) when mature
-
-The progression: DAOs → DANOs (Decentralized Autonomous Nonprofits) → smartDAOs → DAEs.
-
----
-
-## WSP Economic Protocols
-
-| WSP | Protocol | Purpose |
-|-----|----------|---------|
-| WSP 100 | DAE SmartDAO Escalation | Governance escalation rules for DAEs |
-| WSP 101 | UPS Utility Classification | Token utility categories and classification |
+The simulator ensures the model works before real tokens deploy. See [PAVS Treasury Economics](PAVS-Treasury-Economics) for the full math paper.
 
 ---
 
 ## Related Pages
 
-- [Home](https://github.com/FOUNDUPS/Foundups-Agent/wiki) — Project overview and ROC thesis
-- [FoundUps Portfolio](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-Portfolio) — Active FoundUp instances and participation model
-- [OpenClaw](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) — Swarm execution layer
-- [Published Articles & Research](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Published-Articles-&-Research) — ROC thesis evolution across the CDTC corpus
-- [Phase 3 Economic Integration](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Phase-3-Economic-Integration) — Token launch roadmap
-- [Litepaper](https://foundups.com/litepaper.html) — Full economic model specification
+- [PAVS Treasury Economics](PAVS-Treasury-Economics) — The 87KB math paper with full simulation study
+- [Simulator](Simulator) — The sustainability simulator module
+- [FoundUps Portfolio](FoundUps-Portfolio) — Active FoundUp instances
+- [Tokenized IP System](Tokenized-IP-System) — IP tokenization and patent portfolio
+- [Regenerative Enterprise](Regenerative-Enterprise) — Beyond extractive economics
+- [Published Articles & Research](Published-Articles-&-Research) — ROC thesis evolution
+- [Litepaper](https://foundups.com/litepaper.html) — Public-facing economic model (v0.2)
 
 ---
 
-[Back to Wiki Home](https://github.com/FOUNDUPS/Foundups-Agent/wiki)
+[Home](Home) · [PAVS Treasury Economics](PAVS-Treasury-Economics) · [Simulator](Simulator) · [FoundUps Portfolio](FoundUps-Portfolio)
