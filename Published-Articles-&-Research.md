@@ -114,7 +114,7 @@ The CDTC is the complete index of published articles across all LinkedIn account
 | 2025-06-09 | [Foundups.org / Foundups.com](https://www.linkedin.com/pulse/foundups-org-com-foundups/) |
 | 2025-06-06 | [The End of Infinite Growth? Architecting a Regenerative World](https://www.linkedin.com/pulse/end-infinite-growth-architecting-regenerative-world-foundups/) |
 | 2025-05-30 | [Beyond the Startup: Building Resilient, Inclusive Innovation](https://www.linkedin.com/pulse/beyond-startup-building-resilient-inclusive-innovation-foundups/) |
-| 2025-05-25 | [FoundUP$ WindSurf Protocol (WSP) Framework](https://www.linkedin.com/pulse/foundup-windsurf-protocol-wsp-framework-foundups/) |
+| 2025-05-25 | [FoundUps WindSurf Protocol (WSP) Framework](https://www.linkedin.com/pulse/foundup-windsurf-protocol-wsp-framework-foundups/) |
 | 2025-02-04 | [Building the Future: Coding Rules for an AI-Powered World](https://www.linkedin.com/pulse/building-future-coding-rules-ai-powered-world-foundups/) |
 
 ### EDUIT Inc Company Page
