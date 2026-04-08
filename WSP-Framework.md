@@ -1,6 +1,6 @@
 # WSP Framework
 
-The **Windsurf Protocol (WSP)** is the governance and compliance framework for the entire Foundups ecosystem. With **103+ numbered protocols** maintained in [`WSP_framework/src/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/WSP_framework/src), WSP defines how modules are built, tested, coordinated, evolved, and audited. Every contribution to the Foundups-Agent repository must comply with relevant WSP protocols.
+The **Windsurf Protocol (WSP)** is the governance and compliance framework for the entire Foundups ecosystem. With **116+ numbered protocols** maintained in [`WSP_framework/src/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/WSP_framework/src), WSP defines how modules are built, tested, coordinated, evolved, and audited. Every contribution to the Foundups-Agent repository must comply with relevant WSP protocols.
 
 WSP is not just a coding standard — it's the constitutional framework that makes compute-native venture building possible at scale.
 
