@@ -167,7 +167,7 @@ Every component in the system maps back to WHY:
 | **OpenClaw** | Because single-model AI is a single point of failure | Multi-model orchestration with MCP routing | Resilient agent intelligence |
 | **AI Overseer** | Because autonomous agents need trust boundaries | 4-phase validation pipeline (WSP 77) | Verified safe operations |
 | **Security Sentinel** | Because open systems attract bad actors | HoneypotDefense, IntentCategory classification | Protected autonomy |
-| **WSP Framework** | Because autonomous systems need governance | 60+ protocols from coding to economics | Self-governing operations |
+| **WSP Framework** | Because autonomous systems need governance | 116+ protocols from coding to economics | Self-governing operations |
 | **WRE Core Engine** | Because modules need orchestration | Agentic orchestrator with MPS/LLME scoring | Coordinated swarm behavior |
 | **Simulator** | Because FoundUps need economic modeling | CABR projections, FAMDaemon cycles | Data-driven decisions |
 | **rESP Framework** | Because AI coherence needs measurement | Bell State detection, Godelian constraints | Validated emergence |
