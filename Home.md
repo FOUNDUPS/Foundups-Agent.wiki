@@ -64,7 +64,7 @@ The outcome was always already there. 01(02) — the parentheses are real. The s
 
 ### Why → [Economic Model](Economic-Model)
 
-ROI is dead. ROC (Return on Compute) replaces it. UPS tokens (1 UPS = 1 satoshi) are the settlement layer. CABR (Consensus-Driven Autonomous Benefit Rate) measures ecosystem health. 80% of net profits launch more FoundUps — compound compute, not compound interest.
+ROI is dead. ROC (Return on Compute) replaces it. UPS tokens (1 UPS = 1,000 satoshis) are the settlement layer. CABR (Consensus-Driven Autonomous Benefit Rate) measures ecosystem health. 80% of net profits launch more FoundUps — compound compute, not compound interest.
 
 ### How → [OpenClaw](OpenClaw) + [AI Overseer](AI-Overseer-&-Security-Sentinel) + [Agent System](Agent-System)
 
