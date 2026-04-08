@@ -105,7 +105,7 @@ Each phase transition is validated by FMAS audit (WSP 4) and WRE orchestration (
 | Total modules | 120+ |
 | Enterprise domains | 7 + WRE Core |
 | FoundUp instances | 9 active |
-| WSP protocols governing modules | 103+ |
+| WSP protocols governing modules | 116+ |
 | Priority P0 modules | 4 (remote_builder, linkedin_agent, youtube_proxy, x_twitter) |
 | Test coverage target | ≥90% per WSP 5 |
 
