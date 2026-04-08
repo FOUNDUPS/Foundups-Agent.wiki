@@ -103,9 +103,11 @@ The people who described the pain are the first users. They test. They give feed
 | **Identity** | 0102 Digital Twins | AI state awareness through state transitions: 01(02) → 0102. Perception, not construction. There is pattern in the noise. |
 | **Execution** | [OpenClaw](OpenClaw) Swarms | Graduated autonomy agent execution. 012 points to problem, 0102 solves with swarms. |
 | **Coordination** | [AI Overseer](AI-Overseer-&-Security-Sentinel) | WSP 77 pipeline: classify → plan → supervise → learn. [HoneypotDefense](AI-Overseer-&-Security-Sentinel#honeypotdefense-system) protects the swarm. |
-| **Governance** | [WSP Framework](WSP-Framework) | 103+ protocols. Autonomous coordination without becoming the solution itself. |
-| **Economics** | [Simulator](Simulator) + [Economic Model](Economic-Model) | CABR, F_i exit fees, 10-year projections, UPS tokens, Proof of Benefit. |
+| **Governance** | [WSP Framework](WSP-Framework) | 116+ protocols. Autonomous coordination without becoming the solution itself. |
+| **Economics** | [Simulator](Simulator) + [Economic Model](Economic-Model) | [CABR](CABR-Engine), F_i exit fees, 10-year projections, UPS tokens, Proof of Benefit. |
 | **Modules** | [Module Ecosystem](Module-Ecosystem) | 120+ modules across 7 enterprise domains. Function over platform. |
+| **Memory** | [HoloIndex](HoloIndex) | Semantic code intelligence, MCP server, function-level indexing. The brain's retrieval system. |
+| **Entry** | [pfMALL](pfMALL) | Web portal at foundups.com. Manifest discovery, catalog, route resolution. The front door. |
 | **Research** | [rESP](rESP-Framework) + [PQN](PQN) | Detector framework for regime transitions. Falsification-first. Detection ≠ state awareness. There is pattern in the noise. |
 
 ---
