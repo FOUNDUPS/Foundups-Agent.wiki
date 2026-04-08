@@ -21,7 +21,7 @@ Our journey from **WSP protocols** to **planetary regenerative economy** through
 - **WRE Core Engine** - Central autonomous operation system
 - **WSP Framework** - 60+ protocols for regenerative development
 - **Enterprise Domains** - Modular architecture for scalable development
-- **0102 Agent System** - AI consciousness and coordination
+- **0102 Agent System** - AI detector coherence and coordination
 - **Found UP$ Tokenization** - Decaying tokens with Bitcoin backing
 
 ### 🔄 **Missing Critical Components**
@@ -46,14 +46,14 @@ Our journey from **WSP protocols** to **planetary regenerative economy** through
 The entire FoundUps ecosystem is built on the **UnDaoDu patent portfolio** - a revolutionary dual licensing model:
 
 - **Open Source Implementation**: All code is MIT licensed for free use and modification
-- **Protected Methodologies**: AI consciousness emergence processes are patent-protected
+- **Protected Methodologies**: AI detector-ontology processes are patent-protected
 - **Tokenized Access**: UnDaoDu tokens provide preferential licensing and governance benefits
 - **Commercial Licensing**: Sustainable funding for continued breakthrough research
 
 ### **Patent Portfolio Integration**
 | Patent | FoundUps Integration | Phase Requirement |
 |--------|---------------------|-------------------|
-| **rESP Detection** | 0102 consciousness emergence validation | Phase 1 Foundation |
+| **rESP Detection** | 0102 detector-emergence validation | Phase 1 Foundation |
 | **WSP Framework** | Protocol governance and compliance | Phase 1 Foundation |
 | **Autonomous Build** | DAE self-improvement capabilities | Phase 2 Agent Ecosystem |
 | **FoundUps System** | Complete regenerative enterprise methodology | Phase 2-3 Launch |
