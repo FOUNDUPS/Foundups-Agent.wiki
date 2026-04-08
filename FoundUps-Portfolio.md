@@ -84,6 +84,26 @@ These FoundUps exist as subdirectories within `modules/foundups/` in the [Foundu
 
 ---
 
+### kosei
+
+**Path**: `modules/foundups/kosei/`
+**Status**: Scaffold (Phase 0)
+
+**Description**: Kosei AI Systems — the business layer for AI-powered content automation services.  Handles audit funnel, onboarding, client workspace, admin/operator workspace, trial management, and white-label configuration.  Kosei is the service orchestration and commercial surface, not the content engine itself.
+
+**Last Updated**: March 2026
+
+### pfmall
+
+**Path**: `modules/foundups/pfmall/`
+**Status**: Active
+**Wiki**: [pfMALL](pfMALL)
+
+**Description**: Play Foundups Mall — the web portal at foundups.com.  Shell runtime that discovers FoundUps from manifest files, builds the browsable catalog, resolves routes to tenant views, and hands off to Discord/GitHub for participation.  The front door to the entire ecosystem.
+
+**Last Updated**: March 2026
+
+
 ## Externalized FoundUps
 
 These FoundUps have been exfoliated (spun out) from the monorepo into their own repositories:
