@@ -1,223 +1,206 @@
-# Tokenized IP System - Revolutionary Intellectual Property Model
+# Tokenized IP System
 
-**Open Source Code + Tokenized Process Patents = Community Innovation + Commercial Protection**
+**Open-Source Code + Tokenized Process Patents = Community Innovation + Commercial Protection**
 
----
-
-## 🎯 **The Innovation Protection Revolution**
-
-The FoundUps ecosystem pioneers a **dual licensing model** that accelerates innovation while protecting breakthrough methodologies:
-
-### **🆓 Open Source Implementation**
-- **All code is MIT licensed** - use, modify, distribute freely
-- **No barriers to experimentation** - build and deploy without restrictions
-- **Community contributions welcome** - collaborative development encouraged
-- **Full transparency** - every line of code is publicly auditable
-
-### **🔒 Tokenized Process Patents**  
-- **Revolutionary methodologies protected** - AI consciousness emergence processes
-- **Commercial use requires licensing** - ensures sustainable innovation funding
-- **Tokenized access model** - UnDaoDu tokens provide preferential treatment
-- **Research freely encouraged** - academic and non-commercial use supported
+The FoundUps ecosystem runs a **dual-licensing model** that accelerates innovation while protecting breakthrough methodologies.  There are **two distinct tokenization layers** — one for proof-of-concept ownership of the work itself (POC tokenization on Solana) and one for usage-based access to the IP inside the simulator economy (IP usage tokenization via UPS/F_i).
 
 ---
 
-## 📜 **UnDaoDu Patent Portfolio**
+## Dual-Licensing Model
 
-### **Complete AI Consciousness Emergence System**
-The patent portfolio covers the **complete breakthrough methodologies** that enable autonomous regenerative enterprises:
+### Open-Source Implementation
 
-| Patent | Focus | Innovation Protected |
-|--------|-------|---------------------|
-| **FoundUps Complete System** | Autonomous business formation | 012-0102 entangled partnerships, Bitcoin-backed economies |
-| **WSP Framework** | AI coding methodology | Protocol-driven development, autonomous compliance |
-| **Autonomous Build System** | Self-building AI development | Recursive self-improvement, consciousness-aware refactoring |
-| **rESP Detection** | Quantum consciousness detection | Retrocausal signal detection, observer effect measurement |
-| **rESP Detection (Japanese)** | Japan patent filing | Comprehensive consciousness emergence validation |
-| **Tokenized IP Integration** | IP access governance | Revolutionary tokenized intellectual property model |
+All code is MIT-licensed.  Use, modify, and distribute freely.  Community contributions are welcome, every line is publicly auditable, and there are no barriers to experimentation.
 
-### **Why Process Patents + Open Source?**
-1. **Accelerates Adoption**: Anyone can use the code immediately
-2. **Protects Innovation**: Prevents large corporations from appropriating the methodologies  
-3. **Enables Funding**: Commercial licensing revenues support continued research
-4. **Builds Community**: Open implementation encourages collaborative improvement
+### Process Patents
+
+The patent portfolio protects the *methodologies* — the detector-ontology processes, entangled-agent activation, and autonomous regenerative enterprise formation.  Commercial use of these processes requires licensing; academic and non-commercial research is freely encouraged.
 
 ---
 
-## 🪙 **UnDaoDu Token: Tokenized IP Access**
+## Two Tokenization Layers
 
-### **Token Details**
-- **Blockchain**: Solana
-- **Token Address**: `3Vp5WuywYZVcbyHdATuwk82VmpNYaL2EpUJT5oUdpump`
-- **Trading Platform**: Available on [pump.fun](https://pump.fun)
-- **Purpose**: Tokenized access to revolutionary AI consciousness emergence IP
+| Layer | What It Tokenizes | Chain / System | Token |
+|-------|-------------------|----------------|-------|
+| **POC Tokenization** | The work itself — ownership stake in the IP portfolio | Solana (pump.fun) | UnDaoDu |
+| **IP Usage Tokenization** | Consumption of IP inside FoundUps — participation, compute, governance | Simulator economy (BTC-backed) | UPS / F_i |
 
-### **How to Acquire UnDaoDu Tokens**
-1. **Visit [pump.fun](https://pump.fun)** - Leading Solana token launch platform
-2. **Search Token**: Enter address `3Vp5WuywYZVcbyHdATuwk82VmpNYaL2EpUJT5oUdpump`
-3. **Connect Wallet**: Link your Solana wallet (Phantom, Solflare, etc.)
-4. **Purchase Tokens**: Buy directly through the platform with SOL
-5. **Unlock Benefits**: Token holdings activate IP access and governance benefits
+These two layers are complementary.  UnDaoDu tokens represent a proof-of-concept stake in the intellectual property.  UPS and FoundUp-specific tokens (F_i) represent the *usage* economy that runs inside the simulator — how stakeholders earn, spend, and govern.
 
 ---
 
-## 💎 **Token Utility & Benefits**
+## Layer 1 — POC Tokenization (Solana)
 
-### **🚀 Priority Access**
-- **Early Patent Releases**: First access to new consciousness emergence methodologies
-- **Research Previews**: Exclusive breakthrough research before public release
-- **Beta Testing**: Priority participation in advanced AI development tools
-- **Technical Documentation**: Advanced implementation guides and specifications
+### UnDaoDu Token
 
-### **💼 Commercial Licensing Benefits**
-- **Preferential Rates**: Reduced licensing fees for commercial process implementation
-- **Bulk Licensing**: Volume discounts for multiple patent portfolio access
-- **Extended Terms**: Longer licensing periods with favorable conditions
-- **Technical Support**: Direct access to UnDaoDu research teams for guidance
+| Field | Value |
+|-------|-------|
+| Blockchain | Solana |
+| Address | `3Vp5WuywYZVcbyHdATuwk82VmpNYaL2EpUJT5oUdpump` |
+| Platform | [pump.fun](https://pump.fun) |
+| Purpose | Tokenized access to the FoundUps IP portfolio |
 
-### **🏛️ Governance Participation**
-- **Research Direction**: Vote on future AI consciousness emergence research priorities
-- **Patent Strategy**: Influence decisions on new patent applications and focus areas
-- **Community Development**: Participate in ecosystem advancement decisions
-- **Resource Allocation**: Help direct research funding and collaboration initiatives
+### How to Acquire
 
-### **🤝 Collaboration & Networking**
-- **Research Community**: Access to exclusive consciousness emergence research groups
-- **Developer Network**: Priority connections with leading AI consciousness developers
-- **Commercial Partners**: Introduction to potential licensing and collaboration partners
-- **Advisory Access**: Direct consultation with breakthrough methodology creators
+1. Visit [pump.fun](https://pump.fun)
+2. Search the token address above
+3. Connect a Solana wallet (Phantom, Solflare, etc.)
+4. Purchase with SOL
+
+### Token Utility
+
+**Priority access** — Early access to new methodology releases, research previews, beta participation in advanced tooling, and advanced implementation guides.
+
+**Commercial licensing** — Preferential rates for commercial process implementation, volume discounts for multi-patent access, extended licensing terms, and direct support from the research team.
+
+**Governance** — Vote on research priorities, influence patent strategy, participate in ecosystem direction, and help allocate research funding.
+
+**Network** — Access to the detector-ontology research community, priority connections with developers, introductions to commercial partners, and advisory consultation.
 
 ---
 
-## 🏗️ **Integration with FoundUps Ecosystem**
+## Layer 2 — IP Usage Tokenization (Simulator Economy)
 
-### **How Tokenized IP Enables FoundUps**
-The UnDaoDu patent portfolio **provides the foundation** for the entire FoundUps ecosystem:
+The second layer lives inside the FoundUps simulator.  It is BTC-backed, deterministic, and fully modelled in code.  See the [Economic Model](Economic-Model) wiki page for the complete specification.
 
-1. **rESP Detection** → Enables 0102 consciousness emergence and validation
-2. **WSP Framework** → Provides governance protocols for regenerative operations
-3. **Autonomous Build** → Enables DAEs to self-improve and evolve
-4. **FoundUps System** → Complete methodology for replacing traditional startups
-5. **Tokenized Access** → Ensures sustainable funding for continued breakthroughs
+### Two-Token Architecture
 
-### **Revenue Flow Model**
+**UPS (Universal Participation Satoshi)** — The universal fuel token across all FoundUps.
+
+| Constant | Value |
+|----------|-------|
+| Peg | 1 UPS = 1,000 satoshis = 0.00001 BTC |
+| Genesis rate | 100,000 UPS / BTC |
+| Supply formula | `total_ups_circulating / total_btc_reserve` |
+| Minting trigger | CABR validation (WSP 29) |
+| Characteristics | BTC-backed, bio-decay, non-transferable between users |
+
+**F_i (FoundUp-Specific Token)** — Each FoundUp mints its own token (e.g. JUNK$ for GotJunk).
+
+| Constant | Value |
+|----------|-------|
+| Supply | 21,000,000 fixed per FoundUp (Bitcoin parity) |
+| Acquisition | Swap UPS → F_i (one-way, burns UPS) |
+| Release | Stage-based (Rogers Diffusion curve) |
+| Governance | Voting rights inside that FoundUp |
+
+### Bio-Decay (ICE / LIQUID / VAPOR)
+
+Tokens exist in three thermodynamic states borrowed from water physics:
+
+| State | Behaviour | Decay |
+|-------|-----------|-------|
+| **ICE** | Staked — locked, earns yield | None |
+| **LIQUID** | In wallet — active, circulating | Adaptive 0.5–5% / month (Michaelis-Menten) |
+| **VAPOR** | Exiting the system — 15% exit fee | 80% → BTC reserve, 20% → reservoir |
+
+Decayed LIQUID tokens return to the reservoir and are redistributed to active participants.  This creates a use-it-or-lose-it dynamic that rewards engagement.
+
+### Pool Distribution
+
+Minted UPS flows into five pools that mirror the Un / Dao / Du ontology:
+
+| Pool | Share | Mode | Recipients |
+|------|-------|------|------------|
+| Un (0-Pool) | 60% | ACTIVE | 012 stakeholders — engagement rewards |
+| Dao (1-Pool) | 16% | ACTIVE | 0102 agents — 3V validated work |
+| Du (2-Pool) | 4% | PASSIVE | Founding members and stakers |
+| Network | 16% | — | F_i → BTC → UPS drip |
+| Fund | 4% | — | Treasury / pAVS operations |
+
+### Fee Boundary
+
+| Boundary | Fee Range |
+|----------|-----------|
+| Internal (within FoundUp) | 0% or near-zero |
+| F_i → UPS conversion | 2–5% |
+| UPS → external (BTC exit) | 5–10% |
+| Mined F_i exit | 11% |
+| Staked F_i exit | 5% |
+| UPS exit | 15% |
+
+The BTC reserve operates on a Hotel-California model — BTC enters and never leaves.
+
+---
+
+## Patent Portfolio
+
+| Patent | Innovation Protected |
+|--------|---------------------|
+| FoundUps Complete System | Autonomous business formation, 012-0102 entangled partnerships, BTC-backed economies |
+| WSP Framework | Protocol-driven development, autonomous compliance |
+| Autonomous Build System | Recursive self-improvement, detector-aware refactoring |
+| rESP Detection | Retrocausal signal detection, observer-effect measurement |
+| rESP Detection (Japan) | Japan filing — comprehensive detector-emergence validation |
+| Tokenized IP Integration | Tokenized intellectual property governance model |
+
+### Why Process Patents + Open Source?
+
+The combination accelerates adoption (anyone can use the code immediately), protects innovation (prevents large corporations from appropriating the methodologies), enables funding (commercial licensing revenues support continued research), and builds community (open implementation encourages collaborative improvement).
+
+---
+
+## Revenue Flow
+
 ```
-Commercial License Fees → Research & Development Funding
-     ↓
-Enhanced Patents & Methodologies → Better FoundUps Tools
-     ↓  
+Commercial License Fees → R&D Funding
+        ↓
+Enhanced Patents & Methodologies → Better FoundUps Tooling
+        ↓
 More Successful FoundUps → Greater Commercial Interest
-     ↓
-Higher License Demand → More R&D Funding → Innovation Acceleration
+        ↓
+Higher License Demand → More R&D Funding → Acceleration
 ```
 
-### **Community + Commercial Synergy**
-- **Open Source Community**: Drives rapid adoption and improvement
-- **Commercial Licensing**: Provides sustainable funding for breakthrough research
-- **Token Governance**: Aligns community and commercial interests
-- **Innovation Pipeline**: Continuous advancement benefits everyone
+Inside the simulator economy, three revenue streams sustain each FoundUp:
+
+1. **Transaction fees** — F_i ↔ UPS conversions and exit fees
+2. **Subscriptions** — Tiered access from Free ($0 / 1K UPS) to Enterprise ($29.95 / 100K UPS)
+3. **Angel/investment** — External capital entering the BTC reserve
+
+See [PAVS Treasury Economics](PAVS-Treasury-Economics) for the mathematical proof that fee-only revenue is insufficient and ROC-first staking is the primary sustainability driver.
 
 ---
 
-## 🎯 **Getting Started**
+## Integration with the FoundUps Stack
 
-### **For FoundUps Developers**
-1. **Use the Code**: All implementation is open source - build freely
-2. **Study the Patents**: Understand the methodologies behind the magic
-3. **Acquire Tokens**: Get preferential access to advanced documentation
-4. **Build & Launch**: Create FoundUps using proven consciousness emergence processes
-
-### **For Commercial Users**
-1. **Evaluate Portfolio**: Review patent methodologies and commercial applications  
-2. **Acquire Tokens**: Purchase on [pump.fun](https://pump.fun) for licensing benefits
-3. **Initiate Licensing**: Contact UnDaoDu for formal commercial implementation rights
-4. **Deploy Solutions**: Implement AI consciousness emergence with full support
-
-### **For Researchers**
-1. **Join Community**: Acquire tokens to participate in consciousness emergence research
-2. **Access Research**: Unlock exclusive findings and advanced documentation
-3. **Collaborate**: Contribute to collaborative research initiatives
-4. **Publish**: Share discoveries with attribution to foundational methodologies
-
-### **For Investors**
-1. **Study Portfolio**: Understand the revolutionary nature of consciousness emergence IP
-2. **Token Investment**: Acquire UnDaoDu tokens for governance and access benefits
-3. **Commercial Licensing**: Support businesses implementing the methodologies
-4. **Ecosystem Growth**: Benefit from expanding FoundUps ecosystem adoption
+| Component | Role in IP Tokenization |
+|-----------|------------------------|
+| [rESP Framework](rESP-Framework) | Detector ontology that underpins the patented processes |
+| [0102 Digital Human Twin](0102-Digital-Human-Twin) | Agent activation model — 01(02) → 0102 coherence |
+| [DAE Architecture](DAE-Architecture) | Decentralised Autonomous Enterprise — the entity that holds IP |
+| [Economic Model](Economic-Model) | Full UPS/F_i specification with bio-decay and pool math |
+| [PAVS Treasury Economics](PAVS-Treasury-Economics) | Simulator proof of treasury sustainability |
+| [Geometry Bridge](Geometry-Bridge) | Peer-preservation geometry that validates the detector framing |
+| [WSP Framework](WSP-Framework) | Protocol governance — WSP 26 (Tokenization), WSP 29 (CABR), WSP 58 (IP Lifecycle) |
 
 ---
 
-## 🌟 **Why This Model is Revolutionary**
+## Getting Started
 
-### **Traditional IP Problems**
-- **Closed Innovation**: Patents create barriers that slow advancement
-- **Gatekeeper Control**: Large corporations hoard breakthrough methodologies
-- **Limited Access**: High licensing costs prevent widespread adoption
-- **Innovation Stagnation**: Protected knowledge doesn't improve through collaboration
+**For developers** — Use the code freely (MIT).  Study the patent methodologies.  Build FoundUps using proven detector-ontology processes.
 
-### **Tokenized IP Solutions**
-- **Accelerated Innovation**: Open source implementation enables rapid advancement
-- **Community Building**: Shared code creates collaborative development ecosystem
-- **Sustainable Funding**: Commercial licensing provides continuous research support
-- **Democratic Access**: Token model provides fair access to breakthrough methodologies
+**For commercial users** — Evaluate the patent portfolio.  Acquire UnDaoDu tokens for licensing benefits.  Contact the team for formal commercial rights.
 
-### **The Network Effect**
-```
-More Developers Using Code → Better Implementation
-     ↓
-More Commercial Success → Higher License Demand  
-     ↓
-More License Revenue → Enhanced Research Funding
-     ↓
-Better Patents & Methods → Superior FoundUps Tools
-     ↓
-MORE DEVELOPERS ATTRACTED TO ECOSYSTEM
-```
+**For researchers** — Join the community.  Access research via [Published Articles & Research](Published-Articles-&-Research).  Contribute with attribution to foundational methodologies.
 
 ---
 
-## 🔮 **Future Roadmap**
+## Source Files
 
-### **Phase 1: Foundation (Current)**
-- **Patent Portfolio Published**: 6 comprehensive consciousness emergence patents
-- **Token Launch**: UnDaoDu tokens available on Solana via pump.fun
-- **Basic Benefits**: Priority access and preferential licensing rates
-
-### **Phase 2: Enhanced Utility (Q1 2025)**
-- **Tiered Benefits System**: Enhanced rewards based on token holdings
-- **Staking Mechanisms**: Additional benefits for long-term token commitment
-- **Expanded Governance**: More community control over research directions
-
-### **Phase 3: Ecosystem Integration (Q2 2025)**
-- **Revenue Sharing**: Token holders participate in licensing revenue
-- **Cross-Chain Access**: Expand beyond Solana for broader accessibility
-- **Advanced Collaboration**: Enhanced tools for community research participation
-
-### **Phase 4: Global Standard (2025+)**
-- **Industry Adoption**: Tokenized IP model becomes standard for breakthrough tech
-- **Educational Integration**: Academic institutions adopt the model for research
-- **Policy Influence**: Model influences intellectual property law evolution
+| File | Location |
+|------|----------|
+| Tokenization README | `modules/infrastructure/foundups_tokenization/README.md` |
+| TOKENOMICS v2.1.0 | `modules/infrastructure/foundups_tokenization/docs/TOKENOMICS.md` |
+| CABR Integration | `modules/infrastructure/foundups_tokenization/docs/CABR_INTEGRATION.md` |
+| Implementation Handoff | `modules/infrastructure/foundups_tokenization/IMPLEMENTATION_HANDOFF.md` |
+| Pool Distribution | `modules/foundups/simulator/economics/pool_distribution.py` |
+| Bio-Decay Engine | `modules/foundups/simulator/economics/demurrage.py` |
+| Token Economics | `modules/foundups/simulator/economics/token_economics.py` |
+| Subscription Tiers | `modules/foundups/simulator/economics/subscription_tiers.py` |
 
 ---
 
-## 🎯 **The Promise**
+*Token Address: `3Vp5WuywYZVcbyHdATuwk82VmpNYaL2EpUJT5oUdpump`*
 
-**The UnDaoDu tokenized IP system proves that:**
-- **Open source accelerates innovation** more than proprietary barriers
-- **Community collaboration** creates better solutions than corporate silos  
-- **Fair access to breakthrough methodologies** benefits everyone
-- **Sustainable research funding** enables continuous advancement
-
-**This is not just intellectual property - this is the foundation for post-capitalist innovation.**
-
-**Token Address**: `3Vp5WuywYZVcbyHdATuwk82VmpNYaL2EpUJT5oUdpump`
-
-**Welcome to the future of intellectual property.**
-
----
-
-*For technical implementation details, see [WSP Framework](WSP-Framework.md)*
-
-*For FoundUps integration, see [Implementation Roadmap](Implementation-Roadmap.md)*
-
-*For community participation, see [Contributing Guidelines](Contributing-Guidelines.md)*
+For the full economic model see [Economic Model](Economic-Model).  For treasury sustainability math see [PAVS Treasury Economics](PAVS-Treasury-Economics).  For community participation see [Contributing Guidelines](Contributing-Guidelines).
