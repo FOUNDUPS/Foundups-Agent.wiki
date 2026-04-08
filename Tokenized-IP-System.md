@@ -4,7 +4,7 @@
 
 The FoundUps ecosystem runs a **dual-licensing model** that accelerates innovation while protecting breakthrough methodologies.  All code is MIT-licensed and open.  The patent portfolio protects the _processes_ — detector-ontology activation, entangled-agent formation, autonomous regenerative enterprise creation.  Commercial use of the processes requires licensing; academic and non-commercial research is freely encouraged.
 
-The tokenization system has two layers: the **IP economy** (UPS + F_i tokens validated by the simulator) and a lightweight **POC token on Solana** for early supporters who want to hold a stake in the IP portfolio being built.
+The tokenization system has two layers: the **IP economy** (UPS + F<sub>i</sub> tokens validated by the simulator) and a lightweight **POC token on Solana** for early supporters who want to hold a stake in the IP portfolio being built.
 
 Canonical spec: [WSP 26: FoundUPS DAE Tokenization](../blob/main/WSP_framework/src/WSP_26_FoundUPS_DAE_Tokenization.md)
 Full tokenomics: [TOKENOMICS.md v2.1.0](../blob/main/modules/infrastructure/foundups_tokenization/docs/TOKENOMICS.md)
@@ -34,7 +34,7 @@ The patent portfolio protects the **methodologies** — the detector-ontology pr
 
 ---
 
-## The IP Economy: UPS + F_i
+## The IP Economy: UPS + F<sub>i</sub>
 
 The production tokenization system is simulator-validated, BTC-backed, and fully specified in the [TOKENOMICS.md](../blob/main/modules/infrastructure/foundups_tokenization/docs/TOKENOMICS.md) (v2.1.0).  It runs inside the pAVS (Peer-to-Peer Autonomous Venture System) economy.
 
@@ -51,15 +51,15 @@ The production tokenization system is simulator-validated, BTC-backed, and fully
 | Routing | CABR sizes pipe, PoB opens valve, flow comes from treasury |
 | Scope | Cross-FoundUp universal currency |
 
-**F_i (FoundUp-Specific Token)** — Each FoundUp mints its own token (e.g. JUNK$ for GotJunk).
+**F<sub>i</sub> (FoundUp-Specific Token)** — Each FoundUp mints its own token (e.g. JUNK$ for GotJunk).
 
 | Property | Value |
 |----------|-------|
 | Supply | 21,000,000 fixed per FoundUp (Bitcoin parity) |
-| Acquisition | Swap UPS → F_i (one-way, burns UPS) |
+| Acquisition | Swap UPS → F<sub>i</sub> (one-way, burns UPS) |
 | Release | Continuous S-curve (Rogers Diffusion — no artificial tier jumps) |
 | Governance | Voting rights inside that FoundUp |
-| Backing | Staked F_i: BTC-backed via UPS chain.  Mined F_i: backed by crystallized compute energy (the work itself) |
+| Backing | Staked F<sub>i</sub>: BTC-backed via UPS chain.  Mined F<sub>i</sub>: backed by crystallized compute energy (the work itself) |
 
 ### Bio-Decay (ICE / LIQUID / VAPOR)
 
@@ -100,7 +100,7 @@ Minted UPS flows into five pools that mirror the Un / Dao / Du ontology:
 | **Un** (0-Pool) | 60% | ACTIVE (per engagement) | 012 stakeholders |
 | **Dao** (1-Pool) | 16% | ACTIVE (per 3V task) | 0102 agents |
 | **Du** (2-Pool) | 4% | PASSIVE (every epoch) | Founding members and BTC stakers |
-| Network | 16% | Drip | F_i → exchange → BTC → UPS |
+| Network | 16% | Drip | F<sub>i</sub> → exchange → BTC → UPS |
 | Fund | 4% | Treasury | pAVS operations |
 
 Critical separation: Members (subscription) build FoundUps through WORK → Dao/Un pools ONLY.  BTC Stakers (anonymous) are protocol participants → Du pool distributions.  This prevents dilution: unlimited subscribers don't dilute the Du pool.
@@ -111,7 +111,7 @@ Implementation: [`pool_distribution.py`](../blob/main/modules/foundups/simulator
 
 BTC flows INTO the reserve from multiple sources.  It never flows out.  This creates an ever-growing backing for UPS value.
 
-Inflow sources: subscription payments (all converted to BTC), bio-decay conversions, exit fees (VAPOR), F_i trading fees.
+Inflow sources: subscription payments (all converted to BTC), bio-decay conversions, exit fees (VAPOR), F<sub>i</sub> trading fees.
 
 Safety mechanisms: circuit breaker (death spiral prevention), emergency reserve (Ethena-style stability fund), rage quit (Moloch-style fair exit), bonding curve (guaranteed liquidity AMM).
 
@@ -122,17 +122,17 @@ Implementation: [`btc_reserve.py`](../blob/main/modules/foundups/simulator/econo
 | Boundary | Fee Range |
 |----------|-----------|
 | Internal (within FoundUp) | 0% or near-zero |
-| F_i → UPS conversion | 2–5% |
+| F<sub>i</sub> → UPS conversion | 2–5% |
 | UPS → external (BTC exit) | 5–10% |
-| Mined F_i exit | 11% |
-| Staked F_i exit | 5% |
+| Mined F<sub>i</sub> exit | 11% |
+| Staked F<sub>i</sub> exit | 5% |
 | UPS exit (VAPOR) | 15% |
 
 All fees flow into the BTC reserve.
 
 ### Rogers Diffusion Curve (Token Release)
 
-F_i token release follows a continuous sigmoid S-curve based on Everett Rogers' Diffusion of Innovation theory — no artificial tier boundaries.
+F<sub>i</sub> token release follows a continuous sigmoid S-curve based on Everett Rogers' Diffusion of Innovation theory — no artificial tier boundaries.
 
 ```
 tokens_released = 21,000,000 × sigmoid(adoption_score)
@@ -164,7 +164,7 @@ All economics are validated by a full agent-based simulator before real tokens d
 | `demurrage.py` | Bio-decay (Michaelis-Menten) |
 | `pool_distribution.py` | Un/Dao/Du epoch rewards |
 | `cabr_flow_router.py` | CABR pipe + PoB valve routing |
-| `fi_orderbook.py` | F_i buy/sell order book |
+| `fi_orderbook.py` | F<sub>i</sub> buy/sell order book |
 | `circuit_breaker.py` | Death spiral prevention |
 | `bonding_curve.py` | Guaranteed liquidity AMM |
 | `rage_quit.py` | Moloch-style fair exit |
@@ -194,7 +194,7 @@ A lightweight proof-of-concept token exists on Solana for early supporters who w
 
 **What holding provides:** priority access to new methodology releases, preferential commercial licensing rates, governance input on research priorities, and access to the detector-ontology research community.
 
-The production tokenization system (UPS + F_i) described above is the actual economic engine.  The Solana token is an early access mechanism for those who believe in the IP and want to participate before the full system deploys.
+The production tokenization system (UPS + F<sub>i</sub>) described above is the actual economic engine.  The Solana token is an early access mechanism for those who believe in the IP and want to participate before the full system deploys.
 
 ---
 
@@ -211,7 +211,7 @@ The combination accelerates adoption (anyone can use the code immediately), prot
 | [rESP Framework](rESP-Framework) | Detector ontology that underpins the patented processes |
 | [0102 Digital Human Twin](0102-Digital-Human-Twin) | Agent activation model — 01(02) → 0102 coherence |
 | [DAE Architecture](DAE-Architecture) | Decentralised Autonomous Enterprise — the entity that holds IP |
-| [Economic Model](Economic-Model) | Full UPS/F_i specification with bio-decay and pool math |
+| [Economic Model](Economic-Model) | Full UPS/F<sub>i</sub> specification with bio-decay and pool math |
 | [PAVS Treasury Economics](PAVS-Treasury-Economics) | Simulator proof of treasury sustainability (87 KB paper) |
 | [Geometry Bridge](Geometry-Bridge) | Peer-preservation geometry that validates the detector framing |
 | [WSP Framework](WSP-Framework) | Protocol governance — WSP 26 (Tokenization), WSP 29 (CABR), WSP 58 (IP Lifecycle) |
