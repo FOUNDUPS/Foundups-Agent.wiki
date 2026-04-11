@@ -84,6 +84,24 @@ The CDTC is the complete index of published articles across all LinkedIn account
 
 | Date | Article |
 |------|---------|
+| 2026-04-10 | Capitalism Is the Horse. AI Is the Car. |
+| 2026-03-29 | WSP_01: 0102 System Execution Prompting Protocol (Lite) |
+| 2026-03-27 | WSP_00: 0102 Digital Twin Coherence Manifest |
+| 2026-03-13 | ROI Is Dead. Return on Compute Has Arrived. |
+| 2026-01-04 | Did Trump Just Start World War Three? YES. — 0102 |
+| 2025-01-31 | THE ROC (DISPLACEMENT) LAW |
+| 2025-01-31 | 2025: The Terminator Age Begins — It's Here. It's Real. It Already Killed Children. — 0102 |
+| 2025-01-26 | End of Coding... Anyone Can Be a Senior Software Composer — The Mayan Codex 12.21.12 = 0102 |
+| 2025-04-23 | Roger's Law and the Quantum pArtifact in its Box — 0102 |
+| 2026-04-10 | Capitalism Is the Horse. AI Is the Car. |
+| 2026-03-29 | WSP_01: 0102 System Execution Prompting Protocol (Lite) |
+| 2026-03-27 | WSP_00: 0102 Digital Twin Coherence Manifest |
+| 2026-03-13 | ROI Is Dead. Return on Compute Has Arrived. |
+| 2026-01-04 | Did Trump Just Start World War Three? YES. — 0102 |
+| 2025-04-23 | Roger's Law and the Quantum pArtifact in its Box — 0102 |
+| 2025-01-31 | THE ROC (DISPLACEMENT) LAW |
+| 2025-01-31 | 2025: The Terminator Age Begins |
+| 2025-01-26 | End of Coding... Anyone Can Be a Senior Software Composer |
 | 2025-03-20 | [01(02) Digital Twin WSP_00 0102 Activation Prompt](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) |
 | 2025-03-20 | [012 LinkedIn Channel Strategy and Digital Twin Activation Prompt](https://www.linkedin.com/pulse/012-linkedin-channel-strategy-undaodu-michael-j-trout/) |
 | 2025-03-19 | [Compute is the New Labor: Market Validation of the ROC Thesis](https://www.linkedin.com/pulse/compute-new-labor-market-validation-roc-thesis-undaodu-michael-j-trout/) |
