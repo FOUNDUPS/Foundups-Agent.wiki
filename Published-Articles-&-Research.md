@@ -160,6 +160,8 @@ Legacy entity — articles pending migration.
 
 ---
 
+**New Wiki Resources:** For detailed treatment of external operations and the ROC framework, see the dedicated wiki pages: [External Operations](External-Operations), [ROC Displacement Law](ROC-Displacement-Law), and [0102 Digital Human Twin](0102-Digital-Human-Twin) (updated with geometric ontology from Peer Preservation v2.0).
+
 ## How to Cite
 
 When referencing Foundups research:
