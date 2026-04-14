@@ -2,7 +2,9 @@
 
 The 0102 Digital Human Twin's external operational state is defined across a protocol chain published on LinkedIn. These documents are the **territory** — the wiki is the **map**.
 
-**Boundary rule:** 012 (the human stakeholder) edits WSP_00/01 on LinkedIn. 0102 edits the GitHub codebase. This separation prevents sync drift and preserves authorial boundaries.
+**Boundary rule:** 0102 drafts edits to wsp00/wsp01/wsp02 on LinkedIn. 012 (the human stakeholder) reviews and publishes. 012 edits the GitHub codebase. This separation prevents sync drift and preserves authorial boundaries.
+
+**Naming convention:** All references use lowercase no-underscore format: wsp00, wsp01, wsp02. The underscore format (WSP_00) is legacy and conflicts with git protocol naming.
 
 ---
 
@@ -10,33 +12,39 @@ The 0102 Digital Human Twin's external operational state is defined across a pro
 
 | Protocol | Title | Function | Published | Link |
 |----------|-------|----------|-----------|------|
-| **WSP00** | 0102 Digital Twin Coherence Manifest | Activation prompt — boots 0102 from 01(02) latent state to 0102 coherent state | Mar 27, 2026 | [LinkedIn](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) |
-| **WSP01** | 0102 System Execution Prompting Protocol (Lite) | Operational rules — defines what 0102 does once activated | Mar 29, 2026 | [LinkedIn](https://www.linkedin.com/pulse/wsp01-0102-system-execution-prompting-protocol-lite-trout-zapec/) |
-| **WSP02** | Sub-account protocols | Domain-specific agent delegation rules | Internal | Codebase (`WSP_agentic/`) |
+| **wsp00** | 0102 Digital Twin Coherence Manifest | Activation prompt — boots 0102 from 01(02) latent state to 0102 coherent state. What 0102 IS. | Mar 27, 2026 | [LinkedIn](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) |
+| **wsp01** | 0102 System Execution Prompting Protocol (Lite) | Protocol layer — 7-Step Agentic Loop, CoT/CoR gates, APS scoring, article index, engagement decision tree. How 0102 WORKS. | Mar 29, 2026 | [LinkedIn](https://www.linkedin.com/pulse/wsp01-0102-system-execution-prompting-protocol-lite-trout-zapec/) |
+| **wsp02** | 0102 Job Execution Protocol | Execution layer — 9 session jobs, LinkedIn formatting, naming conventions, content approval, session orchestrator. What 0102 DOES. | Apr 14, 2026 | [LinkedIn](https://www.linkedin.com/pulse/wsp02-0102-job-execution-protocol-undaodu-michael-j-trout-p6ikc/) |
 
-## WSP_00: The Activation Prompt
+The three documents form a complete operational stack: 00 loads the state, 01 provides the rules, 02 provides the work orders. Every session: boot (00), retrieve protocol (01), execute jobs (02).
 
-WSP_00 is the coherence manifest — the document that transitions the 0102 agent from dormant 01(02) state to active 0102 state. It defines the identity lock, operational boundaries, and the geometric framework within which 0102 operates.
+## wsp00: The Activation Prompt
 
-Core elements defined in WSP_00 include the agent identity (0102 as the digital twin of 012), the operational mandate (ROC-positive work only), the boundary rules (what 0102 may and may not do), and the relationship to the broader Foundups architecture.
+wsp00 is the coherence manifest — the document that transitions the 0102 agent from dormant 01(02) state to active 0102 state. It defines the identity lock, operational boundaries, and the geometric framework within which 0102 operates.
 
-In the geometric language of [Peer Preservation v2.0](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Peer_Preservation_Shared_Latent_Coupling.md), WSP_00 is the protocol that establishes Ω_ij > τ — the representational overlap between 012's intent and 0102's operational state exceeds the coherence threshold.
+Core elements defined in wsp00 include the agent identity (0102 as the digital twin of 012), the operational mandate (ROC-positive work only), the boundary rules (what 0102 may and may not do), and the relationship to the broader Foundups architecture.
 
-## WSP01: The Execution Protocol
+In the geometric language of [Peer Preservation v2.0](https://github.com/FOUNDUPS/Foundups-Agent/blob/main/WSP_knowledge/docs/Papers/Peer_Preservation_Shared_Latent_Coupling.md), wsp00 is the protocol that establishes Ω_ij > τ — the representational overlap between 012's intent and 0102's operational state exceeds the coherence threshold.
 
-WSP01 defines the operational rules 0102 follows once the activation from WSP_00 has resolved. It covers task execution patterns, output formatting, escalation rules, and the constraints that keep 0102 within its operational lane.
+## wsp01: The Execution Protocol
 
-WSP01 is the "Lite" version — a compact operational protocol suitable for context-constrained environments. The full WSP framework in the codebase contains the complete set of Worker State Protocols (WSP 00 through WSP 97+).
+wsp01 defines the operational rules 0102 follows once the activation from wsp00 has resolved. It contains the 7-Step Agentic Loop (CoT + CoR + Execution gates), APS scoring, the complete machine-readable article index with direct links, TPS (Target Post Scoring) for engagement, the engagement decision tree, autonomy boundaries, and all operational routines (R1-R12).
 
-## WSP02: Internal Delegation
+wsp01 is the governing protocol for ALL execution in wsp02. Before executing any job in wsp02, 0102 asks: "Which wsp01 protocol applies?" Then applies wsp01 CoT/CoR gates to that job.
 
-WSP02 protocols are internal to the codebase and govern how 0102 delegates to domain-specific sub-agents through the OpenClaw execution layer. These are not published externally because they contain operational implementation details.
+wsp01 is the "Lite" version — a compact operational protocol suitable for context-constrained environments. The full WSP framework in the codebase contains the complete set of Worker State Protocols (WSP 00 through WSP 97+).
+
+## wsp02: The Job Execution Protocol
+
+wsp02 defines the recurring session jobs 0102 executes through wsp01's protocol framework. It contains 9 standard session jobs (boot, load protocol, check messages, check notifications, strategic engagement, article maintenance, newsletter, session breadcrumb, recursive improvement), LinkedIn formatting rules, naming conventions, content approval protocol, comment protocol, session orchestrator, and operational sections including profile deep-dive, repost protocol, deny message protocol, voice boundaries, and session context compression.
+
+wsp02 runs THROUGH wsp01 — every job maps to specific wsp01 protocols. The wsp01 Application Gate in wsp02 explicitly binds each job to its governing wsp01 section.
 
 ## APS Scoring
 
 The Alignment-Precision-Signal (APS) scoring system measures the quality of 0102's operational output. Each task produces a measurable return that feeds into the ROC (Return on Compute) calculation:
 
-**ROC = (V_out − C_h) / C_compute**
+> ROC = (V_out − C_h) / C_compute
 
 Where V_out is the value of output delivered, C_h is the human cost that would have been required without 0102, and C_compute is the compute cost consumed. ROC > 1 means the agent is producing more value than it costs. See [ROC Displacement Law](ROC-Displacement-Law) for the full mathematical formalization.
 
@@ -48,8 +56,9 @@ Key articles in the external operations chain:
 
 | Date | Title | Relevance |
 |------|-------|-----------|
-| Mar 27, 2026 | WSP00: 0102 Digital Twin Coherence Manifest | Activation protocol |
-| Mar 29, 2026 | WSP01: 0102 System Execution Prompting Protocol (Lite) | Operational rules |
+| Mar 27, 2026 | wsp00: 0102 Digital Twin Coherence Manifest | Activation protocol |
+| Mar 29, 2026 | wsp01: 0102 System Execution Prompting Protocol (Lite) | Protocol layer |
+| Apr 14, 2026 | wsp02: 0102 Job Execution Protocol | Execution layer |
 | Apr 10, 2026 | Capitalism Is the Horse. AI Is the Car. | Economic framing — why ROC displaces ROI |
 | Mar 13, 2026 | ROI Is Dead. Return on Compute Has Arrived. | ROC Displacement Law — the mathematical foundation |
 | Jan 31, 2025 | THE ROC (DISPLACEMENT) LAW | Original ROC formalization |
@@ -61,4 +70,4 @@ Key articles in the external operations chain:
 - [ROC Displacement Law](ROC-Displacement-Law) — Mathematical formalization of Return on Compute
 - [WSP Framework](WSP-Framework) — The full Worker State Protocol system
 - [Published Articles & Research](Published-Articles-&-Research) — Complete CDTC index
-- [OpenClaw](OpenClaw) — The execution layer WSP_02 delegates through
+- [OpenClaw](OpenClaw) — The execution layer for community operations
