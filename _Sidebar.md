@@ -32,6 +32,7 @@
 - [Regenerative Enterprise](Regenerative-Enterprise)
 - [PAVS Treasury Economics](PAVS-Treasury-Economics)
 - [CABR Engine](CABR-Engine)
+- [FoundUps MCP Bridge](FoundUps-MCP-Bridge)
 
 **Phases**
 - [Phase 1: Foundation](Phase-1-Foundation) ✅
