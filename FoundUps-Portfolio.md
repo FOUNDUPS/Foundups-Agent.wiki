@@ -42,8 +42,9 @@ These FoundUps exist as subdirectories within `modules/foundups/` in the [Foundu
 
 - **Path**: `modules/foundups/gotjunk/`
 - **External Repo**: [FOUNDUPS/gotjunk](https://github.com/FOUNDUPS/gotjunk)
-- **Status**: Exfoliating (extraction in progress)
-- **Description**: Junk removal and recycling FoundUp. The most mature instance — the first to complete the full incubation-to-independence pipeline. External repo created April 2026; history extraction via `git filter-repo` in progress.
+- **Backup**: [Foundup/gotjunk](https://github.com/Foundup/gotjunk)
+- **Status**: Exfoliated (238 commits) — Hermes test subject
+- **Description**: Junk removal and recycling FoundUp. The most mature instance — first to complete the full incubation-to-independence pipeline. 238 commits extracted via `git filter-repo` and synced to both remotes. Currently under Hermes foreman testing before opening to external contributor agents.
 - **Last Updated**: April 2026
 
 ### move2japan
@@ -56,11 +57,12 @@ These FoundUps exist as subdirectories within `modules/foundups/` in the [Foundu
 
 ### pqn_swarm_hub
 
-- **Path**: `modules/foundups/pqn_swarm_hub/`
+- **Path**: `modules/foundups/pqn_swarm_hub/` (stub — exfoliated)
 - **External Repo**: [FOUNDUPS/science-swarm-hub](https://github.com/FOUNDUPS/science-swarm-hub)
-- **Status**: Incubating (Active Development)
-- **Description**: PQN (Persistent Quantum Narratives) Swarm Hub — a distributed scientific computation FoundUp. Bridges PQN alignment detection into submission flows. The most recently active module with detector bridge wiring completed March 29, 2026.
-- **Last Updated**: March 29, 2026
+- **Backup**: [Foundup/science-swarm-hub](https://github.com/Foundup/science-swarm-hub)
+- **Status**: Exfoliated (v0.12.0 released)
+- **Description**: PQN (Persistent Quantum Narratives) Swarm Hub — distributed scientific computation FoundUp. PQN work registry, rESP submissions, verification, and contribution measurement. Python package: `pqn_swarm_hub`. Monorepo directory is now a stub that re-exports from the installed package. First fully completed exfoliation with dual-remote (FOUNDUPS + Foundup backup).
+- **Last Updated**: April 2026
 
 ### pqn_portal
 
@@ -137,8 +139,8 @@ These FoundUps have been exfoliated (spun out) from the monorepo into their own 
 
 - **Repository**: [FOUNDUPS/gotjunk](https://github.com/FOUNDUPS/gotjunk)
 - **Backup**: [Foundup/gotjunk](https://github.com/Foundup/gotjunk)
-- **Status**: Exfoliating (repo created, history extraction in progress)
-- **Description**: Junk removal and recycling FoundUp. The first FoundUp to complete the full incubation-to-independence pipeline. External repo created April 2026 as the target for `git filter-repo` extraction with full commit history from the monorepo.
+- **Status**: Exfoliated (238 commits extracted)
+- **Description**: Junk removal and recycling FoundUp. First FoundUp to complete the full incubation-to-independence pipeline via `git filter-repo` extraction with full commit history. 238 commits synced to both FOUNDUPS and Foundup backup. Currently a Hermes builder test subject — validating the foreman pattern before opening to external contributor agents.
 
 ### AutoPost
 
@@ -148,22 +150,28 @@ These FoundUps have been exfoliated (spun out) from the monorepo into their own 
 ### science-swarm-hub
 
 - **Repository**: [FOUNDUPS/science-swarm-hub](https://github.com/FOUNDUPS/science-swarm-hub)
-- **Status**: External Reference Repo
-- **Description**: External reference repository for distributed scientific computation. Pre-exfoliation prep for future spin-out and contributor onboarding.
+- **Backup**: [Foundup/science-swarm-hub](https://github.com/Foundup/science-swarm-hub)
+- **Status**: Exfoliated (v0.12.0 — Standalone release-ready)
+- **Monorepo stub**: `modules/foundups/pqn_swarm_hub/`
+- **Package**: `pqn_swarm_hub` (Python, MIT license)
+- **Description**: Science Swarm Hub FoundUp — PQN work registry, rESP submissions, verification, and contribution measurement. The most complete exfoliation to date: 24 commits, tagged release, dual-remote backup, proper package structure. Currently a Hermes builder test subject.
 
 ---
 
 ## External Integrations
 
-These are external open-source projects forked into the FOUNDUPS organization for integration with the FoundUp ecosystem. External agents and swarms use these as upstream tooling.
+These are external open-source projects forked into the FOUNDUPS organization as core infrastructure for FoundUp building and execution.
 
 ### hermes-agent
 
 - **Repository**: [FOUNDUPS/hermes-agent](https://github.com/FOUNDUPS/hermes-agent)
 - **Upstream**: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-- **Status**: Forked (April 2026)
-- **Description**: Hermes Agent by Nous Research — "The agent that grows with you." Forked into FOUNDUPS as the foundation for agent execution infrastructure. Hermes provides the core agentic runtime (tool use, memory, skills, sessions) that FoundUp swarms can extend. Integration points include OpenClaw swarm coordination, CABR loop execution, and DAE agent orchestration.
-- **Integration Status**: Evaluating — mapping Hermes agent capabilities to FoundUp DAE architecture
+- **Status**: Forked (April 2026) — Active testing
+- **Role**: Foreman/builder agent for FoundUp extraction and construction
+- **Description**: Hermes Agent is the builder that constructs FoundUps. Forked into FOUNDUPS as the foreman agent — supervised by [AI Overseer](AI-Overseer-&-Security-Sentinel), dispatched by [OpenClaw](OpenClaw), powered by [IronClaw](WRE-Core-Engine) local models. Hermes provides the agentic runtime (tool use, memory, skills, sessions, model routing) that executes the actual building work: terminal commands, file operations, browser automation, code generation. Currently being tested on live FoundUps (gotjunk, science-swarm-hub) before opening external repos to contributor agents.
+- **Architecture Position**: OpenClaw dispatches → Hermes builds → AI Overseer supervises
+- **Test Subjects**: [FOUNDUPS/gotjunk](https://github.com/FOUNDUPS/gotjunk), [FOUNDUPS/science-swarm-hub](https://github.com/FOUNDUPS/science-swarm-hub)
+- **Integration Status**: Active — validating foreman pattern on live FoundUp extraction before enabling external agent onboarding
 
 ---
 
