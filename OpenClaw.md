@@ -11,22 +11,52 @@ OpenClaw receives decomposed tasks from Foundups-Agent, routes them through WSP 
 ## Where OpenClaw Sits
 
 ```
-Foundups-Agent (the intelligence — coordinates the swarm)
-    │
-    ├── OpenClaw (the arms — executes tasks)
-    │       ├── Domain DAEs (specialized execution agents)
-    │       └── IronClaw (local-model execution backend)
-    │
-    ├── AI Overseer (security + safety enforcement)
-    │
-    ├── WRE Core (autonomous build engine)
-    │
-    └── OBAI (community helper bot — non-admin, Discord-facing)
+FOUNDUPS-AGENT (Monorepo — The Whole System)
+│
+├── AI OVERSEER (Security Supervisor)
+│       - Security sentinels (OpenClaw, FAM, WSP Framework)
+│       - Permission enforcement over all agents
+│       - CABR V1/V2/V3 quality gates
+│               │ supervises
+│               ▼
+├── OPENCLAW (Coordination/Dispatch Layer)
+│       - Intent routing (openclaw_intent_planner.py)
+│       - Permission gates (openclaw_permission_policy.py)
+│       - Execution bundles (openclaw_execution_bundle.py)
+│       - WSP protocol enforcement
+│       - Swarm dispatch to workers
+│               │ dispatches to
+│               ▼
+├── HERMES (Foreman/Builder Agent)
+│       - FoundUp extraction (HermesFoundUpBuilder)
+│       - Model routing (vision/code/reasoning/triage/voice)
+│       - Tool execution (terminal, file, browser)
+│       - Skills execution with skills_guard.py
+│               │ powered by
+│               ▼
+├── IRONCLAW (Local Model Backend)
+│       - LM Studio (localhost:1234)
+│       - llama_cpp direct loading
+│       - Model resolution (local_llm_resolver.py)
+│       - Singletons (ai_engine_singletons.py)
+│
+├── WRE Core (autonomous build engine)
+│
+└── OBAI (community helper bot — non-admin, Discord-facing)
 ```
 
-**Foundups-Agent** is the intelligence. It decomposes problems, selects strategies, and coordinates agent swarms. **OpenClaw** is the execution surface — it takes a decomposed task and runs it. The distinction matters: the brain and the arms are separate concerns.
+The execution hierarchy flows downward:
 
-OpenClaw operates alongside **IronClaw**, its local-model counterpart. Where OpenClaw routes through cloud-based LLMs (Claude, GPT), IronClaw routes through locally-hosted models. The system supports in-session backend switching between the two.
+1. **AI Overseer** supervises all agents and enforces security boundaries
+2. **OpenClaw** receives decomposed tasks from Foundups-Agent, routes through WSP preflight, and dispatches to workers
+3. **Hermes** is the foreman/builder agent — it does the actual construction work on FoundUps (terminal commands, file operations, code generation, browser automation)
+4. **IronClaw** provides the local model backend that powers Hermes and other agents
+
+**Foundups-Agent** is the whole system — the monorepo. **OpenClaw** is the coordination/dispatch layer. **Hermes** is the builder that OpenClaw dispatches. **AI Overseer** supervises everything. The distinction matters: coordination and execution are separate concerns.
+
+OpenClaw dispatches to **Hermes** (the foreman agent, forked from [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) into [FOUNDUPS/hermes-agent](https://github.com/FOUNDUPS/hermes-agent)). Hermes is currently being tested on live FoundUps ([gotjunk](https://github.com/FOUNDUPS/gotjunk), [science-swarm-hub](https://github.com/FOUNDUPS/science-swarm-hub)) before opening external repos to contributor agents.
+
+**IronClaw** is the local-model backend. Where cloud-based LLMs route through OpenClaw's cloud path, IronClaw routes through locally-hosted models (LM Studio, llama_cpp). The system supports in-session backend switching between the two.
 
 ---
 
@@ -128,16 +158,19 @@ OpenClaw's security is enforced by the AI Overseer through the OpenClaw Security
 
 ---
 
-## OpenClaw and FoundUps
+## OpenClaw, Hermes, and FoundUps
 
-OpenClaw is how FoundUps get built. When Foundups-Agent coordinates a FoundUp build (gotjunk, move2japan, Science Swarm), OpenClaw is the execution layer that:
+OpenClaw is how FoundUps get built. When Foundups-Agent coordinates a FoundUp build (gotjunk, move2japan, Science Swarm), OpenClaw dispatches the work through the execution hierarchy:
 
-1. Runs the CABR loop (Calibrate → Act → Build → Repair)
-2. Dispatches swarm agents across domains
-3. Enforces the Permission Gate
-4. Reports results back to Foundups-Agent for validation
+1. **OpenClaw** routes the intent through WSP preflight and permission gates
+2. **Hermes** (the foreman agent) executes the actual building — running CABR loops, writing code, managing files, operating the terminal
+3. **AI Overseer** supervises Hermes throughout, enforcing security boundaries and quality gates
+4. **IronClaw** provides local model inference when cloud backends are unavailable or unneeded
+5. Results flow back through the chain for validation
 
-Each FoundUp is an individual agentic node. Foundups-Agent coordinates the swarm. OpenClaw executes the work.
+Each FoundUp is an individual agentic node. Foundups-Agent coordinates the swarm. OpenClaw dispatches. Hermes builds. AI Overseer supervises.
+
+Hermes is currently being validated on live FoundUp extraction — [FOUNDUPS/gotjunk](https://github.com/FOUNDUPS/gotjunk) (238 commits extracted) and [FOUNDUPS/science-swarm-hub](https://github.com/FOUNDUPS/science-swarm-hub) (v0.12.0 released). Once the foreman pattern is validated, external repos will open to other contributor agents joining the platform.
 
 ---
 
