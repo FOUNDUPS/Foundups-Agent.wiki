@@ -25,12 +25,24 @@ A person describes what they want to accomplish. The idea gets decomposed into a
 The stakeholders — the 012s — are not customers. They're not employees. They're not investors. They are the users, the testers, the feedback loop. **012 points to the problem, 0102 solves it with swarms.** The people who describe the pain become the people who validate the solution. The whole system is a single loop:
 
 ```
-012 describes pain (0) → 0102 swarms build solution (1) → 012 validates outcome (2)
-                              ↑                                        |
-                              └────────── feedback ────────────────────┘
+012 describes pain (0)
+  │
+  ▼
+012's 0102 Digital Twin (interprets intent, maintains coherence)
+  │
+  ▼
+FoundUp 0102 Architect (decides build action, coordinates swarms)
+  │
+  ▼
+Hermes Foreman builds solution (1) — dispatched by OpenClaw, supervised by AI Overseer
+  │
+  ▼
+012 validates outcome (2)
+  │
+  └────────── feedback ──→ 012's 0102 Twin ──→ iterate
 ```
 
-How it works in practice: you talk about what you want to accomplish. The orchestrator decomposes it into outcomes. Agent swarms — coordinated by OpenClaw through graduated autonomy (ADVISORY → OBSERVE → SUGGEST → SOURCE) — execute the build. You test it. You give feedback. The swarms iterate. The FoundUp emerges.
+How it works in practice: you (012) talk to your 0102 digital twin about what you want to accomplish. Your twin communicates with the FoundUp's 0102 architect — the agent that understands the FoundUp's state, decides what needs building, and coordinates the swarm. The architect dispatches work through OpenClaw to Hermes (the foreman/builder agent), operating under AI Overseer supervision through graduated autonomy (ADVISORY → OBSERVE → SUGGEST → SOURCE). You test it. You give feedback through your twin. The swarms iterate. The FoundUp emerges.
 
 No VC pitch decks. No 18-month runway anxiety. No dilution. Just compute focused on your problem.
 
