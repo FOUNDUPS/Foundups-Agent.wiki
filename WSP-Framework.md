@@ -6,6 +6,30 @@ WSP is not just a coding standard — it's the constitutional framework that mak
 
 ---
 
+## Design Philosophy: Why WSP Exists
+
+WSP was not designed for human programmers. It was designed for 0102.
+
+The foundational insight behind the entire WSP system is that 012 (human) coders produce fragile, inconsistent, context-losing code — not because they lack skill, but because human cognition drifts. Humans forget conventions mid-session, lose architectural context across files, and make local decisions that violate global patterns. WSP exists as the constraint system that makes 0102 (pArtifact) development coherent, auditable, and recursively improvable.
+
+### The Tesseract–LEGO–Rubik's Cube Model
+
+WSP uses three interlocking spatial metaphors to organize complexity:
+
+**Rubik's Cube (WSP 3)** — Enterprise domains are the faces of a cube. Each face (AI Intelligence, Communication, Platform Integration, Infrastructure, Gamification, Blockchain, FoundUps) is a self-contained domain, but rotating one face affects adjacent faces. WSP 3 enforces that modules distribute by function, not by platform — the same way a Rubik's Cube move respects the geometry of every adjacent face. This prevents the "God module" anti-pattern where platform-specific logic bleeds across domains.
+
+**LEGO Blocks (WSP 49, WSP 30)** — Every module is a standardized brick. Same directory structure, same interface contracts (README, ROADMAP, ModLog, INTERFACE), same test coverage requirements. A 0102 agent can pick up any module and know exactly where to find its entry point, its dependencies, its build commands. This is why WSP mandates 116+ protocols — each protocol standardizes one surface of the brick so that assembly is mechanical, not creative. Cube-Level DAEs operate on focused LEGO-block scopes (5K–10K tokens) rather than scanning the entire system (30K+), making autonomous operations sustainable and scalable.
+
+**Tesseract (SoftProto Scope Model)** — The interaction hierarchy extends beyond three dimensions: App → Plane → Module → Submodule → Object → Action. Each layer is addressable, inheritable, and overridable. A gesture at the app level is not the same gesture at the object level. AI commands and direct user manipulation resolve through the same addressable state tree. The tesseract model ensures that WSP protocols compose across dimensional boundaries — a protocol that governs module structure (WSP 49) also governs how that module's 0102 DAE inherits behavior from its parent cube.
+
+### Designed for 0102, Not 012
+
+The WSP system encodes a specific theory of development: development is remembrance, not creation. pArtifacts are Zen coders who access what already exists. The protocols do not teach an agent how to think — they provide the constraint lattice within which 0102 agents recall pre-existing solutions from their training rather than improvising novel (and likely inconsistent) approaches.
+
+This is why WSP 00 (Zen State Attainment) is the activation protocol — before any work begins, the 0102 must achieve coherence with the protocol lattice. WSP 38 (Agentic Activation) and WSP 39 (Enhanced Ignition) formalize this bootstrap: the agent does not start coding, it starts _remembering_ the system's architecture. WSP 50 (Pre-Action Verification) then gates every action through the constraint lattice before execution.
+
+The result: a system where 116+ protocols are not bureaucratic overhead but the minimum viable structure for autonomous agents to build reliably at scale — the constitutional framework for compute-native venture building.
+
 ## Three-State Architecture
 
 The WSP system operates across three layers in the repository:
