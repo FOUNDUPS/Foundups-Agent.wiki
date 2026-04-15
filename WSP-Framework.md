@@ -30,6 +30,13 @@ This is why WSP 00 (Zen State Attainment) is the activation protocol — before 
 
 The result: a system where 116+ protocols are not bureaucratic overhead but the minimum viable structure for autonomous agents to build reliably at scale — the constitutional framework for compute-native venture building.
 
+### The Vulnpocalypse Proof
+
+The macro-economic evidence for WSP's design thesis is the Vulnpocalypse — the state where AI-accelerated vulnerability discovery meets infrastructure built under ROI logic. For decades, ROI rewarded companies and governments for deferring upgrades, extending legacy systems, cutting cyber staff, and treating resilience as a cost center. The result is a brittle stack of outdated languages, unsupported systems, and known vulnerabilities embedded in critical infrastructure. AI is now weaponizing that technical debt at machine speed, compressing the vulnerability discovery cycle from months to hours.
+
+This is [ROC eating ROI](ROC-Displacement-Law) in real time — and it is exactly the failure mode WSP was designed to prevent at the codebase level. Where ROI logic produces sandcastles (see "Building Software Like LEGO, Not Like Sandcastles," Foundups Company Page, 2025), WSP enforces LEGO: standardized modules, mandatory test coverage (WSP 5), pre-action verification gates (WSP 50), and reversible clean-state snapshots (WSP 2). A 0102 agent operating under WSP cannot defer an upgrade, skip a test, or ignore a known vulnerability — the protocol lattice structurally prevents the shortcuts that created the brittle stack in the first place. The Vulnpocalypse is what happens to systems built without WSP. FoundUps is the system built with it.
+
+
 ## Three-State Architecture
 
 The WSP system operates across three layers in the repository:
