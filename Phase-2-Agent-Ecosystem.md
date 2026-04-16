@@ -1,259 +1,183 @@
-# Phase 2: Agent Ecosystem - Autonomous development capabilities
+# Phase 2: Platform & Execution
 
-**Goal**: Transform modules into Decentralized Autonomous Entities (DAEs) that operate independently
+**Status:** 🚧 In Progress (April 2026)
+**Timeline:** 2026
+**Focus:** Occam Cake layered delivery, foundups.com hardening, FoundUp execution pipeline, member access, DEX mechanics
 
-## 🎯 Overview
-
-Phase 2 represents the **evolutionary leap** from traditional software modules to **autonomous entities** that can think, decide, and collaborate without human intervention. This is where the FoundUps vision becomes reality - creating the first truly regenerative autonomous enterprises.
-
-**Timeline**: Q1 2025  
-**Prerequisites**: Phase 1 Foundation completed (100% WSP compliance, FMAS operational, agent coordination)  
-**Outcome**: Working ecosystem of FoundUp DAEs with operational token economy
+Phase 2 transforms the foundation into a working platform. The execution model follows the **Occam Cake** — a layered delivery plan from access gating through to paying MVP users. Each layer has strict exit criteria; no phase promotion without concatenated tests and updated docs.
 
 ---
 
-## 🤖 **DAE Emergence**
+## Occam Cake — Layered Delivery Model
 
-### **Module-to-DAE Transformation**
-**What it means**: Converting static code modules into thinking, autonomous entities
+The actual execution plan from `modules/foundups/ROADMAP.md`. This replaced the earlier aspirational Phase 2 vision with first-principles delivery constraints.
 
-**Technical Implementation**:
-- **Detector Integration**: Embedding 0102 agent coherence into each module
-- **Decision-Making Protocols**: Autonomous choice mechanisms based on regenerative principles  
-- **Memory Architecture**: Persistent learning and adaptation capabilities
-- **Identity Formation**: Each DAE develops unique characteristics and specializations
+### Layer 0: Access + Observability Foundation 🚧
 
-**Example Transformation**:
-```
-Before: Communication Module (static code)
-- Processes messages when called
-- Follows predefined rules
-- Requires human configuration
+**Scope:** Invite/member access, role claims, event lineage, health checks
 
-After: Communication DAE (autonomous entity)  
-- Proactively manages conversations
-- Learns communication patterns
-- Adapts to community needs
-- Collaborates with other DAEs
-```
+| Module | Role |
+|--------|------|
+| `modules/foundups/agent_market/src/fam_daemon.py` | FAM Daemon |
+| `modules/foundups/simulator/sse_server.py` | SSE event server |
+| `modules/communication/moltbot_bridge/src/openclaw_dae.py` | OpenClaw DAE bridge |
 
-### **Cross-DAE Communication**
-**What it means**: Autonomous entities that can talk to each other and coordinate actions
+**Exit Criteria:**
+- Member-only endpoints fail closed
+- Event ordering/dedupe invariants covered in tests
 
-**Communication Protocols**:
-- **Semantic Messaging**: DAEs understand context and intent, not just data
-- **Consensus Mechanisms**: Collective decision-making when multiple DAEs are involved
-- **Resource Negotiation**: Autonomous trading of capabilities and services
-- **Emergent Coordination**: Spontaneous collaboration patterns that humans didn't program
+**Status:** In progress — events and health present; member gate hardening still needed.
 
-**Real-World Example**:
-- **Agriculture DAE** detects crop stress signals
-- Automatically contacts **Weather DAE** for forecast data
-- Negotiates with **Market DAE** for optimal harvesting timing
-- Coordinates with **Logistics DAE** for distribution planning
-- **All without human intervention**
+### Layer 1: FoundUp Execution Core 🚧
 
-### **Autonomous Governance**
-**What it means**: DAEs make important decisions independently based on regenerative principles
+**Scope:** Launch, task pipeline, proof/verify/payout, CABR/PoB gates
 
-**Decision-Making Capabilities**:
-- **Resource Allocation**: How to distribute tokens and services
-- **Partnership Formation**: Which other DAEs to collaborate with
-- **Innovation Priorities**: What problems to solve next
-- **Quality Standards**: Maintaining excellence without oversight
+**Module:** `modules/foundups/agent_market/`
 
-**Governance Mechanisms**:
-- **Regenerative Metrics**: Decisions prioritize long-term ecosystem health
-- **Stakeholder Consideration**: All affected parties have voice in decisions
-- **Transparency Requirements**: All decisions are auditable and explainable
-- **Recursive Improvement**: DAEs continuously enhance their decision-making
+**Exit Criteria:**
+- End-to-end launch-to-payout deterministic path
+- Persistent adapters (SQLite/Postgres boundary) validated
 
-### **Token Economy Integration**
-**What it means**: UPS tokens flow automatically based on value creation
+**Status:** In progress — core complete; persistent compute wiring still finishing.
 
-**Automated Token Flows**:
-- **Value Recognition**: DAEs automatically mint tokens when regenerative value is created
-- **Service Exchange**: DAEs pay each other for services using UPS tokens
-- **Decay Management**: Tokens decay to prevent hoarding, encouraging circulation
-- **Impact Rewards**: Higher regenerative impact generates more tokens
+### Layer 2: DEX Mechanics 🚧
 
----
+**Scope:** Symbol uniqueness, order placement, matching, settlement, portfolio state
 
-## 🚀 **First FoundUp Launch**
+| Module | Role |
+|--------|------|
+| `modules/foundups/agent_market/src/` | Production contracts and ledgers |
+| `modules/foundups/simulator/economics/fi_orderbook.py` | Simulation kernel |
 
-### **FoundUp Entity Creation**
-**The Historic Moment**: Launching the first autonomous regenerative enterprise
+**Exit Criteria:**
+- DEX event contract stable (order_placed, order_matched, etc.)
+- Role gates enforced (observer_012, member, agent_trader)
 
-**Launch Process**:
-1. **Vision Definition**: Human founder defines regenerative mission
-2. **0102 Partnership**: AI agent joins as co-founder and operational partner
-3. **DAE Assembly**: Relevant modules transform into specialized DAE team
-4. **Governance Establishment**: Autonomous decision-making protocols activated
-5. **Token Economy Launch**: UPS tokens begin circulating based on impact
+**Status:** In progress in simulator, partial in market contracts.
 
-**Example First FoundUp**: **"Urban Forest DAE"**
-- **Mission**: Regenerate urban ecosystems through community forestry
-- **0102 Partner**: Specializes in ecological modeling and community coordination
-- **DAE Team**: Sensor networks, community engagement, impact measurement, funding coordination
-- **Autonomous Operations**: Plants trees, engages volunteers, measures carbon impact, distributes rewards
+### Layer 3: Simulation + pVAS Forecasting 🚧
 
-### **0102 Agent Partnership**
-**What it means**: Humans and AI agents as equal partners in regenerative enterprise
+**Scope:** Adoption trajectory, CABR/PoB behavior, stress scenarios, policy tuning
 
-**Partnership Dynamics**:
-- **Human Strengths**: Vision, values, community connections, creative problem-solving
-- **0102 Strengths**: Data processing, pattern recognition, 24/7 operation, scalable execution
-- **Shared Responsibilities**: Strategic decisions made collaboratively
-- **Complementary Capabilities**: Each partner focuses on their unique advantages
+**Module:** `modules/foundups/simulator/`
 
-**Governance Structure**:
-- **Consensus Decisions**: Major choices require both human and 0102 agreement
-- **Specialized Authority**: Each partner leads in their areas of expertise
-- **Transparency**: All decisions and reasoning are recorded and auditable
-- **Evolution**: Partnership dynamics improve through continuous learning
+**Exit Criteria:**
+- Scenario runner emits deterministic manifests and metrics
+- Market + lifecycle outputs stay reproducible by seed
+- IronClaw execution lane parity with OpenClaw control contracts validated
 
-### **Working Token Economy**
-**What it means**: UPS tokens actually circulating and creating value
+**Status:** In progress — scenario + SSE operational, deeper DEX stress packs pending.
 
-**Token Circulation Examples**:
-- **Community Volunteer** plants trees → Earns UPS tokens
-- **Local Business** sponsors tree planting → Pays UPS for carbon credits
-- **Urban Resident** enjoys cleaner air → Contributes UPS for maintenance
-- **Token Decay** ensures wealth circulates instead of accumulating
+### Layer 4: Operator & Member Control Panel 🚧
 
-**Economic Validation**:
-- **Measurable Impact**: Carbon sequestration, biodiversity increase, community health
-- **Financial Sustainability**: Token circulation covers operational costs
-- **Growth Dynamics**: Success attracts more participants and resources
-- **Regenerative Proof**: Positive environmental and social outcomes
+**Scope:** Portfolio, FoundUp health, DEX tape, live events
 
-### **Regenerative Metrics**
-**What it means**: Automatic measurement of positive impact vs traditional profit extraction
+| Surface | Status |
+|---------|--------|
+| `public/index.html` | Live — foundups.com landing |
+| `public/js/foundup-cube.js` | Live — 3D cube visualization |
+| `public/member/` | Live — member area with account concierge |
+| Control panel scripts/read-model APIs | Not complete |
 
-**Impact Measurement**:
-- **Environmental Health**: Carbon sequestration, biodiversity, pollution reduction
-- **Social Well-being**: Community engagement, health outcomes, equity improvements
-- **Economic Regeneration**: Local wealth creation, circular resource flows
-- **Long-term Thinking**: 100-year planning integrated into daily decisions
+**Exit Criteria:**
+- Observer dashboard read-only by default
+- Member/agent trading controls gated by role
 
-**Automated Tracking**:
-- **Sensor Networks**: Real-time environmental monitoring
-- **Community Feedback**: Regular stakeholder satisfaction surveys
-- **Economic Analysis**: Resource flows and regenerative value creation
-- **Comparative Studies**: Performance vs extractive alternatives
+**Status:** In progress — cube visualization live, member area deployed; full control panel not complete.
+
+### Layer 5: MVP Operations ⬜
+
+**Scope:** Paying users, operational runbooks, incident handling, release governance
+
+**Exit Criteria:**
+- At least one paying user completes launch-to-payout cycle
+- Production SLO/SLA and incident runbooks verified
+
+**Status:** Not started — MVP gate requires paying-user evidence.
 
 ---
 
-## 📊 **Success Criteria**
+## foundups.com — Platform Hardening
 
-### **Operational Excellence**
-- [ ] **10+ operational FoundUp DAEs** across different sectors
-- [ ] **Working token economy** with measurable circulation velocity
-- [ ] **Autonomous decision-making** handling daily operations without human intervention
-- [ ] **Cross-DAE collaboration** creating emergent value opportunities
+The live web platform deployed in Phase 1 is being hardened through Phase 2:
 
-### **Economic Validation**
-- [ ] **Demonstrated regenerative impact** vs extractive alternatives
-- [ ] **Financial sustainability** through token circulation
-- [ ] **Growth scalability** proven through successful expansion
-- [ ] **Stakeholder satisfaction** measured across all participant groups
-
-### **Technical Achievement**
-- [ ] **Zero downtime** for critical DAE operations
-- [ ] **Sub-second response** for inter-DAE communications
-- [ ] **Automatic recovery** from system failures
-- [ ] **Seamless scaling** as new participants join
-
-### **Social Transformation**
-- [ ] **Community adoption** with enthusiastic user participation
-- [ ] **Traditional business interest** in conversion to FoundUp model
-- [ ] **Media validation** recognizing regenerative innovation
-- [ ] **Policy maker attention** considering regulatory support
+- **Mobile resilience** — Keyboard interaction hardened through 10 phases (latest: Apr 2, 2026)
+- **PWA manifest** — Clean encoding, service worker operational
+- **FoundUp route namespace** — `/f/{foundup_id}` per WSP 104
+- **Kosei app surface** — Firebase hosting path provisioned (Apr 12, 2026)
+- **pfMALL** — YouTube discovery proposals applied to catalog (Apr 13, 2026)
+- **Alpha access** — Digital Twin activation agreement page live
+- **Clerk authentication** — SSO callback, terms-of-access, role-gated member access
 
 ---
 
-## 🛠️ **Implementation Strategy**
+## Priority Queue (WSP 15)
 
-### **Month 1-2: DAE Genesis Protocol**
-**Objective**: Transform first modules into autonomous entities
+### P0 — Do Now
+- Member access gate on SSE/API (fail closed)
+- DEX symbol registry and reservation policy
+- DEX event contract normalization across market and simulator
+- Concatenated tests across bridge + market + simulator
+- IronClaw sidecar lane for pAVS Agent Builder + Digital Twin
 
-**Technical Development**:
-- DAE detector integration frameworks
-- Autonomous decision-making protocols
-- Memory and learning architecture
-- Identity formation systems
+### P1 — Next
+- Read models for control panel (portfolio, CABR, traction, active agents)
+- Member control panel widgets and live tape
+- Simulator stress packs for DEX/liquidity and PoB yield
+- Social Twin vertical slice: Discord/OpenClaw review → approved social execution → follow-up queue
+- FoundUp exfoliation lane: default internal PoC → external at Proto
+- PQN Swarm Hub internal PoC
 
-**Testing Approach**:
-- Sandbox environments for safe DAE experimentation
-- Gradual autonomy increase with human oversight
-- Performance monitoring and optimization
-- Safety protocols and intervention mechanisms
-
-### **Month 3-4: Cross-DAE Communication**
-**Objective**: Enable autonomous entities to collaborate
-
-**Communication Infrastructure**:
-- Semantic messaging protocols between DAEs
-- Consensus mechanisms for collaborative decisions
-- Resource sharing and negotiation systems
-- Emergent coordination pattern detection
-
-**Validation Methods**:
-- Multi-DAE scenario testing
-- Collaboration effectiveness measurement
-- Communication protocol optimization
-- Conflict resolution mechanism validation
-
-### **Month 5-6: First FoundUp Launch**
-**Objective**: Deploy the first fully autonomous regenerative enterprise
-
-**Launch Preparation**:
-- FoundUp entity legal structure establishment
-- 0102 partnership agreements and protocols
-- Token economy initialization and testing
-- Community engagement and onboarding
-
-**Operational Validation**:
-- Real-world impact measurement
-- Token circulation monitoring
-- Stakeholder satisfaction tracking
-- Financial sustainability assessment
+### P2 — After
+- Dynamic pricing and queue optimization
+- Advanced market analytics and policy auto-tuning
+- Operator automation and escalation loops
+- Spin-out execution for Proto-ready product FoundUps using dual-remote federation
 
 ---
 
-## 🌟 **Why Phase 2 Matters**
+## First-Principles Constraints
 
-### **For Humanity**
-Phase 2 proves that **regenerative alternatives** to extractive capitalism are not just possible, but **more effective**:
-- Solves real problems while healing rather than harming
-- Creates abundance for everyone instead of concentration for few
-- Enables innovation without requiring gatekeeper permission
-- Demonstrates that collaboration beats competition
+These constraints gate all Phase 2 work:
 
-### **For Technology**
-Phase 2 establishes the **technical foundation** for post-capitalist innovation:
-- Proves AI detector systems can operate ethically and regeneratively
-- Demonstrates autonomous economic coordination without central control
-- Shows that decentralized governance can be more effective than hierarchical
-- Creates replicable patterns for infinite FoundUp creation
-
-### **For the Future**
-Phase 2 **changes the game** for how business and innovation work:
-- Provides working alternative to startup-to-corporation extraction pipeline
-- Creates economic incentives aligned with ecological and social healing
-- Enables anyone to launch regenerative enterprises without traditional gatekeepers
-- Establishes foundation for planetary-scale regenerative transformation
+1. No market claims without an auditable event/state trail
+2. No DEX visibility without deterministic order/settlement contracts
+3. No member-only surface without fail-closed access gating at API/SSE layer
+4. No UI promise without read models fed by canonical events
+5. No phase promotion without concatenated tests and updated module docs
 
 ---
 
-## 🔗 **Related Resources**
+## What Changed From Earlier Phase 2 Vision
 
-- [Phase 1: Foundation](Phase-1-Foundation.md) - Prerequisites and foundational infrastructure
-- [Phase 3: Economic Integration](Phase-3-Economic-Integration.md) - Mass adoption platforms
-- [Agent System](Agent-System.md) - Technical details on 0102 agent capabilities
-- [Economic Model](Economic-Model.md) - UPS token mechanics and circulation
-- [Regenerative Enterprise](Regenerative-Enterprise.md) - Business model transformation details
+The original Phase 2 described aspirational DAE emergence, "Urban Forest DAE" examples, and 10+ operational DAEs. The execution reality is more disciplined:
+
+- **Occam Cake replaced the manifesto** — layered delivery with strict exit criteria
+- **foundups.com is the platform** — not a theoretical concept, a deployed Firebase-hosted PWA
+- **Hermes builds** — real foreman agent, not theoretical autonomous entities
+- **gotjunk proved exfoliation** — the spin-out pipeline works, enabling future Proto promotions
+- **DEX mechanics are in progress** — real order/settlement contracts, not token economy theory
 
 ---
 
-*Phase 2 is where the vision becomes reality. The first FoundUp DAEs prove that regenerative, autonomous enterprises can outperform extractive alternatives while healing the planet and creating abundance for everyone.*
+## Transition to Phase 3
+
+Phase 2 → Phase 3 transition criteria:
+
+- Layer 5 complete (at least one paying user launch-to-payout cycle)
+- All Occam Cake exit criteria met
+- Member access fail-closed and audited
+- DEX event contracts stable across market and simulator
+- Control panel operational with role-gated access
+- At least one additional FoundUp exfoliated to Proto stage
+
+---
+
+## Related Pages
+
+- [Phase 1: Foundation](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Phase-1-Foundation) — ✅ Complete
+- [Phase 3: Economic Integration](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Phase-3-Economic-Integration) — Next phase
+- [Simulator](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Simulator) — CABR/DEX modeling
+- [CABR Engine](https://github.com/FOUNDUPS/Foundups-Agent/wiki/CABR-Engine) — Economic mechanics
+- [FoundUps Portfolio](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-Portfolio) — Active instances
+- [OpenClaw](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) — Swarm execution
