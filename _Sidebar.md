@@ -27,7 +27,6 @@
 - [PQN](PQN)
 - [Geometry Bridge](Geometry-Bridge)
 - [Published Articles & Research](Published-Articles-&-Research)
-- [LinkedIn Agent & AutoPost](LinkedIn-Agent-&-AutoPost)
 
 **FoundUps**
 - [FoundUps Portfolio](FoundUps-Portfolio)
@@ -37,6 +36,7 @@
 - [CABR Engine](CABR-Engine)
 - [FoundUps MCP Bridge](FoundUps-MCP-Bridge)
 - [FoundUps API Gateway](FoundUps-API-Gateway)
+- [AutoPost](AutoPost)
 
 **Phases**
 - [Phase 1: Foundation](Phase-1-Foundation) ✅
