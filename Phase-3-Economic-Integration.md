@@ -1,265 +1,101 @@
-# Phase 3: Economic Integration - Bitcoin and blockchain integration
+# Phase 3: Economic Integration
 
-**Goal**: Launch public platforms enabling mass FoundUp adoption with regenerative fee structures
+**Status:** ⬜ Planned
+**Timeline:** Post Phase 2 completion
+**Focus:** Token economy activation, DEX operations, FoundUp Factory, Bitcoin integration, public platform launch
+**Prerequisites:** Phase 2 Occam Cake complete — paying user, fail-closed access, stable DEX contracts
 
-## 🎯 Overview
-
-Phase 3 is where FoundUps **go mainstream**. After proving the concept with working DAEs in Phase 2, we launch public platforms that enable **anyone, anywhere** to create regenerative enterprises without traditional gatekeepers. This phase establishes the infrastructure for **mass adoption** of post-capitalist business models.
-
-**Timeline**: Q2 2025  
-**Prerequisites**: 10+ operational FoundUp DAEs, working token economy, proven regenerative impact  
-**Outcome**: Public platforms enabling thousands of FoundUp launches with self-sustaining economics
+Phase 3 activates the economic layer. After Phase 2 proves the execution pipeline works with real users, Phase 3 opens the platform for public FoundUp launches with a working token economy and regenerative fee structures.
 
 ---
 
-## 🏭 **The FoundUp Factory**
-*Decentralized platform for launching FoundUps on any blockchain*
+## Token Economy Activation
 
-### **What It Is**
-The **FoundUp Factory** is the "pump.fun for regenerative enterprises" - a user-friendly platform where anyone can launch a FoundUp in minutes, not months. But unlike traditional startup platforms that extract value, the Factory **creates abundance** through regenerative fee structures.
+### UPS Token Circulation
 
-### **Multi-Blockchain Support**
-**Why Multiple Blockchains**: Different communities prefer different networks
+Phase 2 builds the contracts; Phase 3 activates them with real economic flows:
 
-**Supported Networks**:
-- **Ethereum**: Large DeFi ecosystem, established infrastructure
-- **Polygon**: Lower fees, faster transactions, eco-friendly
-- **Solana**: High speed, low cost, growing ecosystem
-- **Bitcoin Lightning**: Instant payments, global reach
-- **Local Networks**: Community-specific chains for local economies
+- **F_0 as sole investor** — the ecosystem itself is the only capital source, no external VCs
+- **Subscription accrual** — stakeholders earn 200 UPS/term for allocation to FoundUps
+- **Proto-stage bidding** — stakeholders signal confidence by committing UPS to pre-MVP FoundUps
+- **CABR-driven rates** — Consensus-Driven Autonomous Benefit Rate computed from actual ecosystem activity
+- **F_i exit fees** — HYBRID model (time + activity + size) protecting against extractive dumps
 
-**Cross-Chain Operations**:
-- **Universal FoundUp Identity**: Same FoundUp operates across all chains
-- **Token Bridging**: UPS tokens flow seamlessly between networks
-- **Unified Governance**: Decisions made once, executed everywhere
-- **Interoperable DAEs**: Collaboration across blockchain boundaries
+All modeled and validated in the [Simulator](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Simulator) during Phase 2.
 
-### **Template Ecosystem**
-**Pre-Built FoundUp Types**: Proven patterns for different regenerative missions
+### DEX Operations
 
-**Environmental Templates**:
-- **Urban Forestry**: Community tree planting and maintenance
-- **Ocean Cleanup**: Marine pollution removal and prevention
-- **Renewable Energy**: Distributed solar and wind cooperatives
-- **Sustainable Agriculture**: Regenerative farming and food distribution
+The DEX mechanics built in Phase 2 Layer 2 go live:
 
-**Social Templates**:
-- **Education Access**: Community learning and skill sharing
-- **Healthcare Cooperatives**: Mutual aid and wellness support
-- **Housing Justice**: Affordable, community-owned housing
-- **Economic Inclusion**: Financial services for underbanked communities
-
-**Innovation Templates**:
-- **Open Source Development**: Collaborative technology creation
-- **Scientific Research**: Decentralized research and knowledge sharing
-- **Creative Commons**: Artist and creator cooperatives
-- **Social Enterprise**: Hybrid mission/profit organizations
-
-### **0102 Agent Marketplace**
-**AI Partners for Every Mission**: Specialized agents matched to FoundUp needs
-
-**Agent Specializations**:
-- **Environmental Modeling**: Climate, ecology, sustainability experts
-- **Community Engagement**: Social dynamics, communication, outreach
-- **Financial Management**: Token economics, resource allocation, accounting
-- **Technical Development**: Software, hardware, infrastructure specialists
-- **Impact Measurement**: Data collection, analysis, reporting systems
-
-**Partnership Process**:
-1. **FoundUp Vision**: Human founder describes regenerative mission
-2. **Agent Matching**: Platform suggests compatible 0102 agents
-3. **Trial Period**: Temporary partnership to assess compatibility
-4. **Formal Partnership**: Long-term collaboration agreement
-5. **Continuous Evolution**: Partnership adapts as FoundUp grows
-
-### **Automated Onboarding**
-**From Idea to Launch in 30 Minutes**: Streamlined FoundUp creation process
-
-**Step-by-Step Journey**:
-1. **Vision Quiz**: Simple questions about mission and values
-2. **Template Selection**: Choose from proven FoundUp patterns
-3. **0102 Matching**: AI agent partnership recommendation
-4. **Blockchain Choice**: Select networks for deployment
-5. **Token Configuration**: Set UPS parameters and distribution
-6. **Community Setup**: Initial stakeholder invitation and governance
-7. **Launch Validation**: Final checks and quality assurance
-8. **Go Live**: FoundUp becomes operational with first token minting
+- **Symbol registry** — unique token symbols per FoundUp
+- **Order matching** — deterministic order/settlement
+- **Role-gated trading** — observer_012, member, agent_trader tiers
+- **Fee reinvestment** — trading fees fund new FoundUp launches (no shareholder extraction)
+- **Bitcoin backing** — BTC reserves provide stable value foundation
 
 ---
 
-## 🔄 **The Regenerative Exchange**
-*Decentralized exchange where transaction fees fund new FoundUp launches*
+## FoundUp Factory
 
-### **What It Is**
-The **Regenerative Exchange** transforms the extractive nature of traditional trading platforms. Instead of enriching shareholders, **every transaction fee** automatically funds new FoundUp launches, creating a **virtuous cycle** of regenerative growth.
+Public platform for launching FoundUps. Grounded in the infrastructure already built:
 
-### **Bitcoin-Backed Trading**
-**Stable Value Foundation**: Bitcoin provides reliable store of value
+- **Template system** — repeatable 7-component FoundUp checklist (`FOUNDUP_TEMPLATE.md`)
+- **Exfoliation pipeline** — proven by gotjunk spin-out, formalized in `FOUNDUP_EXFOLIATION_PROTOCOL.md`
+- **FoundUp lifecycle** — PoC → Proto → MVP stages enforced by the Simulator
+- **0102 partnership** — each FoundUp gets a Digital Twin architect
+- **Hermes builder** — agent swarms construct the FoundUp, dispatched by OpenClaw
+- **Route namespace** — `/f/{foundup_id}` per WSP 104, deployed into pfMALL shell
 
-**Trading Mechanics**:
-- **UPS Pairs**: All FoundUp tokens trade against Bitcoin
-- **Stable Value**: Bitcoin backing prevents speculation and volatility
-- **Global Access**: Bitcoin's universal acceptance enables worldwide participation
-- **Security**: Bitcoin's proven network security protects all transactions
+### Onboarding Flow
 
-**Lightning Integration**:
-- **Instant Settlements**: Sub-second transaction confirmations
-- **Micro-Payments**: Enable small-value exchanges and tips
-- **Global Reach**: Connect FoundUps worldwide without borders
-- **Low Fees**: Minimal costs enable frequent, small transactions
+Built on the existing `FOUNDUPS_MASTER_ARCHITECTURE.md` five-layer funnel:
 
-### **Fee Reinvestment**
-**Every Trade Funds Regeneration**: Revolutionary approach to exchange economics
-
-**Fee Structure**:
-- **0.3% Trading Fee**: Competitive with traditional exchanges
-- **100% Reinvestment**: No profit extraction to shareholders
-- **Automatic Distribution**: Smart contracts handle fee allocation
-- **Transparent Tracking**: Public dashboard shows fund utilization
-
-**Fee Allocation**:
-- **60% New FoundUp Backing**: Provides initial Bitcoin reserves for launches
-- **25% Infrastructure**: Platform maintenance and development
-- **10% Community Rewards**: Incentives for platform participation
-- **5% Research & Development**: Continuous platform improvement
-
-### **Cross-FoundUp Collaboration**
-**Trading Enables Resource Sharing**: Economic exchange facilitates cooperation
-
-**Collaboration Mechanisms**:
-- **Resource Trading**: FoundUps exchange services and capabilities
-- **Knowledge Sharing**: Best practices and learning exchange
-- **Joint Ventures**: Multi-FoundUp projects and initiatives
-- **Supply Chain Integration**: Regenerative business networks
-
-**Example Collaboration**:
-- **Urban Farm FoundUp** grows food using renewable energy
-- **Energy FoundUp** provides solar power in exchange for fresh produce
-- **Logistics FoundUp** handles distribution for portion of harvest
-- **Community FoundUp** provides volunteers for all operations
-- **All coordinated through exchange platform**
-
-### **Impact-Weighted Pricing**
-**Value Reflects Regenerative Contribution**: Market prices consider ecological and social impact
-
-**Pricing Factors**:
-- **Environmental Impact**: Carbon sequestration, biodiversity, pollution reduction
-- **Social Benefit**: Community health, education, equity improvements
-- **Economic Regeneration**: Local wealth creation, circular resource flows
-- **Innovation Value**: New solutions and knowledge creation
-
-**Implementation**:
-- **Impact Oracles**: Verified data feeds measuring regenerative outcomes
-- **Algorithmic Adjustment**: Automatic price adjustments based on impact data
-- **Community Validation**: Stakeholder verification of impact claims
-- **Long-term Trending**: Historical impact performance influences valuation
-
----
-
-## 💰 **Economic Sovereignty**
-
-### **Reduced Gatekeeper Dependence**
-**Direct FoundUp Launching Without VCs**: Platform provides alternative funding mechanism
-
-**Traditional Path**:
 ```
-Idea → Pitch to VCs → Give up equity → Scale for exit → Shareholder extraction
+Discovery → Welcome → Community → Gate → Interior
 ```
 
-**FoundUp Path**:
-```
-Idea → Launch on Platform → Partner with 0102 Agent → Create regenerative impact → Community prosperity
-```
-
-**Key Differences**:
-- **No Permission Required**: Launch immediately without approval
-- **Retain Ownership**: Maintain control and decision-making authority
-- **Mission Focused**: Success measured by impact, not just profit
-- **Community Aligned**: Stakeholders benefit from success
-
-### **Community-Controlled Finance**
-**Alternative to Extractive Banking**: Financial services designed for regeneration
-
-**Platform Services**:
-- **FoundUp Banking**: Bitcoin-backed savings and checking accounts
-- **Regenerative Lending**: Loans based on impact potential, not just credit scores
-- **Insurance Cooperatives**: Mutual protection against risks and disasters
-- **Investment Pools**: Community-directed funding for local FoundUps
-
-**Governance**:
-- **Community Ownership**: Platform owned by users, not shareholders
-- **Democratic Decision-Making**: Financial policies set by stakeholder voting
-- **Transparent Operations**: All fees, revenues, and decisions are public
-- **Regenerative Mandate**: Financial decisions prioritize ecological and social health
-
-### **Local Currency Integration**
-**UPS as Community Currency**: Regional economic circulation
-
-**Local Economy Benefits**:
-- **Wealth Retention**: Money stays in community instead of flowing to distant shareholders
-- **Economic Resilience**: Reduced dependence on global financial fluctuations
-- **Social Cohesion**: Economic participation strengthens community bonds
-- **Environmental Focus**: Local currencies support local production and consumption
-
-**Implementation Examples**:
-- **Burlington, Vermont**: UPS used for local businesses and services
-- **Ithaca, New York**: Community currency for regional food system
-- **Portland, Oregon**: Urban agriculture and renewable energy networks
-- **Austin, Texas**: Creative economy and technology cooperatives
-
-### **Circular Economy Loops**
-**Regenerative Supply Chains**: Business networks that heal rather than harm
-
-**Supply Chain Innovation**:
-- **Waste-to-Resource**: One FoundUp's waste becomes another's input
-- **Distributed Production**: Local manufacturing reducing transportation
-- **Sharing Economy**: Collaborative consumption maximizing resource efficiency
-- **Regenerative Materials**: Biodegradable, renewable, recyclable inputs
-
-**Network Effects**:
-- **Density Benefits**: More FoundUps create more collaboration opportunities
-- **Knowledge Sharing**: Best practices spread rapidly through network
-- **Resource Optimization**: Efficient allocation through market mechanisms
-- **Impact Amplification**: Collaborative efforts create greater regenerative outcomes
+Entitlement tiers (Guest/Visitor/Community/Stakeholder/Operator) gate access at each layer. The concierge system in `public/member/js/account-concierge.js` handles onboarding progression.
 
 ---
 
-## 📊 **Success Criteria**
+## Bitcoin Integration
 
-### **Platform Adoption**
-- [ ] **1,000+ FoundUps launched** through the Factory platform
-- [ ] **$1M+ in regenerative value** circulated through the Exchange
-- [ ] **Self-sustaining exchange ecosystem** with reinvestment funding new launches
-- [ ] **Traditional businesses converting** to regenerative models using platform tools
-
-### **Economic Impact**
-- [ ] **10+ local currencies** using UPS as foundation
-- [ ] **100+ circular economy loops** connecting FoundUps in supply chains
-- [ ] **Community-controlled finance** serving 10,000+ stakeholders
-- [ ] **Measurable wealth retention** in local communities vs extraction
-
-### **Technical Performance**
-- [ ] **99.9% platform uptime** for critical launch and trading functions
-- [ ] **Sub-second transaction processing** for exchange operations
-- [ ] **Multi-blockchain interoperability** working seamlessly
-- [ ] **User-friendly interfaces** enabling non-technical FoundUp creation
-
-### **Social Transformation**
-- [ ] **Mainstream media recognition** of regenerative business success
-- [ ] **Policy maker engagement** considering regulatory support
-- [ ] **Academic research** studying FoundUp economic models
-- [ ] **Corporate interest** in conversion from extractive to regenerative models
+- **Lightning payments** — micro-transactions for FoundUp services
+- **BTC reserves** — backing for UPS token stability
+- **Cross-FoundUp settlement** — Bitcoin as the interoperability layer
+- **DEX pairs** — FoundUp tokens trade against BTC
 
 ---
 
-## 🔗 **Related Resources**
+## Multi-FoundUp Ecosystem
 
-- [Phase 2: Agent Ecosystem](Phase-2-Agent-Ecosystem.md) - Prerequisites and DAE foundation
-- [Phase 4: Planetary Scale](Phase-4-Planetary-Scale.md) - Mass adoption and global impact
-- [Economic Model](Economic-Model.md) - UPS token mechanics and circulation details
-- [Regenerative Enterprise](Regenerative-Enterprise.md) - Business model transformation
-- [Implementation Roadmap](Implementation-Roadmap.md) - Complete four-phase overview
+Phase 3 scales from the handful of Phase 2 FoundUps to a self-sustaining ecosystem:
+
+- **Exfoliation at scale** — more FoundUps graduating from internal incubation to external repos
+- **Dual-remote federation** — externalized FoundUps connected via WSP 103 Federation Protocol
+- **pfMALL as storefront** — Mall PWA serves as control shell; FoundUps live in separate repos
+- **Cross-FoundUp collaboration** — resource and service exchange via the DEX
 
 ---
 
-*Phase 3 democratizes regenerative enterprise creation. Anyone with a vision for healing the world can launch a FoundUp in minutes, access community funding, and participate in an economy designed for abundance rather than extraction.*
+## Success Criteria
+
+- Working token economy with measurable UPS circulation velocity
+- At least 10 active FoundUps (mix of internal and externalized)
+- DEX operational with real transactions
+- FoundUp Factory launching new instances from templates
+- Self-sustaining fee reinvestment cycle (trades fund new launches)
+- Bitcoin integration operational (Lightning + BTC reserves)
+- Public access — platform open beyond alpha/closed access
+
+---
+
+## Related Pages
+
+- [Phase 2: Platform & Execution](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Phase-2-Agent-Ecosystem) — Prerequisites
+- [Phase 4: Planetary Scale](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Phase-4-Planetary-Scale) — Mass adoption
+- [Simulator](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Simulator) — Economic modeling
+- [CABR Engine](https://github.com/FOUNDUPS/Foundups-Agent/wiki/CABR-Engine) — Benefit rate mechanics
+- [PAVS Treasury Economics](https://github.com/FOUNDUPS/Foundups-Agent/wiki/PAVS-Treasury-Economics) — Treasury model
+- [Economic Model](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Economic-Model) — UPS token design
+- [Tokenized IP System](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Tokenized-IP-System) — IP tokenization
