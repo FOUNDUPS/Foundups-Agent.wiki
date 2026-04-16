@@ -14,17 +14,20 @@
 - [HoloIndex](HoloIndex)
 - [DAE Architecture](DAE-Architecture)
 - [0102 Digital Human Twin](0102-Digital-Human-Twin)
+- [MCP Infrastructure](MCP-Infrastructure)
 
 **OpenClaw & Execution**
 - [OpenClaw](OpenClaw)
 - [AI Overseer & Security Sentinel](AI-Overseer-&-Security-Sentinel)
 - [Simulator](Simulator)
+- [Hermes Agent](Hermes-Agent)
 
 **Research**
 - [rESP Framework](rESP-Framework)
 - [PQN](PQN)
 - [Geometry Bridge](Geometry-Bridge)
 - [Published Articles & Research](Published-Articles-&-Research)
+- [LinkedIn Agent & AutoPost](LinkedIn-Agent-&-AutoPost)
 
 **FoundUps**
 - [FoundUps Portfolio](FoundUps-Portfolio)
