@@ -4,7 +4,6 @@
 - [Getting Started](Getting-Started)
 - [FoundUps Manifesto](FoundUps-Manifesto)
 - [Economic Model](Economic-Model)
-- [pfMALL](pfMALL)
 
 **Architecture**
 - [WSP Framework](WSP-Framework)
@@ -15,28 +14,30 @@
 - [DAE Architecture](DAE-Architecture)
 - [0102 Digital Human Twin](0102-Digital-Human-Twin)
 - [MCP Infrastructure](MCP-Infrastructure)
+- [FoundUps MCP Bridge](FoundUps-MCP-Bridge)
+- [FoundUps API Gateway](FoundUps-API-Gateway)
 
 **OpenClaw & Execution**
 - [OpenClaw](OpenClaw)
 - [AI Overseer & Security Sentinel](AI-Overseer-&-Security-Sentinel)
-- [Simulator](Simulator)
 - [Hermes Agent](Hermes-Agent)
 
-**Research**
+**Research & Economics**
 - [rESP Framework](rESP-Framework)
 - [PQN](PQN)
 - [Geometry Bridge](Geometry-Bridge)
+- [Simulator](Simulator)
+- [ROC Displacement Law](ROC-Displacement-Law)
+- [CABR Engine](CABR-Engine)
+- [PAVS Treasury Economics](PAVS-Treasury-Economics)
 - [Published Articles & Research](Published-Articles-&-Research)
 
 **FoundUps**
 - [FoundUps Portfolio](FoundUps-Portfolio)
+- [pfMALL](pfMALL)
+- [AutoPost](AutoPost)
 - [Tokenized IP System](Tokenized-IP-System)
 - [Regenerative Enterprise](Regenerative-Enterprise)
-- [PAVS Treasury Economics](PAVS-Treasury-Economics)
-- [CABR Engine](CABR-Engine)
-- [FoundUps MCP Bridge](FoundUps-MCP-Bridge)
-- [FoundUps API Gateway](FoundUps-API-Gateway)
-- [AutoPost](AutoPost)
 
 **Phases**
 - [Phase 1: Foundation](Phase-1-Foundation) ✅
