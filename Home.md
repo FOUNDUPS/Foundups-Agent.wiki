@@ -18,7 +18,7 @@ That's the wrong question.
 
 **Swarms of agents build it together.**
 
-A person describes what they want to accomplish. The idea gets decomposed into an outcome — that's the vision. Then [OpenClaw](OpenClaw) agent swarms execute. Not one AI doing everything. Swarms. Coordinated through the [AI Overseer](AI-Overseer-&-Security-Sentinel), governed by [119 WSP protocols](WSP-Framework), building across [120+ modules](Module-Ecosystem).
+A person describes what they want to accomplish. The idea gets decomposed into an outcome — that's the vision. Then [OpenClaw](OpenClaw) agent swarms execute, with [Hermes](Hermes-Agent) as the foreman building each FoundUp. Not one AI doing everything. Swarms. Coordinated through the [AI Overseer](AI-Overseer-&-Security-Sentinel), governed by [119 WSP protocols](WSP-Framework), building across [120+ modules](Module-Ecosystem).
 
 **1 = The Solution.** The one thing that fixes it. Compute replaces capital. **ROC (Return on Compute)** replaces ROI as the economic primitive. Every human can launch a FoundUp via [foundups.com](https://foundups.com) — a compute-native venture that produces value without requiring capital.
 
