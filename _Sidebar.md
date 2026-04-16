@@ -33,6 +33,7 @@
 - [PAVS Treasury Economics](PAVS-Treasury-Economics)
 - [CABR Engine](CABR-Engine)
 - [FoundUps MCP Bridge](FoundUps-MCP-Bridge)
+- [FoundUps API Gateway](FoundUps-API-Gateway)
 
 **Phases**
 - [Phase 1: Foundation](Phase-1-Foundation) ✅
