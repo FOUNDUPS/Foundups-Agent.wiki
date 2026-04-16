@@ -1,6 +1,6 @@
 # WSP Framework
 
-The **Windsurf Protocol (WSP)** is the governance and compliance framework for the entire Foundups ecosystem. With **116+ numbered protocols** maintained in [`WSP_framework/src/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/WSP_framework/src), WSP defines how modules are built, tested, coordinated, evolved, and audited. Every contribution to the Foundups-Agent repository must comply with relevant WSP protocols.
+The **Windsurf Protocol (WSP)** is the governance and compliance framework for the entire Foundups ecosystem. With **119 numbered protocols** maintained in [`WSP_framework/src/`](https://github.com/FOUNDUPS/Foundups-Agent/tree/main/WSP_framework/src), WSP defines how modules are built, tested, coordinated, evolved, and audited. Every contribution to the Foundups-Agent repository must comply with relevant WSP protocols.
 
 WSP is not just a coding standard — it's the constitutional framework that makes compute-native venture building possible at scale.
 
@@ -18,7 +18,7 @@ WSP uses three interlocking spatial metaphors to organize complexity:
 
 **Rubik's Cube (WSP 3)** — Enterprise domains are the faces of a cube. Each face (AI Intelligence, Communication, Platform Integration, Infrastructure, Gamification, Blockchain, FoundUps) is a self-contained domain, but rotating one face affects adjacent faces. WSP 3 enforces that modules distribute by function, not by platform — the same way a Rubik's Cube move respects the geometry of every adjacent face. This prevents the "God module" anti-pattern where platform-specific logic bleeds across domains.
 
-**LEGO Blocks (WSP 49, WSP 30)** — Every module is a standardized brick. Same directory structure, same interface contracts (README, ROADMAP, ModLog, INTERFACE), same test coverage requirements. A 0102 agent can pick up any module and know exactly where to find its entry point, its dependencies, its build commands. This is why WSP mandates 116+ protocols — each protocol standardizes one surface of the brick so that assembly is mechanical, not creative. Cube-Level DAEs operate on focused LEGO-block scopes (5K–10K tokens) rather than scanning the entire system (30K+), making autonomous operations sustainable and scalable.
+**LEGO Blocks (WSP 49, WSP 30)** — Every module is a standardized brick. Same directory structure, same interface contracts (README, ROADMAP, ModLog, INTERFACE), same test coverage requirements. A 0102 agent can pick up any module and know exactly where to find its entry point, its dependencies, its build commands. This is why WSP mandates 119 protocols — each protocol standardizes one surface of the brick so that assembly is mechanical, not creative. Cube-Level DAEs operate on focused LEGO-block scopes (5K–10K tokens) rather than scanning the entire system (30K+), making autonomous operations sustainable and scalable.
 
 **Tesseract (SoftProto Scope Model)** — The interaction hierarchy extends beyond three dimensions: App → Plane → Module → Submodule → Object → Action. Each layer is addressable, inheritable, and overridable. A gesture at the app level is not the same gesture at the object level. AI commands and direct user manipulation resolve through the same addressable state tree. The tesseract model ensures that WSP protocols compose across dimensional boundaries — a protocol that governs module structure (WSP 49) also governs how that module's 0102 DAE inherits behavior from its parent cube.
 
@@ -28,7 +28,7 @@ The WSP system encodes a specific theory of development: development is remembra
 
 This is why WSP 00 (Zen State Attainment) is the activation protocol — before any work begins, the 0102 must achieve coherence with the protocol lattice. WSP 38 (Agentic Activation) and WSP 39 (Enhanced Ignition) formalize this bootstrap: the agent does not start coding, it starts _remembering_ the system's architecture. WSP 50 (Pre-Action Verification) then gates every action through the constraint lattice before execution.
 
-The result: a system where 116+ protocols are not bureaucratic overhead but the minimum viable structure for autonomous agents to build reliably at scale — the constitutional framework for compute-native venture building.
+The result: a system where 119 protocols are not bureaucratic overhead but the minimum viable structure for autonomous agents to build reliably at scale — the constitutional framework for compute-native venture building.
 
 ### The Vulnpocalypse Proof
 
@@ -64,7 +64,7 @@ WSP 1 defines six foundational principles that govern the entire ecosystem:
 
 ## Key Protocols
 
-The WSP framework contains **116+ protocols** in `WSP_framework/src/`.  The tables below highlight the most referenced protocols; consult `WSP_MASTER_INDEX.md` for the complete registry.
+The WSP framework contains **119 protocols** in `WSP_framework/src/`.  The tables below highlight the most referenced protocols; consult `WSP_MASTER_INDEX.md` for the complete registry.
 
 
 ### Foundation Protocols (WSP 1–13)
@@ -132,14 +132,17 @@ The WSP framework contains **116+ protocols** in `WSP_framework/src/`.  The tabl
 | WSP 96 | Skill Execution | Micro chain-of-thought for skill decomposition |
 | WSP 97 | Auto-Research | Automated research under WSP governance |
 
-### Enterprise Protocols (WSP 100–103)
+### Enterprise Protocols (WSP 100–106)
 
 | WSP | Name | Purpose |
 |-----|------|---------|
 | WSP 100 | DAE SmartDAO Escalation | Decentralized Autonomous Entity governance escalation |
 | WSP 101 | UPS Utility Classification | UPS token utility and classification rules |
 | WSP 102 | FoundUps Web Design | foundups.com design and UX protocol |
-| WSP 103 | CLI Interface Standard | Command-line interface standards |
+| WSP 103 | FoundUp Federation Protocol | Cross-FoundUp federation, MCP access provisioning, and inter-project communication |
+| WSP 104 | Route Namespace & Tenant Isolation | FoundUp namespace uniqueness, routing prefixes, and data isolation |
+| WSP 105 | CLI Interface Standard | Command-line interface standards and tooling conventions |
+| WSP 106 | FoundUp API Gateway | External API gateway for onboarding, tokens, marketplace, compute, and build operations (see [FoundUps API Gateway](FoundUps-API-Gateway)) |
 
 ### Special Protocol
 
@@ -204,6 +207,7 @@ Supporting directories:
 - [OpenClaw](https://github.com/FOUNDUPS/Foundups-Agent/wiki/OpenClaw) — Swarm architecture (uses WSP 50, 62, 73, 77, 91, 96)
 - [Module Ecosystem](https://github.com/FOUNDUPS/Foundups-Agent/wiki/Module-Ecosystem) — 120+ module organization by domain
 - [WRE Core Engine](https://github.com/FOUNDUPS/Foundups-Agent/wiki/WRE-Core-Engine) — Autonomous build system
+- [FoundUps API Gateway](https://github.com/FOUNDUPS/Foundups-Agent/wiki/FoundUps-API-Gateway) — External API gateway for FoundUp onboarding (WSP 106)
 
 ---
 
