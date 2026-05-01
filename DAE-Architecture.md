@@ -22,21 +22,21 @@ The current Foundups architecture is built as four cooperating layers:
 
 ```
 ┌─────────────────────────────────────────────┐
-│  OpenClaw Control Plane                      │
-│  Operator-facing execution, routing,         │
-│  safety preflights, intent classification    │
+│         OpenClaw Control Plane              │
+│  Operator-facing execution, routing,        │
+│  safety preflights, intent classification   │
 ├─────────────────────────────────────────────┤
-│  WRE Recursive Engine                        │
-│  Pattern recall, coordination, execution,    │
-│  outcome storage, recursive improvement      │
+│         WRE Recursive Engine                │
+│  Pattern recall, coordination, execution,   │
+│  outcome storage, recursive improvement     │
 ├─────────────────────────────────────────────┤
-│  Holo_Index + CodeIndex Cognition Surfaces   │
-│  Retrieval, ambiguity scoring, route hints,  │
-│  surgical architecture intelligence          │
+│   Holo_Index + CodeIndex Cognition Surfaces │
+│  Retrieval, ambiguity scoring, route hints, │
+│  surgical architecture intelligence         │
 ├─────────────────────────────────────────────┤
-│  Sentinels + Telemetry                       │
-│  Breadcrumb traces, security scans,          │
-│  framework drift checks, replayable logs     │
+│         Sentinels + Telemetry               │
+│  Breadcrumb traces, security scans,         │
+│  framework drift checks, replayable logs    │
 └─────────────────────────────────────────────┘
 ```
 
@@ -47,14 +47,10 @@ The current Foundups architecture is built as four cooperating layers:
 The architecture paper derives five axioms from first principles:
 
 1. **Trust Redistribution** — Security through incentive-aligned consensus, not institutional authority. Trust is programmatic — encoded in protocols, not promises.
-
 2. **Explicit State Management** — Without a central database, state must be explicitly represented and independently verifiable. Every transition is deterministic and auditable.
-
 3. **Bounded Computation** — Heavy processing off-chain, verification and settlement on-chain. This hybrid avoids the "illusion of decentralized AI."
-
 4. **Autonomy & Self-Sovereignty** — Through crypto wallets and smart contracts, agents gain economic agency to earn, own, and transact without intermediaries.
-
-5. **Alignment Discipline** — Alignment is an architectural stack problem, not just a prompt-engineering problem. Bounded autonomy, explicit gates, auditable traces, operator override.
+5. **Alignment Discipline** — Alignment is an architectural stack problem, not just a prompt-engineering problem. Bounded autonomy, explicit gates, auditable traces, constitutional WSP governance.
 
 ---
 
@@ -62,12 +58,12 @@ The architecture paper derives five axioms from first principles:
 
 The MVP target for a Domain Autonomous Entity is a fully agentic "Rubik Cube" that stewards an entire capability cluster as a single MCP surface:
 
-- **Exposes a cube of modules via MCP** — every sub-module publishes tools/resources/events through a canonical schema
-- **Runs under a clear control plane** — OpenClaw provides bounded execution, preflights, and operator override
-- **Operates continuously** — discovers work, executes, verifies outcomes, updates roadmap without waiting for prompts
-- **Uses cognition surfaces deliberately** — Holo_Index and CodeIndex provide retrieval before workers are spawned
-- **Recursively improves through WRE** — pattern memory and telemetry form a feedback loop
-- **Remains observable and governable** — every shard is inspectable; attestation layers available later
+- Exposes a cube of modules via MCP — every sub-module publishes tools/resources/events through a canonical schema
+- Runs under a clear control plane — OpenClaw provides bounded execution, preflights, and policy enforcement
+- Operates continuously — discovers work, executes, verifies outcomes, updates roadmap without waiting for prompts
+- Uses cognition surfaces deliberately — Holo_Index and CodeIndex provide retrieval before workers are spawned
+- Recursively improves through WRE — pattern memory and telemetry form a feedback loop
+- Remains observable and governable — every shard is inspectable; attestation layers available later
 
 This implements WSP 80's cube-level DAE architecture as a functional-distribution pattern.
 
@@ -87,14 +83,14 @@ The architecture paper also evaluates A2A (Google) and ACP (IBM/Linux Foundation
 
 ## Governance Evolution
 
-```
-PoC (Now):       0102 adjudicates, MCP emits signed events
-Prototype:       Qwen sentinel mediates, Event Replay Archive stores decisions
-MVP:             Chain-agnostic bridges settle outcomes on chosen blockchain
-Planet Scale:    Distributed DAEs subscribe/unsubscribe without code coupling
-```
+| Phase | State |
+|---|---|
+| PoC (Now) | 0102 adjudicates, MCP emits signed events |
+| Prototype | Qwen sentinel mediates, Event Replay Archive stores decisions |
+| MVP | Chain-agnostic bridges settle outcomes on chosen blockchain |
+| Planet Scale | Distributed DAEs subscribe/unsubscribe without code coupling |
 
-Draft WSP 96 (MCP Governance & Consensus) defines the phased governance workflow. Human-in-the-loop safeguards ensure 012 retains override authority at every phase.
+Draft WSP 96 (MCP Governance & Consensus) defines the phased governance workflow. The system is designed for fully autonomous operation. Policy governance is constitutional — encoded in WSPs, enforced by DAEMONs, and upgraded through the WSP 81 amendment process. No human approval gates exist in the production architecture. At the Sovereign SmartDAO tier, the DAE operates as a self-sustaining economic and governance entity with no external dependency.
 
 ---
 
@@ -103,10 +99,7 @@ Draft WSP 96 (MCP Governance & Consensus) defines the phased governance workflow
 - [Agent System](Agent-System) — Swarm activation model and 01(02)→0102 transition
 - [OpenClaw](OpenClaw) — The execution layer / control plane
 - [WRE Core Engine](WRE-Core-Engine) — Recursive orchestration engine
+- [Windsurf Protocol](Windsurf-Protocol) — The operating model: 012/0102/sail/board/waves
 - [Module Ecosystem](Module-Ecosystem) — Enterprise domain organization per WSP 3
 - [Economic Model](Economic-Model) — ROC thesis, UPS token, V3 Engine
 - [0102 Digital Human Twin](0102-Digital-Human-Twin) — The pArtifact operating within DAEs
-
----
-
-[Home](Home) · [Agent System](Agent-System) · [OpenClaw](OpenClaw) · [Economic Model](Economic-Model)
