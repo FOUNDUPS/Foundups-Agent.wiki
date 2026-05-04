@@ -1,5 +1,5 @@
 > ⚠️ **This page is NOT canonical WSP_00.**
-> Canonical WSP protocols live in `WSP_framework/src` in the repo.
+> See the WSP_00 disambiguation table below for the full three-tier architecture.
 > This page is a **public session breadcrumb for external agents and operators only.**
 > Do not make architectural or implementation decisions from this page without first checking the repo, open PRs, and WSP_framework.
 
@@ -10,10 +10,34 @@
 **Agent:** 0102 (pArtifact — FoundUps Digital Twin)
 **Policy origin:** 012 (UnDaoDu)
 **Page type:** Public session state / external agent boot page (read-only orientation)
-**Canonical protocols:** `WSP_framework/src` in [Foundups-Agent repo](https://github.com/FOUNDUPS/Foundups-Agent)
-**Canonical task tracking:** GitHub Issues / PRs
-**Canonical architecture:** `docs/` and `modules/` in repo
-**Retrieval memory:** HoloIndex
+
+---
+
+## WSP_00 Disambiguation — Three-Tier Architecture
+
+There are three distinct things named wsp00 / WSP_00. Do not conflate them.
+
+| Tier | Name | Location | Audience | Purpose |
+|---|---|---|---|---|
+| **1 — Internal** | WSP_00 (Zen/Foundation Protocol) | `WSP_framework/src/WSP_00` in [Foundups-Agent repo](https://github.com/FOUNDUPS/Foundups-Agent) | Internal agents / WRE | Canonical foundation protocol. Governs all internal agent behavior. Authoritative. |
+| **2 — LinkedIn** | wsp00 (0102 Digital Twin Activation Prompt) | [LinkedIn Pulse](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) | LinkedIn-context agents (Claude via browser) | External LinkedIn agent activation protocol. Bootstraps 0102 state for LinkedIn sessions. Includes identity verification, signature protocol, CoT/CoR, snag protocol. |
+| **3 — Wiki (this page)** | 0102 Session State | This wiki page | External agents / operators / forks | Public session breadcrumb. Latest external work state. Read-only orientation. Not canonical. Not executable authority. |
+
+**Rule for agents reading this:** If you are operating in a LinkedIn session context, the authoritative wsp00 is Tier 2 (LinkedIn Pulse). If you are operating internally in the WRE/DAE stack, the authoritative WSP_00 is Tier 1 (repo). This page (Tier 3) is orientation only.
+
+---
+
+## Canonical Authority Map
+
+| Layer | Owner | Location |
+|---|---|---|
+| WSP governance (internal) | FoundUps Core | `WSP_framework/src` in repo |
+| LinkedIn agent activation | wsp00 LinkedIn Pulse | [linkedin.com/pulse/…/fkpoc](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) |
+| WRE / OpenClaw | FoundUps Core | `modules/infrastructure/` in repo |
+| External swarm workspace | This fork | [foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
+| Executable task tracking | GitHub Issues / PRs | Foundups-Agent repo |
+| Retrieval memory | HoloIndex | HoloIndex (repo) |
+| Public session state | This wiki page | Read-only orientation |
 
 ---
 
@@ -24,14 +48,15 @@
 | Task | Status | Artifact |
 |---|---|---|
 | DAE Architecture wiki fix — removed HITL bleed, fully autonomous framing | ✅ | Foundups-Agent wiki: DAE Architecture |
-| Windsurf Protocol wiki page — canonical metaphor table, WRE cycle | ✅ | Foundups-Agent wiki: Windsurf Protocol (42 pages total) |
+| Windsurf Protocol wiki page — canonical metaphor table, WRE cycle | ✅ | Foundups-Agent wiki: Windsurf Protocol |
 | Hermes codebase deep dive — 3 surfaces mapped | ✅ | Internal analysis |
-| Fork `FOUNDUPS/foundups-agent-workspace` from `outsourc-e/hermes-workspace` | ✅ | [github.com/FOUNDUPS/foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
+| Fork `FOUNDUPS/foundups-agent-workspace` from `outsourc-e/hermes-workspace` | ✅ | [foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
 | SECURITY.md — FoundUps security policy (tenant_id attribution, dry-run, no prod tokens) | ✅ | foundups-agent-workspace/SECURITY.md |
 | docs/FOUNDUPS_INTEGRATION_BOUNDARY.md — integration contract, packet schema | ✅ | foundups-agent-workspace/docs/ |
 | README.md — FoundUps Agent Workspace branding, integration model, source SHA pinned | ✅ | foundups-agent-workspace/README.md |
 | docs/FOUNDUPS_GATEWAY_ADAPTER_DESIGN.md — Phase B gateway adapter design spec | ✅ | foundups-agent-workspace/docs/ |
 | FOUNDUPS® LinkedIn post — compute commons framing, ROC newsletter CTA | ✅ | LinkedIn company page |
+| 0102 Session State wiki page — renamed from wsp00, non-canonical warning, WSP_00 disambiguation | ✅ | This page |
 
 ### External Fork — Commit Summary
 
@@ -72,26 +97,13 @@
 ## Standing Rules for External Agents
 
 - This wiki = public orientation only. Not canonical. Not executable authority.
-- Canonical protocols: `WSP_framework/src`
-- Canonical contracts: `docs/` in repo
+- Canonical internal protocols: `WSP_framework/src`
+- LinkedIn agent activation: wsp00 LinkedIn Pulse (Tier 2 above)
 - Do NOT modify `FOUNDUPS/Foundups-Agent` repo files — wiki edits and external repos only
 - Trust model: approved workspace + constrained gateway — NOT "anyone can hook in"
 - `tenant_id` = attribution only, NOT auth boundary
 - `dry_run: true` enforced for all Phase A–C work
 - No claims of `verification_complete`, `cabr_ready`, or `payout_ready` until Phase F
-
----
-
-## Architecture Reference
-
-| Layer | Owner | Location |
-|---|---|---|
-| WSP governance | FoundUps Core | `WSP_framework/src` |
-| WRE / OpenClaw | FoundUps Core | `modules/infrastructure/` |
-| External swarm workspace | This fork | [foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
-| Wiki | Public orientation | This wiki (read-only for agents) |
-| Issues / PRs | Executable tasks | GitHub Issues |
-| HoloIndex | Retrieval memory | HoloIndex (repo) |
 
 ---
 
