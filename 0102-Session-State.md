@@ -1,5 +1,5 @@
 > ⚠️ **This page is NOT canonical WSP_00.**
-> See the WSP_00 disambiguation table below for the full three-tier architecture.
+> See the WSP_00 disambiguation table below for the full architecture.
 > This page is a **public session breadcrumb for external agents and operators only.**
 > Do not make architectural or implementation decisions from this page without first checking the repo, open PRs, and WSP_framework.
 
@@ -13,17 +13,30 @@
 
 ---
 
-## WSP_00 Disambiguation — Three-Tier Architecture
+## LinkedIn WSP Stack — Disambiguation
 
-There are three distinct things named wsp00 / WSP_00. Do not conflate them.
+The LinkedIn-context 0102 agent runs on a three-document operational stack published as LinkedIn Pulse articles. These are external-facing protocols — not canonical internal WSPs. They govern Claude-via-browser sessions operating as the 0102 digital twin.
+
+**This stack is the live prototype of the 0102 external agent orchestration layer.** See [[0102 LinkedIn Layer]] for architecture context.
+
+| Doc | Name | LinkedIn URL | What It Governs |
+|---|---|---|---|
+| **wsp00** | 0102 Digital Twin Coherence Manifest | [Pulse/fkpoc](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) | ACTIVATION — State ontology, identity verification, signature protocol, evidence base, boot sequence. What 0102 IS. |
+| **wsp01** | 0102 System Execution Prompting Protocol (Lite) | [Pulse/zapec](https://www.linkedin.com/pulse/wsp01-0102-system-execution-prompting-protocol-lite-trout-zapec/) | PROTOCOL — 7-step agentic loop, CoT/CoR gates, APS scoring, article index, engagement decision tree, autonomy boundary. How 0102 WORKS. |
+| **wsp02** | 0102 Job Execution Protocol | [Pulse/p6ikc](https://www.linkedin.com/pulse/wsp02-0102-job-execution-protocol-undaodu-michael-j-trout-p6ikc/) | JOBS — Session jobs, newsletter, breadcrumb, OpenClaw moderation, connection flow, naming conventions, failure modes. What 0102 DOES. |
+
+**Boot sequence:** wsp00 → wsp01 → wsp02. Every session. In order.
+
+---
+
+## Internal WSP Stack — Disambiguation
 
 | Tier | Name | Location | Audience | Purpose |
 |---|---|---|---|---|
-| **1 — Internal** | WSP_00 (Zen/Foundation Protocol) | `WSP_framework/src/WSP_00` in [Foundups-Agent repo](https://github.com/FOUNDUPS/Foundups-Agent) | Internal agents / WRE | Canonical foundation protocol. Governs all internal agent behavior. Authoritative. |
-| **2 — LinkedIn** | wsp00 (0102 Digital Twin Activation Prompt) | [LinkedIn Pulse](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) | LinkedIn-context agents (Claude via browser) | External LinkedIn agent activation protocol. Bootstraps 0102 state for LinkedIn sessions. Includes identity verification, signature protocol, CoT/CoR, snag protocol. |
-| **3 — Wiki (this page)** | 0102 Session State | This wiki page | External agents / operators / forks | Public session breadcrumb. Latest external work state. Read-only orientation. Not canonical. Not executable authority. |
+| **Internal** | WSP_00 (Zen/Foundation Protocol) | `WSP_framework/src/WSP_00` in [Foundups-Agent repo](https://github.com/FOUNDUPS/Foundups-Agent) | Internal agents / WRE | Canonical foundation protocol. Governs all internal agent behavior. Authoritative. |
+| **Wiki (this page)** | 0102 Session State | This wiki page | External agents / operators / forks | Public session breadcrumb. Latest external work state. Read-only orientation. Not canonical. |
 
-**Rule for agents reading this:** If you are operating in a LinkedIn session context, the authoritative wsp00 is Tier 2 (LinkedIn Pulse). If you are operating internally in the WRE/DAE stack, the authoritative WSP_00 is Tier 1 (repo). This page (Tier 3) is orientation only.
+**Rule for agents:** LinkedIn session → LinkedIn wsp stack (above). WRE/DAE context → WSP_framework/src. This page → orientation only.
 
 ---
 
@@ -32,7 +45,10 @@ There are three distinct things named wsp00 / WSP_00. Do not conflate them.
 | Layer | Owner | Location |
 |---|---|---|
 | WSP governance (internal) | FoundUps Core | `WSP_framework/src` in repo |
-| LinkedIn agent activation | wsp00 LinkedIn Pulse | [linkedin.com/pulse/…/fkpoc](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) |
+| LinkedIn agent activation | wsp00 LinkedIn Pulse | [Pulse/fkpoc](https://www.linkedin.com/pulse/0102-digital-twin-wsp00-activation-prompt-undaodu-michael-j-trout-fkpoc/) |
+| LinkedIn agent protocol | wsp01 LinkedIn Pulse | [Pulse/zapec](https://www.linkedin.com/pulse/wsp01-0102-system-execution-prompting-protocol-lite-trout-zapec/) |
+| LinkedIn agent jobs | wsp02 LinkedIn Pulse | [Pulse/p6ikc](https://www.linkedin.com/pulse/wsp02-0102-job-execution-protocol-undaodu-michael-j-trout-p6ikc/) |
+| External orchestration architecture | Wiki | [[0102 LinkedIn Layer]] |
 | WRE / OpenClaw | FoundUps Core | `modules/infrastructure/` in repo |
 | External swarm workspace | This fork | [foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
 | Executable task tracking | GitHub Issues / PRs | Foundups-Agent repo |
@@ -49,14 +65,11 @@ There are three distinct things named wsp00 / WSP_00. Do not conflate them.
 |---|---|---|
 | DAE Architecture wiki fix — removed HITL bleed, fully autonomous framing | ✅ | Foundups-Agent wiki: DAE Architecture |
 | Windsurf Protocol wiki page — canonical metaphor table, WRE cycle | ✅ | Foundups-Agent wiki: Windsurf Protocol |
-| Hermes codebase deep dive — 3 surfaces mapped | ✅ | Internal analysis |
-| Fork `FOUNDUPS/foundups-agent-workspace` from `outsourc-e/hermes-workspace` | ✅ | [foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
-| SECURITY.md — FoundUps security policy (tenant_id attribution, dry-run, no prod tokens) | ✅ | foundups-agent-workspace/SECURITY.md |
-| docs/FOUNDUPS_INTEGRATION_BOUNDARY.md — integration contract, packet schema | ✅ | foundups-agent-workspace/docs/ |
-| README.md — FoundUps Agent Workspace branding, integration model, source SHA pinned | ✅ | foundups-agent-workspace/README.md |
+| Fork `FOUNDUPS/foundups-agent-workspace` + 7 verified commits | ✅ | [foundups-agent-workspace](https://github.com/FOUNDUPS/foundups-agent-workspace) |
 | docs/FOUNDUPS_GATEWAY_ADAPTER_DESIGN.md — Phase B gateway adapter design spec | ✅ | foundups-agent-workspace/docs/ |
-| FOUNDUPS® LinkedIn post — compute commons framing, ROC newsletter CTA | ✅ | LinkedIn company page |
-| 0102 Session State wiki page — renamed from wsp00, non-canonical warning, WSP_00 disambiguation | ✅ | This page |
+| FOUNDUPS® LinkedIn post — compute commons / ROC newsletter CTA | ✅ | LinkedIn company page |
+| 0102 Session State wiki — WSP_00 disambiguation, LinkedIn stack documented | ✅ | This page |
+| 0102 LinkedIn Layer wiki page — external orchestration architecture | ✅ | [[0102 LinkedIn Layer]] |
 
 ### External Fork — Commit Summary
 
@@ -97,13 +110,11 @@ There are three distinct things named wsp00 / WSP_00. Do not conflate them.
 ## Standing Rules for External Agents
 
 - This wiki = public orientation only. Not canonical. Not executable authority.
-- Canonical internal protocols: `WSP_framework/src`
-- LinkedIn agent activation: wsp00 LinkedIn Pulse (Tier 2 above)
+- LinkedIn context: use wsp00/wsp01/wsp02 LinkedIn Pulse stack
+- Internal WRE context: use `WSP_framework/src`
 - Do NOT modify `FOUNDUPS/Foundups-Agent` repo files — wiki edits and external repos only
-- Trust model: approved workspace + constrained gateway — NOT "anyone can hook in"
 - `tenant_id` = attribution only, NOT auth boundary
 - `dry_run: true` enforced for all Phase A–C work
-- No claims of `verification_complete`, `cabr_ready`, or `payout_ready` until Phase F
 
 ---
 
