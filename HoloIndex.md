@@ -125,7 +125,20 @@ HoloIndex provides pre-built mission templates for common agent workflows:
 
 ## External Repository
 
-HoloIndex has its own repository at [FOUNDUPS/holoindex](https://github.com/FOUNDUPS/holoindex) — set up for eventual exfoliation from the monorepo.  Currently empty; the active code still lives in `holo_index/` within Foundups-Agent.  When exfoliation completes, the external repo will become the canonical source and the monorepo directory will be replaced by a dependency reference.
+HoloIndex has its own repository at [FOUNDUPS/holoindex](https://github.com/FOUNDUPS/holoindex) — the external home for the federated MCP layer being built out as the holoindex exfoliation target.
+
+**Status (May 2026): Active — bootstrapped this session.**
+
+| Artifact | Link | Status |
+|----------|------|--------|
+| External repo | [FOUNDUPS/holoindex](https://github.com/FOUNDUPS/holoindex) | ✅ Active |
+| ROADMAP.md | [View](https://github.com/FOUNDUPS/holoindex/blob/main/ROADMAP.md) | ✅ Committed (c31e295) |
+| Federation Build Prompt (WSP 97) | [Wiki](https://github.com/FOUNDUPS/holoindex/wiki/Federation-Build-Prompt) | ✅ Live |
+| holoindex wiki | [Home](https://github.com/FOUNDUPS/holoindex/wiki) | ✅ Bootstrapped (2 pages) |
+
+The active code still lives in `holo_index/` within Foundups-Agent. The external repo currently holds the build roadmap and WSP 97 Federation Build Prompt — the Prometheus prompt for external agents to bootstrap the federated MCP layer. When exfoliation completes, the external repo will become the canonical source and the monorepo directory will be replaced by a dependency reference.
+
+**Next build slice (P1):** Design `holo_publish` + `holo_federation_search` MCP tools. Prerequisites: TurboQuant gates passing, gotjunk ready to publish.
 
 ---
 
