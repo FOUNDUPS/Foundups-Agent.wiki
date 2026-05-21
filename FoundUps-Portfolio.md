@@ -34,6 +34,18 @@ The internal monorepo is the incubator. The external repo is the front door for 
 
 ---
 
+## pfMALL is the Interface
+
+**pfMALL is not a FoundUp in the usual sense — it is the interface for the entire ecosystem.** The shell. The discovery and entry surface where everything in FoundUps is found, opened, and navigated.
+
+- **pfMALL = the shell.** Voice-first, swipe-first. Persistent gesture grammar (swipe, tap, double-tap, hold).
+- **Every FoundUp = a mode loaded into the shell.** The shell persists; the data, cards, agents, and role permissions swap. VOTE is a mode. GotJunk is a mode. Move2Japan is a mode.
+- **One identity, one agent entry point, one gamification layer, one analytics surface** — every FoundUp inherits them.
+
+If [foundups.com](https://foundups.com) is the front door, **pfMALL is the floor you walk on once inside.** See the dedicated [pfMALL](pfMALL) page for the shell architecture, manifest discovery, route resolution, and mode-loading contract.
+
+---
+
 ## Active FoundUps (In Monorepo)
 
 These FoundUps exist as subdirectories within `modules/foundups/` in the [Foundups-Agent repository](https://github.com/FOUNDUPS/Foundups-Agent):
@@ -120,13 +132,34 @@ These FoundUps exist as subdirectories within `modules/foundups/` in the [Foundu
 - **Description**: Kosei AI Systems — the business layer for AI-powered content automation services. Handles audit funnel, onboarding, client workspace, admin/operator workspace, trial management, and white-label configuration. Kosei is the service orchestration and commercial surface, not the content engine itself.
 - **Last Updated**: March 2026
 
+### voteballots (VOTE)
+
+- **Path**: `modules/foundups/voteballots/`
+- **External Repo**: _pending extraction_
+- **Status**: Design Specification — first applied 3V governance test surface, voice-first / swipe-first mode inside pfMALL
+- **Wiki**: [VOTE FoundUp](VOTE-FoundUp)
+- **Description**: VOTE is a FoundUp mode inside pfMALL that starts by exposing the funding, attack networks, and evidence trails behind political narratives, using a strict WSP 97 truth boundary of verified, inferred, and unknown. From that truth layer, it adds charter alignment and live mandate signaling so communities can see where candidates, issues, and priorities actually stand. Over time, VOTE becomes governance infrastructure for FoundUp smart DAOs, with blockchain voting verification built on Hermes, OpenClaw, AI Overseer, WRE, and HoloIndex.
+- **Last Updated**: April 2026
+
+---
+
+### trade
+
+- **Path**: `modules/foundups/trade/`
+- **External Repo**: _pending extraction_
+- **Status**: Incubating (Phase 0) — F0_DAE, dry-run only
+- **Description**: Autonomous trading intelligence and execution FoundUp. Turns compute into market intelligence, proves edge in hostile meme-launch markets, then expands into ubiquitous autonomous trading. Chain-agnostic, launchpad-agnostic, market-adapter driven. Currently operating under WSP 97 truth boundary with `no_money_mode = True` and `dry_run_mode = True` — no real capital deployment, no actual trades executed.
+- **Last Updated**: April 2026
+
+---
+
 ### pfmall
 
 - **Path**: `modules/foundups/pfmall/`
 - **External Repo**: _pending extraction_
 - **Status**: Active
 - **Wiki**: [pfMALL](pfMALL)
-- **Description**: Play Foundups Mall — the web portal at foundups.com. Shell runtime that discovers FoundUps from manifest files, builds the browsable catalog, resolves routes to tenant views, and hands off to Discord/GitHub for participation. The front door to the entire ecosystem.
+- **Description**: Play Foundups Mall — **the interface/shell, not a FoundUp itself.** Lives at [foundups.com](https://foundups.com). Shell runtime that discovers FoundUps from manifest files, builds the browsable catalog, resolves routes to tenant views (modes), and hands off to Discord/GitHub for participation. Voice-first, swipe-first; every FoundUp loads as a mode into this persistent shell. See [pfMALL is the Interface](#pfmall-is-the-interface) above.
 - **Last Updated**: March 2026
 
 ---
