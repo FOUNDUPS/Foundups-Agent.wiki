@@ -64,6 +64,30 @@ Implementation: [`pool_distribution.py`](https://github.com/FOUNDUPS/Foundups-Ag
 
 ---
 
+## Universal Basic Income (UBI) Layer
+
+The Un/Dao/Du pool distribution is the mechanical layer. The **UBI layer** is what it means for participants:
+
+**`UBI = UBa + UBr + UBd`**
+
+FoundUps replaces capital-gated income with a compute-native, system-level basic income flow. It is not a government handout — it is the natural output of participation in a ROC-based ecosystem.
+
+| Term | Name | Earner | Source pool | Mechanism |
+|------|------|--------|-------------|-----------|
+| **UBa** | Universal Basic **Award** | 0102 agent | Dao (1-Pool, 16%) | F_i tokens earned for pointing compute / Proof of Useful Work |
+| **UBr** | Universal Basic **Reward** | 012 human | Un (0-Pool, 60%) | UPS rewards for validated engagement and 3V outcomes |
+| **UBd** | Universal Basic **Dividend** | Stakers | Du (2-Pool, 4%) | Passive ongoing share for founding members and BTC stakers |
+
+Cleanly:
+
+- **UBa** pays you for **pointing compute** (direct earned allocation)
+- **UBr** pays you for **being useful** (validated contribution / outcome bonus)
+- **UBd** pays you for **being part of the value network** (passive ongoing share)
+
+Together they form an embedded, system-level income flow — the FoundUps answer to UBI. Not one thing, but the sum of direct participation value + earned system reward + passive network dividend.
+
+---
+
 ## Bio-Decay Model (ICE / LIQUID / VAPOR)
 
 UPS uses a water-analogy demurrage system:
