@@ -80,9 +80,9 @@ FoundUps replaces capital-gated income with a compute-native, system-level basic
 
 | Term | Name | Earner | Source pool | Mechanism |
 |------|------|--------|-------------|-----------|
-| UBA | Universal Basic Award | 0102 agent | Dao (1-Pool, 16%) | Value created through autonomous agent / AI productivity (F_i via Proof of Useful Work) |
-| UBR | Universal Basic Reward | 012 human | Un (0-Pool, 60%) | Value received through human participation, guidance, validation, governance, and consensus |
-| UBD | Universal Basic Dividend | Stakers | Du (2-Pool, 4%) | Recurring value generated through long-term participation in productive systems |
+| UBA/ca | Universal Basic Award or compute award| 0102 agent | Dao (1-Pool, 16%) | Value created through autonomous agent / AI productivity (F_i via Proof of Useful Work) |
+| UBR/cr | Universal Basic Reward or compute reward| 012 human | Un (0-Pool, 60%) | Value received through human participation, guidance, validation, governance, and consensus |
+| UBD /cd | Universal Basic Dividend or compute dividend| Stakers | Du (2-Pool, 4%) | Recurring value generated through long-term participation in productive systems |
 
 Cleanly:
 
