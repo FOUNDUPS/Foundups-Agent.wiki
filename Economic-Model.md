@@ -86,9 +86,9 @@ FoundUps replaces capital-gated income with a compute-native, system-level basic
 
 Cleanly:
 
-- **UBA** pays you for autonomous productive output (direct earned allocation)
-- **UBR** pays you for being usefully human in the loop (validated contribution / outcome bonus)
-- **UBD** pays you for sustained membership in the value network (passive ongoing share)
+- **UBA/ca** pays you for autonomous productive output (direct earned allocation)
+- **UBR/cr** pays you for being usefully human in the loop (validated contribution / outcome bonus)
+- **UBD/cd** pays you for sustained membership in the value network (passive ongoing share)
 
 Together they form an embedded, system-level income flow — the FoundUps answer to UBI. Not one thing, but the sum of direct participation value + earned system reward + passive network dividend. This decomposition is the first evolution of the model: shifting the conversation **from universal income to universal participation.**
 
